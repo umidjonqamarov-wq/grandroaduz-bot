@@ -343,7 +343,10 @@ if os.environ.get("PROFILE") == "1":
         print("Bio yangilandi")
     except RuntimeError as e:
         print("Bio o'zgarmadi:", e)
-    api("setChatPhoto", {"chat_id": ch}, "photo", f"{D}/profile/avatar.png")
+    try:
+        api("setChatPhoto", {"chat_id": ch}, "photo", f"{D}/profile/avatar.png")
+    except Exception as e:
+        print("Avatar o'zgarmadi:", e)
     print("Avatar yangilandi")
     sys.exit(0)
 
