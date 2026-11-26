@@ -225,8 +225,11 @@ if os.environ.get("DIGEST") == "1" or (digest_due and owner):
 if os.environ.get("PROFILE") == "1":
     # Kanal bio'si va avatarini yangilash (bot uchun "Kanal profilini o'zgartirish" huquqi kerak)
     desc = open(f"{D}/profile/description.txt", encoding="utf-8").read().strip()
-    api("setChatDescription", {"chat_id": ch, "description": desc})
-    print("Bio yangilandi")
+    try:
+        api("setChatDescription", {"chat_id": ch, "description": desc})
+        print("Bio yangilandi")
+    except RuntimeError as e:
+        print("Bio o'zgarmadi:", e)
     api("setChatPhoto", {"chat_id": ch}, "photo", f"{D}/profile/avatar.png")
     print("Avatar yangilandi")
     sys.exit(0)
