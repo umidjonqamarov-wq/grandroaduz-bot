@@ -24,9 +24,9 @@ def register(add, txt):
     T("2026-12-08 13:00", "text", "Karyer yo'lida qiyalik va burilishlar",
       "⛏ Karyer yo'lida qiyalik va burilishlar: nima uchun muhim?\n\n▪️ Qiyalik qarshiligi: har 1% qiyalik har tonna og'irlikka taxminan 10 kg qo'shimcha qarshilik beradi. 150 tonnalik yuklangan samosval uchun 8% qiyalik — 12 tonna qo'shimcha «yuk».\n▪️ Shuning uchun yuklangan samosval iloji boricha pastga yoki tekis yo'ldan yurishi, bo'sh samosval esa ko'tarilishi kerak.\n▪️ Burilishlarda yo'l kengaytiriladi — samosval orqa g'ildiraklari ichkariga «kesib» o'tadi.\n▪️ Keskin burilish + tik qiyalik = eng xavfli joy. Ularni birlashtirmaslik kerak.\n\nSizning karyeringizda eng tik qiyalik necha foiz? 👇",
       "#tajriba #karyer_yollari")
-    T("2026-12-08 19:00", "text", "ShNQ 2.05.03-12 Ko'priklar va quvurlar",
-      "📘 ShNQ 2.05.03-12 «Ko'priklar va quvurlar»\n\nKo'priklar, yo'l o'tkazgichlar va suv o'tkazuvchi quvurlarni loyihalash bo'yicha asosiy normativ.\n\nIchida: vaqtinchalik yuklar (avtomobil va poyezd), gabaritlar, materiallar (beton, po'lat, yog'och), hisob talablari va konstruktiv qoidalar.\n\nKimga kerak: ko'prik loyihachilari, texnik nazorat, ekspertiza.\n\n📎 PDF fayl kerak bo'lsa — izohda yozing 👇",
-      "#normativ #ShNQ #koprik")
+    T("2026-12-08 19:00", "text", "ShNQ 2.05.03-22 Ko'priklar va quvurlar",
+      "📘 ShNQ 2.05.03-22 «Ko'priklar va quvurlar»\n\nKo'priklar, yo'l o'tkazgichlar va suv o'tkazuvchi quvurlarni loyihalash bo'yicha asosiy normativ.\n\nIchida: vaqtinchalik yuklar (avtomobil va poyezd), gabaritlar, materiallar (beton, po'lat, yog'och), hisob talablari va konstruktiv qoidalar.\n\nKimga kerak: ko'prik loyihachilari, texnik nazorat, ekspertiza.\n\n📎 Rasmiy PDF — pastda 👇",
+      "#normativ #ShNQ #koprik", docs=[dict(url="https://mc.uz/uploads/mcuz_4531441987359.pdf", name="ShNQ_2.05.03-22_Kopriklar_va_quvurlar.pdf", caption="ShNQ 2.05.03-22 — Ko'priklar va quvurlar"), dict(url="https://mc.uz/uploads/mcuz_3178750932321.pdf", name="ShNQ_2.05.03-22_qoshimcha_2024.pdf", caption="Qo'shimcha (23.01.2024)")])
     T("2026-12-08 22:00", "text", "Gonkong–Chjuxay–Makao ko'prigi",
       "🌉 Gonkong–Chjuxay–Makao ko'prigi, Xitoy\n\nDengiz ustidan o'tgan 55 km lik majmua: ko'priklar, 2 ta sun'iy orol va dengiz ostidagi taxminan 6,7 km lik tunnel. 2018-yilda ochilgan.\n\n💡 Nima uchun o'rtada tunnel? Kemalar o'tadigan yo'lakni ochiq qoldirish uchun — ko'prik suvga «sho'ng'iydi» va orol orqali tunnelga o'tadi.",
       "#dunyo_yollari #koprik")
@@ -45,7 +45,7 @@ def register(add, txt):
       "📍 Trassani joyga ko'chirish: geodeziyachi nima qiladi?\n\n1️⃣ Reperlar — balandligi ma'lum, mustahkam nuqtalar. Ish shulardan boshlanadi va ular himoya qilinadi.\n2️⃣ Trassa o'qi — taxeometr bilan loyiha koordinatalari bo'yicha piketlar joyga chiqariladi.\n3️⃣ Egri chiziqlar — boshlanish, o'rta va oxirgi nuqtalari alohida belgilanadi.\n4️⃣ Balandliklar — nivelir bilan har piketda loyiha belgisi qoziqqa yoziladi.\n5️⃣ Nazorat — chiqarilgan nuqtalar boshqa reperdan qayta tekshiriladi.\n\n💡 Eng ko'p xato — reper yo'qolib, «taxminan» joydan davom ettirish.",
       "#tajriba #geodeziya")
     T("2026-12-10 19:00", "text", "GOST 8736-2014 Qurilish qumi",
-      "📘 GOST 8736-2014 «Qurilish ishlari uchun qum»\n\nIchida: qumning sinflari va guruhlari, yiriklik moduli (Mk), changsimon va loy zarralari miqdori, sinov va qabul qilish talablari.\n\n💡 Qo'shimcha qatlam uchun qumning suv o'tkazuvchanligi muhim — loy zarralari ko'p bo'lsa, qum suvni o'tkazmay qo'yadi.\n\nKimga kerak: karyer, laboratoriya, ta'minotchilar, texnik nazorat.\n\n📎 PDF fayl kerak bo'lsa — izohda yozing 👇",
+      "📘 GOST 8736-2014 «Qurilish ishlari uchun qum»\n\nIchida: qumning sinflari va guruhlari, yiriklik moduli (Mk), changsimon va loy zarralari miqdori, sinov va qabul qilish talablari.\n\n💡 Qo'shimcha qatlam uchun qumning suv o'tkazuvchanligi muhim — loy zarralari ko'p bo'lsa, qum suvni o'tkazmay qo'yadi.\n\nKimga kerak: karyer, laboratoriya, ta'minotchilar, texnik nazorat.\n\n📎 Rasmiy PDF — pastda 👇",
       "#normativ #GOST #qum")
     T("2026-12-10 22:00", "text", "Atlantika yo'li, Norvegiya",
       "🌊 Atlantika yo'li, Norvegiya\n\nOrollarni bog'lovchi 8,3 km lik yo'l, 8 ta ko'prik. 1989-yilda ochilgan.\n\n💡 Eng mashhuri — Storseysundet ko'prigi: ma'lum burchakdan qaraganda yo'l havoda uzilib qolgandek ko'rinadi. Bo'ron paytida to'lqinlar yo'lga urilib turadi.",
@@ -65,7 +65,7 @@ def register(add, txt):
       "⛽ Yomon yo'l — qimmat yo'l\n\nG'ildirak qarshiligi yo'l holatiga bog'liq:\n▪️ Yaxshi tekislangan, zich yo'l — og'irlikning taxminan 2% i\n▪️ Chuqurli, yumshoq yo'l — 5–10% va undan ko'p\n\nMisol: 150 tonnalik yuklangan samosval uchun 2% → 3 t qarshilik, 6% → 9 t. Dvigatel uch baravar ko'p kuch sarflaydi — yoqilg'i, shina va ehtiyot qismlar ham shunga yarasha.\n\n💡 Konda ishlagan tajribamdan: greyder va suv sepishga sarflangan pul yoqilg'i va shinada bir necha barobar bo'lib qaytadi.",
       "#tajriba #karyer_yollari")
     T("2026-12-12 19:00", "text", "GOST 12801-98 Asfaltbeton sinov usullari",
-      "📘 GOST 12801-98 «Yo'l va aerodrom qurilishi uchun bitumli materiallar. Sinov usullari»\n\nIchida: namuna olish va tayyorlash, o'rtacha zichlik, suvga to'yinish, siqilishdagi mustahkamlik, suvga chidamlilik va boshqa sinovlar.\n\nKimga kerak: yo'l laboratoriyasi, AB zavodi, texnik nazorat.\n\n📎 PDF fayl kerak bo'lsa — izohda yozing 👇",
+      "📘 GOST 12801-98 «Yo'l va aerodrom qurilishi uchun bitumli materiallar. Sinov usullari»\n\nIchida: namuna olish va tayyorlash, o'rtacha zichlik, suvga to'yinish, siqilishdagi mustahkamlik, suvga chidamlilik va boshqa sinovlar.\n\nKimga kerak: yo'l laboratoriyasi, AB zavodi, texnik nazorat.\n\n📎 Rasmiy PDF — pastda 👇",
       "#normativ #GOST #laboratoriya")
     T("2026-12-12 22:00", "text", "Stelvio dovoni, Italiya",
       "🏔 Stelvio dovoni, Italiya\n\nBalandligi 2757 m — Alp tog'laridagi eng baland avtomobil dovonlaridan biri. Shimoliy tomonida 48 ta keskin burilish (serpantin) bor. Yo'l 1820-yillarda qurilgan.\n\n💡 Serpantin — tik tog'da qiyalikni kamaytirishning eng oddiy usuli: yo'l uzunroq, lekin mashina ko'tarila oladi.",
@@ -93,7 +93,7 @@ def register(add, txt):
       "🧮 Kesma-to'kma hajmini qanday hisoblaymiz?\n\nEng ko'p ishlatiladigan usul — o'rtacha yuzalar usuli:\n\nV = (F1 + F2) ÷ 2 × L\n\nF1, F2 — ikki qo'shni ko'ndalang kesimdagi kesma (yoki to'kma) yuzasi, L — ular orasidagi masofa.\n\nMisol: F1 = 24 m², F2 = 36 m², L = 20 m\nV = (24 + 36) ÷ 2 × 20 = 600 m³\n\n💡 Kesimlar qancha zich olinsa, natija shuncha aniq. Relyef keskin o'zgaradigan joylarda qo'shimcha kesim oling.",
       "#tajriba #hajm_hisoblash")
     T("2026-12-15 19:00", "text", "SP 34.13330.2021 Avtomobil yo'llari (Rossiya)",
-      "📘 SP 34.13330.2021 «Avtomobil yo'llari» (Rossiya)\n\nRossiyaning amaldagi loyihalash normasi — yangilangan SNiP 2.05.02-85. Tuzilishi bizning ShNQ 2.05.02-07 ga o'xshash: toifalar, hisobiy tezliklar, plan va profil elementlari, yo'l to'shamasi.\n\n💡 Nima uchun kerak? Taqqoslash va ko'p uchraydigan rus tilidagi loyihalarni tushunish uchun. O'zbekistonda loyihalashda esa ShNQ asosiy hujjat.\n\n📎 PDF fayl kerak bo'lsa — izohda yozing 👇",
+      "📘 SP 34.13330.2021 «Avtomobil yo'llari» (Rossiya)\n\nRossiyaning amaldagi loyihalash normasi — yangilangan SNiP 2.05.02-85. Tuzilishi bizning ShNQ 2.05.02-23 ga o'xshash: toifalar, hisobiy tezliklar, plan va profil elementlari, yo'l to'shamasi.\n\n💡 Nima uchun kerak? Taqqoslash va ko'p uchraydigan rus tilidagi loyihalarni tushunish uchun. O'zbekistonda loyihalashda esa ShNQ asosiy hujjat.\n\n📎 Rasmiy PDF — pastda 👇",
       "#normativ #SP")
     T("2026-12-15 22:00", "text", "Danyan–Kunshan ko'prigi, Xitoy",
       "🌉 Danyan–Kunshan ko'prigi, Xitoy\n\n164 km — dunyodagi eng uzun ko'prik. Bu Pekin–Shanxay tezyurar temir yo'lining bir qismi bo'lgan viaduk, 2011-yilda ochilgan.\n\n💡 Nima uchun yer ustida emas? Hudud — sholipoya, ko'llar va daryolar. Viaduk yer olishni kamaytiradi va yumshoq gruntda cho'kish xavfini kamaytiradi.",
@@ -113,7 +113,7 @@ def register(add, txt):
       "🖥 Civil 3D'da yo'l loyihasi: asosiy ish tartibi\n\n1️⃣ Surface — s'yomka nuqtalaridan yer yuzasi\n2️⃣ Alignment — yo'l o'qi (plan)\n3️⃣ Profile — yer profili va loyiha chizig'i\n4️⃣ Assembly — tipik ko'ndalang kesim shabloni\n5️⃣ Corridor — yo'lning 3D modeli\n6️⃣ Sections — kesimlar va kesma/to'kma hajmlari\n\n💡 AutoCAD'dan asosiy farqi: biror narsani o'zgartirsangiz (masalan, profilni), kesimlar va hajmlar avtomatik qayta hisoblanadi.",
       "#Civil3D #loyihalash")
     T("2026-12-17 19:00", "text", "GOST 25607-2009 Shag'al-qum aralashmalari",
-      "📘 GOST 25607-2009 «Avtomobil yo'llari va aerodromlar qoplamalari va asoslari uchun chaqiq tosh-shag'al-qum aralashmalari»\n\nIchida: aralashmalarning donador tarkibi (optimal egri chiziqlar), mustahkamlik, sovuqqa chidamlilik va qabul qilish talablari.\n\n💡 To'g'ri tanlangan donador tarkib yaxshi zichlanadi — yirik va mayda donalar bir-birining orasini to'ldiradi.\n\n📎 PDF fayl kerak bo'lsa — izohda yozing 👇",
+      "📘 GOST 25607-2009 «Avtomobil yo'llari va aerodromlar qoplamalari va asoslari uchun chaqiq tosh-shag'al-qum aralashmalari»\n\nIchida: aralashmalarning donador tarkibi (optimal egri chiziqlar), mustahkamlik, sovuqqa chidamlilik va qabul qilish talablari.\n\n💡 To'g'ri tanlangan donador tarkib yaxshi zichlanadi — yirik va mayda donalar bir-birining orasini to'ldiradi.\n\n📎 Rasmiy PDF — pastda 👇",
       "#normativ #GOST")
     T("2026-12-17 22:00", "text", "Chesapeake Bay ko'prik-tunneli, AQSh",
       "🌉 Chesapeake Bay ko'prik-tunneli, AQSh\n\nQirg'oqdan qirg'oqqa taxminan 28 km. Yo'l dengiz o'rtasida ikki marta sun'iy orolga chiqib, har biri taxminan 1,6 km lik tunnel orqali suv ostiga tushadi. 1964-yilda ochilgan.\n\n💡 Nega tunnel? Harbiy va yuk kemalari o'tadigan yo'laklarni to'smaslik uchun.",
@@ -133,7 +133,7 @@ def register(add, txt):
       "✅ Karyer yo'lini kunlik tekshirish: 7 band\n\n1️⃣ Bermalar — butunmi, balandligi yetarlimi?\n2️⃣ Kenglik — ikki samosval xavfsiz o'ta oladimi?\n3️⃣ Qiyalik — yangi o'yiq yoki uyum tufayli o'zgarmadimi?\n4️⃣ Chang — suv sepilganmi?\n5️⃣ Suv to'planishi — ko'lmak va loy bormi?\n6️⃣ Yoritish — tungi smenada yetarlimi?\n7️⃣ Belgilar — tezlik va xavfli joy belgilari joyidami?\n\n💡 Chek-listni saqlab qo'ying va smena boshida ishlating 🔖",
       "#tajriba #karyer_yollari #xavfsizlik")
     T("2026-12-19 19:00", "text", "SP 78.13330.2012 Avtomobil yo'llari: qurilish",
-      "📘 SP 78.13330.2012 «Avtomobil yo'llari» (yangilangan SNiP 3.06.03-85)\n\nYo'l qurilishi ishlarini bajarish va qabul qilish qoidalari: yer ishlari, asoslar, asfaltbeton va sement-beton qoplamalar, sifat nazorati.\n\n💡 Loyihalash normasi «nima qurish kerak»ni aytadi, bu hujjat esa — «qanday qurish va qanday qabul qilish»ni.\n\n📎 PDF fayl kerak bo'lsa — izohda yozing 👇",
+      "📘 SP 78.13330.2012 «Avtomobil yo'llari» (yangilangan SNiP 3.06.03-85)\n\nYo'l qurilishi ishlarini bajarish va qabul qilish qoidalari: yer ishlari, asoslar, asfaltbeton va sement-beton qoplamalar, sifat nazorati.\n\n💡 Loyihalash normasi «nima qurish kerak»ni aytadi, bu hujjat esa — «qanday qurish va qanday qabul qilish»ni.\n\n📎 Rasmiy PDF — pastda 👇",
       "#normativ #SP #qurilish")
     T("2026-12-19 22:00", "text", "Øresund ko'prigi, Daniya–Shvetsiya",
       "🌉 Øresund: ko'prik + orol + tunnel\n\nDaniya va Shvetsiyani bog'laydi: 7,8 km vantli ko'prik → sun'iy Peberholm oroli → dengiz ostidagi 4 km lik tunnel. 2000-yilda ochilgan. Yuqorida avtomobil yo'li, pastda temir yo'l.\n\n💡 Nega Kopengagen yonida tunnel? Aeroport yaqinida baland ko'prik pilonlari samolyotlarga xalaqit berardi.",
@@ -147,7 +147,7 @@ def register(add, txt):
 
     # ================= 4-hafta =================
     T("2026-12-21 13:00", "text", "Yo'l toifalari: I dan V gacha",
-      "🛣 Yo'l toifalari: I dan V gacha\n\nAvtomobil yo'li toifasi asosan harakat jadalligiga (sutkada o'tadigan mashinalar soniga) va yo'lning ahamiyatiga qarab belgilanadi.\n\n▪️ I toifa — eng jadal magistrallar, ko'p polosali, qarama-qarshi oqimlar ajratilgan.\n▪️ II–III toifa — viloyatlararo va muhim yo'llar.\n▪️ IV–V toifa — mahalliy yo'llar, harakat kam.\n\nToifaga qarab hisobiy tezlik, polosalar soni va kengligi, eng katta qiyalik va eng kichik radiuslar belgilanadi. Aniq qiymatlar — ShNQ 2.05.02-07 jadvallarida.",
+      "🛣 Yo'l toifalari: I dan V gacha\n\nAvtomobil yo'li toifasi asosan harakat jadalligiga (sutkada o'tadigan mashinalar soniga) va yo'lning ahamiyatiga qarab belgilanadi.\n\n▪️ I toifa — eng jadal magistrallar, ko'p polosali, qarama-qarshi oqimlar ajratilgan.\n▪️ II–III toifa — viloyatlararo va muhim yo'llar.\n▪️ IV–V toifa — mahalliy yo'llar, harakat kam.\n\nToifaga qarab hisobiy tezlik, polosalar soni va kengligi, eng katta qiyalik va eng kichik radiuslar belgilanadi. Aniq qiymatlar — ShNQ 2.05.02-23 jadvallarida.",
       "#bilim #loyihalash")
     add("2026-12-21 19:00", "quiz", "Test: yo'l toifasi",
         question="🧠 Avtomobil yo'lining toifasi asosan nimaga qarab belgilanadi?",
@@ -161,7 +161,7 @@ def register(add, txt):
       "📊 Yo'l ishlarining kunlik hisoboti: nima bo'lishi kerak?\n\n▪️ Bajarilgan hajmlar — piket bo'yicha (m³, m², t)\n▪️ Texnika — har bir mashina ishlagan va turgan soatlari, sababi bilan\n▪️ Materiallar — kelgan va sarflangan (chaqiq tosh, qum, bitum, asfalt)\n▪️ Odamlar — smena bo'yicha soni\n▪️ Ob-havo — ayniqsa asfalt ishlarida muhim\n▪️ Muammolar — nima to'xtatdi, kim hal qiladi\n\n💡 Excel'da bitta jadval va har kuni 10 daqiqa — oy oxirida dalolatnoma va hisob-kitob ancha osonlashadi.",
       "#tajriba #hisobot")
     T("2026-12-22 19:00", "text", "GOST 22245-90 Yo'l neft bitumi",
-      "📘 GOST 22245-90 «Qovushqoq yo'l neft bitumlari»\n\nIchida: bitum markalari (BND 60/90, BND 90/130 va boshqalar), penetratsiya, yumshash harorati («halqa va shar» usuli), cho'ziluvchanlik, mo'rtlik harorati.\n\n💡 BND 60/90 dagi raqamlar — 25°C dagi penetratsiya oralig'i (igna botishi, 0,1 mm da). Raqam kichik bo'lsa, bitum qattiqroq — issiq iqlim uchun mos.\n\n📎 PDF fayl kerak bo'lsa — izohda yozing 👇",
+      "📘 GOST 22245-90 «Qovushqoq yo'l neft bitumlari»\n\nIchida: bitum markalari (BND 60/90, BND 90/130 va boshqalar), penetratsiya, yumshash harorati («halqa va shar» usuli), cho'ziluvchanlik, mo'rtlik harorati.\n\n💡 BND 60/90 dagi raqamlar — 25°C dagi penetratsiya oralig'i (igna botishi, 0,1 mm da). Raqam kichik bo'lsa, bitum qattiqroq — issiq iqlim uchun mos.\n\n📎 Rasmiy PDF — pastda 👇",
       "#normativ #GOST #bitum")
     T("2026-12-22 22:00", "text", "Pan-Amerika magistrali",
       "🌎 Pan-Amerika magistrali\n\nAlyaskadan Argentina janubigacha cho'zilgan, taxminan 30 ming km lik yo'llar tizimi — dunyodagi eng uzun avtomobil yo'li.\n\n💡 Lekin u uzluksiz emas: Panama va Kolumbiya chegarasida taxminan 100 km lik Darien bo'shlig'i bor — botqoq va changalzor, u yerda yo'l yo'q. Mashinalar bu qismni kemada o'tadi.",
@@ -181,7 +181,7 @@ def register(add, txt):
       "⚠️ Yo'l qurilishidagi 5 ta keng tarqalgan xato\n\n1️⃣ Zichlashni «tejash» — katok o'tishlari kamaytiriladi. Natija: 1–2 yilda cho'kish.\n2️⃣ Nam yoki iflos asosga asfalt yotqizish — qatlamlar yopishmaydi.\n3️⃣ Drenajni unutish — ariq va quvurlar «keyinroq» qoldiriladi.\n4️⃣ Sovib qolgan aralashmani yotqizish — zichlanmaydi, g'ovak qoladi.\n5️⃣ Laboratoriya nazoratisiz ishlash — «ko'z bilan» qabul qilish.\n\nSiz qaysi xatoni ko'p ko'rgansiz? 👇",
       "#tajriba #sifat")
     T("2026-12-24 19:00", "text", "Dekabr hujjatlari ro'yxati",
-      "📌 Dekabr oyida tanishgan normativ hujjatlar\n\n▪️ ShNQ 2.05.02-07 — Avtomobil yo'llari\n▪️ ShNQ 2.05.03-12 — Ko'priklar va quvurlar\n▪️ GOST 9128-2013 — Asfaltbeton aralashmalari\n▪️ GOST 12801-98 — Sinov usullari\n▪️ GOST 22245-90 — Yo'l bitumi\n▪️ GOST 8267-93 — Chaqiq tosh va shag'al\n▪️ GOST 8736-2014 — Qurilish qumi\n▪️ GOST 25607-2009 — Shag'al-qum aralashmalari\n▪️ SP 34.13330 va SP 78.13330 — Rossiya normalari\n\n🔖 Saqlab qo'ying. Qaysi biri PDF kerak — izohda yozing 👇",
+      "📌 Dekabr oyida tanishgan normativ hujjatlar\n\n▪️ ShNQ 2.05.02-23 — Avtomobil yo'llari\n▪️ ShNQ 2.05.03-22 — Ko'priklar va quvurlar\n▪️ GOST 9128-2013 — Asfaltbeton aralashmalari\n▪️ GOST 12801-98 — Sinov usullari\n▪️ GOST 22245-90 — Yo'l bitumi\n▪️ GOST 8267-93 — Chaqiq tosh va shag'al\n▪️ GOST 8736-2014 — Qurilish qumi\n▪️ GOST 25607-2009 — Shag'al-qum aralashmalari\n▪️ SP 34.13330 va SP 78.13330 — Rossiya normalari\n\n🔖 Saqlab qo'ying. Qaysi biri PDF kerak — izohda yozing 👇",
       "#normativ #royxat")
     T("2026-12-24 22:00", "text", "Huangjuewan transport tuguni, Chongqing",
       "🌀 Huangjuewan transport tuguni, Chongqing (Xitoy)\n\n5 qavatli, 20 ta rampali transport tuguni — 8 yo'nalishdagi harakatni bog'laydi. Internetda «dunyodagi eng murakkab razvyazka» deb ataladi.\n\n💡 Tog'li shaharda joy kam — shuning uchun yo'llar yonga emas, yuqoriga qarab «o'sadi».",
@@ -201,7 +201,7 @@ def register(add, txt):
       "📅 Kanalning 2027-yil rejasi\n\nBir oyda kanal yangi formatda ishladi: har kuni 3 ta post, har yakshanba test.\n\n2027-yilda:\n▪️ Normativ hujjatlar — fayl bilan\n▪️ Ko'proq amaliy tajriba: karyer yo'llari, geodeziya, hisob-kitoblar\n▪️ Qisqa video qo'llanmalar (AutoCAD, Civil 3D)\n▪️ Haftalik testlar davom etadi\n\nSizdan: qaysi mavzu yetishmayotganini izohda yozing va kanalni hamkasblarga ulashing 👇",
       "#kanal")
     T("2026-12-26 19:00", "text", "Yo'l quruvchining eng muhim 5 hujjati",
-      "📘 Yo'l quruvchining eng muhim 5 hujjati\n\n1️⃣ ShNQ 2.05.02-07 — loyihalashning asosi\n2️⃣ GOST 9128-2013 — asfaltbeton aralashmalari\n3️⃣ GOST 12801-98 — laboratoriya sinovlari\n4️⃣ GOST 8267-93 — chaqiq tosh\n5️⃣ ShNQ 2.05.03-12 — ko'priklar va quvurlar\n\n🔖 Shu beshtasini bilsangiz, ob'ektdagi savollarning ko'piga javob topasiz.",
+      "📘 Yo'l quruvchining eng muhim 5 hujjati\n\n1️⃣ ShNQ 2.05.02-23 — loyihalashning asosi\n2️⃣ GOST 9128-2013 — asfaltbeton aralashmalari\n3️⃣ GOST 12801-98 — laboratoriya sinovlari\n4️⃣ GOST 8267-93 — chaqiq tosh\n5️⃣ ShNQ 2.05.03-22 — ko'priklar va quvurlar\n\n🔖 Shu beshtasini bilsangiz, ob'ektdagi savollarning ko'piga javob topasiz.",
       "#normativ")
     T("2026-12-26 22:00", "text", "Oyning eng qiziq 5 ta yo'li va ko'prigi",
       "🌍 Dekabr oyida ko'rgan eng qiziq inshootlar\n\n🌉 Huajiang — daryo ustidan 625 m\n🗼 Millo viadugi — piloni 343 m\n🌊 Gonkong–Chjuxay–Makao — 55 km, dengiz ostida tunnel\n🚇 Lerdal — 24,5 km lik tunnel\n🏔 Stelvio — 48 ta serpantin\n\nQaysi biriga borib ko'rishni xohlardingiz? 👇",

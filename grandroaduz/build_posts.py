@@ -27,9 +27,24 @@ add("2026-11-26 13:00", "text", "Kanal qayta ishga tushdi", html=True, text=txt(
 "💬 Savol va takliflaringizni izohlarda yozing — kanal <b>siz uchun!</b>",
 "#kanal #avtomobil_yollari"))
 
-add("2026-11-26 19:00", "text", "Yo'l sohasidagi asosiy normativlar ro'yxati", text=txt(
-"📘 Yo'l quruvchining asosiy normativ hujjatlari\n\n▪️ ShNQ 2.05.02-07 — Avtomobil yo'llari (loyihalash)\n▪️ ShNQ 2.05.03-12 — Ko'priklar va quvurlar\n▪️ GOST 9128-2013 — Asfaltbeton aralashmalari\n▪️ GOST 12801-98 — Asfaltbeton sinov usullari\n▪️ GOST 22245-90 — Yo'l neft bitumi\n▪️ GOST 8267-93 — Chaqiq tosh va shag'al\n▪️ GOST 8736-2014 — Qurilish qumi\n▪️ GOST 25607-2009 — Shag'al-qum aralashmalari\n\n📎 Keyingi haftalarda har birini fayl bilan joylaymiz. Saqlab qo'ying 🔖",
-"#normativ #ShNQ #GOST"))
+add("2026-11-26 19:00", "text", "Amaldagi ShNQ: yo'l va ko'priklar (PDF)", html=True, text=txt(
+"<b>📘 Yo'l va ko'priklar: AMALDAGI ShNQ lar</b>\n\n"
+"Loyihada eski tahrirga tayanish — ekspertizadan qaytishning eng oson yo'li. "
+"Qurilish vazirligi ro'yxatidagi joriy tahrirlar:\n\n"
+"1️⃣ <b>ShNQ 2.05.02-23</b> — Avtomobil yo'llari. Loyihalash talablari\n"
+"<i>   Ro'yxatda eski ShNQ 2.05.02-07 o'rnida turadi</i>\n\n"
+"2️⃣ <b>ShNQ 2.05.03-22</b> — Ko'priklar va quvurlar\n"
+"<i>   + 23.01.2024 dagi qo'shimchalar</i>\n\n"
+"3️⃣ <b>ShNQ 3.06.07-23</b> — Ko'priklar va quvurlar. Tekshirish, sinash va diagnostika\n\n"
+"📎 <b>PDF fayllar pastda.</b> Rasmiy manba: <a href=\"https://gov.uz/oz/mc/pages/shaharsozlik-normalari-va-qoidalari\">Qurilish vazirligi — normativlar ro'yxati</a>\n\n"
+"🔖 Saqlab qo'ying — kerak bo'lganda qidirib yurmaysiz.",
+"#normativ #ShNQ #yol_loyihalash"),
+docs=[
+ dict(url="https://mc.uz/uploads/mcuz_7943453353296.pdf", name="ShNQ_2.05.02-23_Avtomobil_yollari.pdf", caption="ShNQ 2.05.02-23 — Avtomobil yo'llari. Loyihalash talablari"),
+ dict(url="https://mc.uz/uploads/mcuz_4531441987359.pdf", name="ShNQ_2.05.03-22_Kopriklar_va_quvurlar.pdf", caption="ShNQ 2.05.03-22 — Ko'priklar va quvurlar"),
+ dict(url="https://mc.uz/uploads/mcuz_3178750932321.pdf", name="ShNQ_2.05.03-22_qoshimcha_2024.pdf", caption="ShNQ 2.05.03-22 ga qo'shimcha (23.01.2024)"),
+ dict(url="https://mc.uz/uploads/mcuz_91857022384671.pdf", name="ShNQ_3.06.07-23_Kopriklar_tekshirish.pdf", caption="ShNQ 3.06.07-23 — Ko'priklar: tekshirish, sinash va diagnostika"),
+])
 
 add("2026-11-26 22:00", "text", "Asfalt: issiqlik bilan poyga (video)", text=txt(
 "🔥 Asfalt: issiqlik bilan poyga\n\nAsfalt yotqizilgan paytdan ortga sanoq boshlanadi:\n\n🌡 140–160°C — yotqizish harorati\n🧊 ≈80°C — bitum qotadi, katok endi zichlay olmaydi\n⏱ Yupqa qatlamda bu oyna ba'zan 10 daqiqadan ham qisqa\n📉 Havo bo'shlig'i +1% (7% dan yuqori) — yo'l umri taxminan −10%\n♻️ AQShda qirib olingan asfaltning 94% yangi yo'lga qaytadi\n\nManbalar: TxDOT, NCAT, NAPA\n\nSizning obyektingizda zichlik qanday tekshiriladi — yadro zichlik o'lchagich, keren yoki boshqa usul? Izohda yozing 👇",
@@ -85,9 +100,9 @@ add("2026-12-01 13:00", "text", "Karyer yo'li oddiy yo'ldan nimasi bilan farq qi
 "⛏ Karyer yo'li oddiy avtomobil yo'lidan nimasi bilan farq qiladi?\n\nKon yo'llarida 90–200 tonnalik samosvallar yuradi, shuning uchun qoidalar boshqacha:\n▪️ Kenglik — ikki tomonlama harakat uchun eng katta samosval kengligining taxminan 3,5 barobari.\n▪️ Qiyalik — uzoq ko'tarilishda odatda 8–10% dan oshirilmaydi, aks holda dvigatel va tormoz tez ishdan chiqadi.\n▪️ Xavfsizlik uyumi (berma) — yo'l chetida, balandligi kamida g'ildirak diametrining yarmicha.\n▪️ Qoplama — asfalt kam, asosan zichlangan chaqiq tosh; doimiy greyder va suv sepish kerak.\n\nKonda ishlagan tajribamdan: yo'l holati yoqilg'i sarfi va shina xarajatiga to'g'ridan-to'g'ri ta'sir qiladi. Bu haqda alohida post qilaman.",
 "#tajriba #karyer_yollari #kon"))
 
-add("2026-12-01 19:00", "text", "ShNQ 2.05.02-07", text=txt(
-"📘 ShNQ 2.05.02-07 «Avtomobil yo'llari»\n\nO'zbekistonda avtomobil yo'llarini loyihalashning asosiy normativ hujjati.\n\nIchida: yo'l toifalari, hisobiy tezliklar, harakat qismi va yo'l yoqasi kengliklari, bo'ylama qiyaliklar, egri radiuslari, kesishmalar.\n\nKimga kerak: loyihachilar, texnik nazorat, talabalar.\n\n📎 PDF fayl kerak bo'lsa — izohda yozing 👇",
-"#normativ #ShNQ #loyihalash"))
+add("2026-12-01 19:00", "text", "ShNQ 2.05.02-23", text=txt(
+"📘 ShNQ 2.05.02-23 «Avtomobil yo'llari»\n\nO'zbekistonda avtomobil yo'llarini loyihalashning asosiy normativ hujjati.\n\nIchida: yo'l toifalari, hisobiy tezliklar, harakat qismi va yo'l yoqasi kengliklari, bo'ylama qiyaliklar, egri radiuslari, kesishmalar.\n\nKimga kerak: loyihachilar, texnik nazorat, talabalar.\n\n📎 Rasmiy PDF — pastda 👇",
+"#normativ #ShNQ #loyihalash"), docs=[dict(url="https://mc.uz/uploads/mcuz_7943453353296.pdf", name="ShNQ_2.05.02-23_Avtomobil_yollari.pdf", caption="ShNQ 2.05.02-23 — Avtomobil yo'llari. Loyihalash talablari")])
 
 add("2026-12-01 22:00", "text", "Millo viadugi", text=txt(
 "🌉 Millo viadugi, Fransiya\n\nDunyodagi eng baland ko'priklardan biri: piloni uchi bilan 343 metr — Eyfel minorasidan ham baland. Uzunligi qariyb 2,5 km, 2004-yilda ochilgan.\n\n💡 Qiziq fakt: oraliq qurilmalar qirg'oqda yig'ilib, tayanchlar ustiga gidravlik qurilmalar bilan surib o'tkazilgan.",
@@ -111,7 +126,7 @@ add("2026-12-03 13:00", "text", "AutoCAD'da bo'ylama profil — 5 qadam", text=t
 "#AutoCAD #loyihalash #tajriba"))
 
 add("2026-12-03 19:00", "text", "GOST 9128-2013", text=txt(
-"📘 GOST 9128-2013 «Asfaltbeton aralashmalari, yo'l va aerodrom asfaltbetoni»\n\nIchida: aralashmalar turlari va markalari, tarkibi, fizik-mexanik ko'rsatkichlari, qabul qilish qoidalari.\n\nKimga kerak: laboratoriya, AB zavodi, texnik nazorat.\n\n📎 PDF fayl kerak bo'lsa — izohda yozing 👇",
+"📘 GOST 9128-2013 «Asfaltbeton aralashmalari, yo'l va aerodrom asfaltbetoni»\n\nIchida: aralashmalar turlari va markalari, tarkibi, fizik-mexanik ko'rsatkichlari, qabul qilish qoidalari.\n\nKimga kerak: laboratoriya, AB zavodi, texnik nazorat.\n\n📎 Rasmiy PDF — pastda 👇",
 "#normativ #GOST #asfaltbeton"))
 
 add("2026-12-03 22:00", "text", "Huajiang Grand Canyon ko'prigi, Xitoy", text=txt(
@@ -135,7 +150,7 @@ add("2026-12-05 13:00", "text", "Kon yo'llarida chang bilan kurash", text=txt(
 "#tajriba #karyer_yollari"))
 
 add("2026-12-05 19:00", "text", "GOST 8267-93", text=txt(
-"📘 GOST 8267-93 «Qurilish ishlari uchun zich tog' jinslaridan olingan chaqiq tosh va shag'al»\n\nIchida: fraksiyalar, mustahkamlik markasi, yassi donalar miqdori, sinov va qabul qilish talablari.\n\nKimga kerak: karyer, laboratoriya, ta'minotchilar, texnik nazorat.\n\n📎 PDF fayl kerak bo'lsa — izohda yozing 👇",
+"📘 GOST 8267-93 «Qurilish ishlari uchun zich tog' jinslaridan olingan chaqiq tosh va shag'al»\n\nIchida: fraksiyalar, mustahkamlik markasi, yassi donalar miqdori, sinov va qabul qilish talablari.\n\nKimga kerak: karyer, laboratoriya, ta'minotchilar, texnik nazorat.\n\n📎 Rasmiy PDF — pastda 👇",
 "#normativ #GOST #chaqiq_tosh"))
 
 add("2026-12-05 22:00", "text", "Lerdal tunneli", text=txt(

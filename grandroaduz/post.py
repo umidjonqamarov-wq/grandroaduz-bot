@@ -11,6 +11,7 @@ yuborilmagan postlarni yuboradi. Vaqti o'tib ketgan postlar yuborilmaydi.
 DRY_RUN=1 — hech narsa yubormay, nima yuborilishini ko'rsatadi.
 NOW="2026-11-29 13:05" — sinov uchun vaqtni almashtiradi.
 """
+import tempfile
 import os, sys, json, time, glob, datetime, mimetypes, urllib.request, urllib.parse, uuid
 
 D = os.path.dirname(os.path.abspath(__file__))
@@ -118,7 +119,60 @@ def fmt(text, raw_html=False):
     return (text if raw_html else html.escape(text, quote=False)) + FOOTER
 
 
+def fetch(url, name):
+    """Hujjatni (PDF) runner'ga yuklab oladi; muvaffaqiyatsiz bo'lsa None."""
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        data = urllib.request.urlopen(req, timeout=90).read()
+        if len(data) < 1000 or len(data) > 49 * 1024 * 1024:
+            return None
+        path = os.path.join(tempfile.gettempdir(), name)
+        open(path, "wb").write(data)
+        return path
+    except Exception as e:
+        print("Yuklab bo'lmadi:", url, e)
+        return None
+
+
+def send_docs(p, chat=None):
+    """Post ostidan PDF hujjatlarni albom qilib yuboradi."""
+    docs = p.get("docs") or []
+    if not docs or DRY:
+        return
+    files, media = {}, []
+    for i, d in enumerate(docs):
+        path = fetch(d["url"], d["name"])
+        if path:
+            files[f"f{i}"] = path
+            media.append({"type": "document", "media": f"attach://f{i}", "caption": d.get("caption", ""), "parse_mode": "HTML"})
+        else:  # Telegram o'zi URL dan olishga urinadi
+            media.append({"type": "document", "media": d["url"], "caption": d.get("caption", ""), "parse_mode": "HTML"})
+    fields = {"chat_id": chat or ch, "disable_notification": "true", "media": json.dumps(media, ensure_ascii=False)}
+    b = uuid.uuid4().hex
+    body = b""
+    for k, v in fields.items():
+        body += f"--{b}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{v}\r\n".encode()
+    for k, path in files.items():
+        body += (f"--{b}\r\nContent-Disposition: form-data; name=\"{k}\"; filename=\"{os.path.basename(path)}\"\r\n"
+                 f"Content-Type: application/pdf\r\n\r\n").encode() + open(path, "rb").read() + b"\r\n"
+    body += f"--{b}--\r\n".encode()
+    req = urllib.request.Request(f"https://api.telegram.org/bot{tok}/sendMediaGroup", data=body,
+                                 headers={"Content-Type": f"multipart/form-data; boundary={b}"})
+    try:
+        r = json.load(urllib.request.urlopen(req, timeout=300))
+        if not r.get("ok"):
+            print("Hujjatlar xato:", r.get("description"))
+    except urllib.error.HTTPError as e:
+        print("Hujjatlar xato:", e.read().decode(errors="replace").replace(tok, "***"))
+
+
 def send(p, chat=None):
+    r = _send(p, chat)
+    send_docs(p, chat)
+    return r
+
+
+def _send(p, chat=None):
     base = {"chat_id": chat or ch, "disable_notification": "true"}
     k = p["kind"]
     if k in ("poll", "quiz"):

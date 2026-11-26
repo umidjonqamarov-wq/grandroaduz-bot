@@ -12,9 +12,32 @@
   "id": "2026-11-26_1900",
   "at": "2026-11-26 19:00",
   "kind": "text",
-  "title": "Yo'l sohasidagi asosiy normativlar ro'yxati",
+  "title": "Amaldagi ShNQ: yo'l va ko'priklar (PDF)",
   "ready": true,
-  "text": "📘 Yo'l quruvchining asosiy normativ hujjatlari\n\n▪️ ShNQ 2.05.02-07 — Avtomobil yo'llari (loyihalash)\n▪️ ShNQ 2.05.03-12 — Ko'priklar va quvurlar\n▪️ GOST 9128-2013 — Asfaltbeton aralashmalari\n▪️ GOST 12801-98 — Asfaltbeton sinov usullari\n▪️ GOST 22245-90 — Yo'l neft bitumi\n▪️ GOST 8267-93 — Chaqiq tosh va shag'al\n▪️ GOST 8736-2014 — Qurilish qumi\n▪️ GOST 25607-2009 — Shag'al-qum aralashmalari\n\n📎 Keyingi haftalarda har birini fayl bilan joylaymiz. Saqlab qo'ying 🔖\n\n#normativ #ShNQ #GOST"
+  "html": true,
+  "text": "<b>📘 Yo'l va ko'priklar: AMALDAGI ShNQ lar</b>\n\nLoyihada eski tahrirga tayanish — ekspertizadan qaytishning eng oson yo'li. Qurilish vazirligi ro'yxatidagi joriy tahrirlar:\n\n1️⃣ <b>ShNQ 2.05.02-23</b> — Avtomobil yo'llari. Loyihalash talablari\n<i>   Ro'yxatda eski ShNQ 2.05.02-07 o'rnida turadi</i>\n\n2️⃣ <b>ShNQ 2.05.03-22</b> — Ko'priklar va quvurlar\n<i>   + 23.01.2024 dagi qo'shimchalar</i>\n\n3️⃣ <b>ShNQ 3.06.07-23</b> — Ko'priklar va quvurlar. Tekshirish, sinash va diagnostika\n\n📎 <b>PDF fayllar pastda.</b> Rasmiy manba: <a href=\"https://gov.uz/oz/mc/pages/shaharsozlik-normalari-va-qoidalari\">Qurilish vazirligi — normativlar ro'yxati</a>\n\n🔖 Saqlab qo'ying — kerak bo'lganda qidirib yurmaysiz.\n\n#normativ #ShNQ #yol_loyihalash",
+  "docs": [
+   {
+    "url": "https://mc.uz/uploads/mcuz_7943453353296.pdf",
+    "name": "ShNQ_2.05.02-23_Avtomobil_yollari.pdf",
+    "caption": "ShNQ 2.05.02-23 — Avtomobil yo'llari. Loyihalash talablari"
+   },
+   {
+    "url": "https://mc.uz/uploads/mcuz_4531441987359.pdf",
+    "name": "ShNQ_2.05.03-22_Kopriklar_va_quvurlar.pdf",
+    "caption": "ShNQ 2.05.03-22 — Ko'priklar va quvurlar"
+   },
+   {
+    "url": "https://mc.uz/uploads/mcuz_3178750932321.pdf",
+    "name": "ShNQ_2.05.03-22_qoshimcha_2024.pdf",
+    "caption": "ShNQ 2.05.03-22 ga qo'shimcha (23.01.2024)"
+   },
+   {
+    "url": "https://mc.uz/uploads/mcuz_91857022384671.pdf",
+    "name": "ShNQ_3.06.07-23_Kopriklar_tekshirish.pdf",
+    "caption": "ShNQ 3.06.07-23 — Ko'priklar: tekshirish, sinash va diagnostika"
+   }
+  ]
  },
  {
   "id": "2026-11-26_2200",
@@ -150,9 +173,16 @@
   "id": "2026-12-01_1900",
   "at": "2026-12-01 19:00",
   "kind": "text",
-  "title": "ShNQ 2.05.02-07",
+  "title": "ShNQ 2.05.02-23",
   "ready": true,
-  "text": "📘 ShNQ 2.05.02-07 «Avtomobil yo'llari»\n\nO'zbekistonda avtomobil yo'llarini loyihalashning asosiy normativ hujjati.\n\nIchida: yo'l toifalari, hisobiy tezliklar, harakat qismi va yo'l yoqasi kengliklari, bo'ylama qiyaliklar, egri radiuslari, kesishmalar.\n\nKimga kerak: loyihachilar, texnik nazorat, talabalar.\n\n📎 PDF fayl kerak bo'lsa — izohda yozing 👇\n\n#normativ #ShNQ #loyihalash"
+  "text": "📘 ShNQ 2.05.02-23 «Avtomobil yo'llari»\n\nO'zbekistonda avtomobil yo'llarini loyihalashning asosiy normativ hujjati.\n\nIchida: yo'l toifalari, hisobiy tezliklar, harakat qismi va yo'l yoqasi kengliklari, bo'ylama qiyaliklar, egri radiuslari, kesishmalar.\n\nKimga kerak: loyihachilar, texnik nazorat, talabalar.\n\n📎 Rasmiy PDF — pastda 👇\n\n#normativ #ShNQ #loyihalash",
+  "docs": [
+   {
+    "url": "https://mc.uz/uploads/mcuz_7943453353296.pdf",
+    "name": "ShNQ_2.05.02-23_Avtomobil_yollari.pdf",
+    "caption": "ShNQ 2.05.02-23 — Avtomobil yo'llari. Loyihalash talablari"
+   }
+  ]
  },
  {
   "id": "2026-12-01_2200",
@@ -208,7 +238,7 @@
   "kind": "text",
   "title": "GOST 9128-2013",
   "ready": true,
-  "text": "📘 GOST 9128-2013 «Asfaltbeton aralashmalari, yo'l va aerodrom asfaltbetoni»\n\nIchida: aralashmalar turlari va markalari, tarkibi, fizik-mexanik ko'rsatkichlari, qabul qilish qoidalari.\n\nKimga kerak: laboratoriya, AB zavodi, texnik nazorat.\n\n📎 PDF fayl kerak bo'lsa — izohda yozing 👇\n\n#normativ #GOST #asfaltbeton"
+  "text": "📘 GOST 9128-2013 «Asfaltbeton aralashmalari, yo'l va aerodrom asfaltbetoni»\n\nIchida: aralashmalar turlari va markalari, tarkibi, fizik-mexanik ko'rsatkichlari, qabul qilish qoidalari.\n\nKimga kerak: laboratoriya, AB zavodi, texnik nazorat.\n\n📎 Rasmiy PDF — pastda 👇\n\n#normativ #GOST #asfaltbeton"
  },
  {
   "id": "2026-12-03_2200",
@@ -256,7 +286,7 @@
   "kind": "text",
   "title": "GOST 8267-93",
   "ready": true,
-  "text": "📘 GOST 8267-93 «Qurilish ishlari uchun zich tog' jinslaridan olingan chaqiq tosh va shag'al»\n\nIchida: fraksiyalar, mustahkamlik markasi, yassi donalar miqdori, sinov va qabul qilish talablari.\n\nKimga kerak: karyer, laboratoriya, ta'minotchilar, texnik nazorat.\n\n📎 PDF fayl kerak bo'lsa — izohda yozing 👇\n\n#normativ #GOST #chaqiq_tosh"
+  "text": "📘 GOST 8267-93 «Qurilish ishlari uchun zich tog' jinslaridan olingan chaqiq tosh va shag'al»\n\nIchida: fraksiyalar, mustahkamlik markasi, yassi donalar miqdori, sinov va qabul qilish talablari.\n\nKimga kerak: karyer, laboratoriya, ta'minotchilar, texnik nazorat.\n\n📎 Rasmiy PDF — pastda 👇\n\n#normativ #GOST #chaqiq_tosh"
  },
  {
   "id": "2026-12-05_2200",
@@ -653,9 +683,21 @@
   "id": "2026-12-08_1900",
   "at": "2026-12-08 19:00",
   "kind": "text",
-  "title": "ShNQ 2.05.03-12 Ko'priklar va quvurlar",
+  "title": "ShNQ 2.05.03-22 Ko'priklar va quvurlar",
   "ready": true,
-  "text": "📘 ShNQ 2.05.03-12 «Ko'priklar va quvurlar»\n\nKo'priklar, yo'l o'tkazgichlar va suv o'tkazuvchi quvurlarni loyihalash bo'yicha asosiy normativ.\n\nIchida: vaqtinchalik yuklar (avtomobil va poyezd), gabaritlar, materiallar (beton, po'lat, yog'och), hisob talablari va konstruktiv qoidalar.\n\nKimga kerak: ko'prik loyihachilari, texnik nazorat, ekspertiza.\n\n📎 PDF fayl kerak bo'lsa — izohda yozing 👇\n\n#normativ #ShNQ #koprik"
+  "text": "📘 ShNQ 2.05.03-22 «Ko'priklar va quvurlar»\n\nKo'priklar, yo'l o'tkazgichlar va suv o'tkazuvchi quvurlarni loyihalash bo'yicha asosiy normativ.\n\nIchida: vaqtinchalik yuklar (avtomobil va poyezd), gabaritlar, materiallar (beton, po'lat, yog'och), hisob talablari va konstruktiv qoidalar.\n\nKimga kerak: ko'prik loyihachilari, texnik nazorat, ekspertiza.\n\n📎 Rasmiy PDF — pastda 👇\n\n#normativ #ShNQ #koprik",
+  "docs": [
+   {
+    "url": "https://mc.uz/uploads/mcuz_4531441987359.pdf",
+    "name": "ShNQ_2.05.03-22_Kopriklar_va_quvurlar.pdf",
+    "caption": "ShNQ 2.05.03-22 — Ko'priklar va quvurlar"
+   },
+   {
+    "url": "https://mc.uz/uploads/mcuz_3178750932321.pdf",
+    "name": "ShNQ_2.05.03-22_qoshimcha_2024.pdf",
+    "caption": "Qo'shimcha (23.01.2024)"
+   }
+  ]
  },
  {
   "id": "2026-12-08_2200",
@@ -710,7 +752,7 @@
   "kind": "text",
   "title": "GOST 8736-2014 Qurilish qumi",
   "ready": true,
-  "text": "📘 GOST 8736-2014 «Qurilish ishlari uchun qum»\n\nIchida: qumning sinflari va guruhlari, yiriklik moduli (Mk), changsimon va loy zarralari miqdori, sinov va qabul qilish talablari.\n\n💡 Qo'shimcha qatlam uchun qumning suv o'tkazuvchanligi muhim — loy zarralari ko'p bo'lsa, qum suvni o'tkazmay qo'yadi.\n\nKimga kerak: karyer, laboratoriya, ta'minotchilar, texnik nazorat.\n\n📎 PDF fayl kerak bo'lsa — izohda yozing 👇\n\n#normativ #GOST #qum"
+  "text": "📘 GOST 8736-2014 «Qurilish ishlari uchun qum»\n\nIchida: qumning sinflari va guruhlari, yiriklik moduli (Mk), changsimon va loy zarralari miqdori, sinov va qabul qilish talablari.\n\n💡 Qo'shimcha qatlam uchun qumning suv o'tkazuvchanligi muhim — loy zarralari ko'p bo'lsa, qum suvni o'tkazmay qo'yadi.\n\nKimga kerak: karyer, laboratoriya, ta'minotchilar, texnik nazorat.\n\n📎 Rasmiy PDF — pastda 👇\n\n#normativ #GOST #qum"
  },
  {
   "id": "2026-12-10_2200",
@@ -758,7 +800,7 @@
   "kind": "text",
   "title": "GOST 12801-98 Asfaltbeton sinov usullari",
   "ready": true,
-  "text": "📘 GOST 12801-98 «Yo'l va aerodrom qurilishi uchun bitumli materiallar. Sinov usullari»\n\nIchida: namuna olish va tayyorlash, o'rtacha zichlik, suvga to'yinish, siqilishdagi mustahkamlik, suvga chidamlilik va boshqa sinovlar.\n\nKimga kerak: yo'l laboratoriyasi, AB zavodi, texnik nazorat.\n\n📎 PDF fayl kerak bo'lsa — izohda yozing 👇\n\n#normativ #GOST #laboratoriya"
+  "text": "📘 GOST 12801-98 «Yo'l va aerodrom qurilishi uchun bitumli materiallar. Sinov usullari»\n\nIchida: namuna olish va tayyorlash, o'rtacha zichlik, suvga to'yinish, siqilishdagi mustahkamlik, suvga chidamlilik va boshqa sinovlar.\n\nKimga kerak: yo'l laboratoriyasi, AB zavodi, texnik nazorat.\n\n📎 Rasmiy PDF — pastda 👇\n\n#normativ #GOST #laboratoriya"
  },
  {
   "id": "2026-12-12_2200",
@@ -838,7 +880,7 @@
   "kind": "text",
   "title": "SP 34.13330.2021 Avtomobil yo'llari (Rossiya)",
   "ready": true,
-  "text": "📘 SP 34.13330.2021 «Avtomobil yo'llari» (Rossiya)\n\nRossiyaning amaldagi loyihalash normasi — yangilangan SNiP 2.05.02-85. Tuzilishi bizning ShNQ 2.05.02-07 ga o'xshash: toifalar, hisobiy tezliklar, plan va profil elementlari, yo'l to'shamasi.\n\n💡 Nima uchun kerak? Taqqoslash va ko'p uchraydigan rus tilidagi loyihalarni tushunish uchun. O'zbekistonda loyihalashda esa ShNQ asosiy hujjat.\n\n📎 PDF fayl kerak bo'lsa — izohda yozing 👇\n\n#normativ #SP"
+  "text": "📘 SP 34.13330.2021 «Avtomobil yo'llari» (Rossiya)\n\nRossiyaning amaldagi loyihalash normasi — yangilangan SNiP 2.05.02-85. Tuzilishi bizning ShNQ 2.05.02-23 ga o'xshash: toifalar, hisobiy tezliklar, plan va profil elementlari, yo'l to'shamasi.\n\n💡 Nima uchun kerak? Taqqoslash va ko'p uchraydigan rus tilidagi loyihalarni tushunish uchun. O'zbekistonda loyihalashda esa ShNQ asosiy hujjat.\n\n📎 Rasmiy PDF — pastda 👇\n\n#normativ #SP"
  },
  {
   "id": "2026-12-15_2200",
@@ -891,7 +933,7 @@
   "kind": "text",
   "title": "GOST 25607-2009 Shag'al-qum aralashmalari",
   "ready": true,
-  "text": "📘 GOST 25607-2009 «Avtomobil yo'llari va aerodromlar qoplamalari va asoslari uchun chaqiq tosh-shag'al-qum aralashmalari»\n\nIchida: aralashmalarning donador tarkibi (optimal egri chiziqlar), mustahkamlik, sovuqqa chidamlilik va qabul qilish talablari.\n\n💡 To'g'ri tanlangan donador tarkib yaxshi zichlanadi — yirik va mayda donalar bir-birining orasini to'ldiradi.\n\n📎 PDF fayl kerak bo'lsa — izohda yozing 👇\n\n#normativ #GOST"
+  "text": "📘 GOST 25607-2009 «Avtomobil yo'llari va aerodromlar qoplamalari va asoslari uchun chaqiq tosh-shag'al-qum aralashmalari»\n\nIchida: aralashmalarning donador tarkibi (optimal egri chiziqlar), mustahkamlik, sovuqqa chidamlilik va qabul qilish talablari.\n\n💡 To'g'ri tanlangan donador tarkib yaxshi zichlanadi — yirik va mayda donalar bir-birining orasini to'ldiradi.\n\n📎 Rasmiy PDF — pastda 👇\n\n#normativ #GOST"
  },
  {
   "id": "2026-12-17_2200",
@@ -939,7 +981,7 @@
   "kind": "text",
   "title": "SP 78.13330.2012 Avtomobil yo'llari: qurilish",
   "ready": true,
-  "text": "📘 SP 78.13330.2012 «Avtomobil yo'llari» (yangilangan SNiP 3.06.03-85)\n\nYo'l qurilishi ishlarini bajarish va qabul qilish qoidalari: yer ishlari, asoslar, asfaltbeton va sement-beton qoplamalar, sifat nazorati.\n\n💡 Loyihalash normasi «nima qurish kerak»ni aytadi, bu hujjat esa — «qanday qurish va qanday qabul qilish»ni.\n\n📎 PDF fayl kerak bo'lsa — izohda yozing 👇\n\n#normativ #SP #qurilish"
+  "text": "📘 SP 78.13330.2012 «Avtomobil yo'llari» (yangilangan SNiP 3.06.03-85)\n\nYo'l qurilishi ishlarini bajarish va qabul qilish qoidalari: yer ishlari, asoslar, asfaltbeton va sement-beton qoplamalar, sifat nazorati.\n\n💡 Loyihalash normasi «nima qurish kerak»ni aytadi, bu hujjat esa — «qanday qurish va qanday qabul qilish»ni.\n\n📎 Rasmiy PDF — pastda 👇\n\n#normativ #SP #qurilish"
  },
  {
   "id": "2026-12-19_2200",
@@ -979,7 +1021,7 @@
   "kind": "text",
   "title": "Yo'l toifalari: I dan V gacha",
   "ready": true,
-  "text": "🛣 Yo'l toifalari: I dan V gacha\n\nAvtomobil yo'li toifasi asosan harakat jadalligiga (sutkada o'tadigan mashinalar soniga) va yo'lning ahamiyatiga qarab belgilanadi.\n\n▪️ I toifa — eng jadal magistrallar, ko'p polosali, qarama-qarshi oqimlar ajratilgan.\n▪️ II–III toifa — viloyatlararo va muhim yo'llar.\n▪️ IV–V toifa — mahalliy yo'llar, harakat kam.\n\nToifaga qarab hisobiy tezlik, polosalar soni va kengligi, eng katta qiyalik va eng kichik radiuslar belgilanadi. Aniq qiymatlar — ShNQ 2.05.02-07 jadvallarida.\n\n#bilim #loyihalash"
+  "text": "🛣 Yo'l toifalari: I dan V gacha\n\nAvtomobil yo'li toifasi asosan harakat jadalligiga (sutkada o'tadigan mashinalar soniga) va yo'lning ahamiyatiga qarab belgilanadi.\n\n▪️ I toifa — eng jadal magistrallar, ko'p polosali, qarama-qarshi oqimlar ajratilgan.\n▪️ II–III toifa — viloyatlararo va muhim yo'llar.\n▪️ IV–V toifa — mahalliy yo'llar, harakat kam.\n\nToifaga qarab hisobiy tezlik, polosalar soni va kengligi, eng katta qiyalik va eng kichik radiuslar belgilanadi. Aniq qiymatlar — ShNQ 2.05.02-23 jadvallarida.\n\n#bilim #loyihalash"
  },
  {
   "id": "2026-12-21_1900",
@@ -1019,7 +1061,7 @@
   "kind": "text",
   "title": "GOST 22245-90 Yo'l neft bitumi",
   "ready": true,
-  "text": "📘 GOST 22245-90 «Qovushqoq yo'l neft bitumlari»\n\nIchida: bitum markalari (BND 60/90, BND 90/130 va boshqalar), penetratsiya, yumshash harorati («halqa va shar» usuli), cho'ziluvchanlik, mo'rtlik harorati.\n\n💡 BND 60/90 dagi raqamlar — 25°C dagi penetratsiya oralig'i (igna botishi, 0,1 mm da). Raqam kichik bo'lsa, bitum qattiqroq — issiq iqlim uchun mos.\n\n📎 PDF fayl kerak bo'lsa — izohda yozing 👇\n\n#normativ #GOST #bitum"
+  "text": "📘 GOST 22245-90 «Qovushqoq yo'l neft bitumlari»\n\nIchida: bitum markalari (BND 60/90, BND 90/130 va boshqalar), penetratsiya, yumshash harorati («halqa va shar» usuli), cho'ziluvchanlik, mo'rtlik harorati.\n\n💡 BND 60/90 dagi raqamlar — 25°C dagi penetratsiya oralig'i (igna botishi, 0,1 mm da). Raqam kichik bo'lsa, bitum qattiqroq — issiq iqlim uchun mos.\n\n📎 Rasmiy PDF — pastda 👇\n\n#normativ #GOST #bitum"
  },
  {
   "id": "2026-12-22_2200",
@@ -1074,7 +1116,7 @@
   "kind": "text",
   "title": "Dekabr hujjatlari ro'yxati",
   "ready": true,
-  "text": "📌 Dekabr oyida tanishgan normativ hujjatlar\n\n▪️ ShNQ 2.05.02-07 — Avtomobil yo'llari\n▪️ ShNQ 2.05.03-12 — Ko'priklar va quvurlar\n▪️ GOST 9128-2013 — Asfaltbeton aralashmalari\n▪️ GOST 12801-98 — Sinov usullari\n▪️ GOST 22245-90 — Yo'l bitumi\n▪️ GOST 8267-93 — Chaqiq tosh va shag'al\n▪️ GOST 8736-2014 — Qurilish qumi\n▪️ GOST 25607-2009 — Shag'al-qum aralashmalari\n▪️ SP 34.13330 va SP 78.13330 — Rossiya normalari\n\n🔖 Saqlab qo'ying. Qaysi biri PDF kerak — izohda yozing 👇\n\n#normativ #royxat"
+  "text": "📌 Dekabr oyida tanishgan normativ hujjatlar\n\n▪️ ShNQ 2.05.02-23 — Avtomobil yo'llari\n▪️ ShNQ 2.05.03-22 — Ko'priklar va quvurlar\n▪️ GOST 9128-2013 — Asfaltbeton aralashmalari\n▪️ GOST 12801-98 — Sinov usullari\n▪️ GOST 22245-90 — Yo'l bitumi\n▪️ GOST 8267-93 — Chaqiq tosh va shag'al\n▪️ GOST 8736-2014 — Qurilish qumi\n▪️ GOST 25607-2009 — Shag'al-qum aralashmalari\n▪️ SP 34.13330 va SP 78.13330 — Rossiya normalari\n\n🔖 Saqlab qo'ying. Qaysi biri PDF kerak — izohda yozing 👇\n\n#normativ #royxat"
  },
  {
   "id": "2026-12-24_2200",
@@ -1131,7 +1173,7 @@
   "kind": "text",
   "title": "Yo'l quruvchining eng muhim 5 hujjati",
   "ready": true,
-  "text": "📘 Yo'l quruvchining eng muhim 5 hujjati\n\n1️⃣ ShNQ 2.05.02-07 — loyihalashning asosi\n2️⃣ GOST 9128-2013 — asfaltbeton aralashmalari\n3️⃣ GOST 12801-98 — laboratoriya sinovlari\n4️⃣ GOST 8267-93 — chaqiq tosh\n5️⃣ ShNQ 2.05.03-12 — ko'priklar va quvurlar\n\n🔖 Shu beshtasini bilsangiz, ob'ektdagi savollarning ko'piga javob topasiz.\n\n#normativ"
+  "text": "📘 Yo'l quruvchining eng muhim 5 hujjati\n\n1️⃣ ShNQ 2.05.02-23 — loyihalashning asosi\n2️⃣ GOST 9128-2013 — asfaltbeton aralashmalari\n3️⃣ GOST 12801-98 — laboratoriya sinovlari\n4️⃣ GOST 8267-93 — chaqiq tosh\n5️⃣ ShNQ 2.05.03-22 — ko'priklar va quvurlar\n\n🔖 Shu beshtasini bilsangiz, ob'ektdagi savollarning ko'piga javob topasiz.\n\n#normativ"
  },
  {
   "id": "2026-12-26_2200",
