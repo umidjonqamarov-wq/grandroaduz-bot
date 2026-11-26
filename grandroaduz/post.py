@@ -111,8 +111,10 @@ FOOTER = ("\n\n━━━━━━━━━━━━━━━\n"
           "🛣 <b>Avtomobil Yo'llari UZ</b>\n"
           f"👉 <a href=\"{CH_URL}\">@{USERNAME}</a> — har kuni foydali ma'lumot")
 SHARE = "https://t.me/share/url?" + urllib.parse.urlencode({"url": CH_URL, "text": "Yo'l qurilishi bo'yicha foydali kanal 👇"})
+SITE = "https://umidjonqamarov-wq.github.io/yol-muhandis/"
 BUTTONS = json.dumps({"inline_keyboard": [[{"text": "🔔 Obuna bo'lish", "url": CH_URL},
-                                            {"text": "📤 Do'stga ulashish", "url": SHARE}]]}, ensure_ascii=False)
+                                            {"text": "📤 Do'stga ulashish", "url": SHARE}],
+                                           [{"text": "📚 Normativ kutubxona (sayt)", "url": SITE}]]}, ensure_ascii=False)
 
 
 def fmt(text, raw_html=False):
