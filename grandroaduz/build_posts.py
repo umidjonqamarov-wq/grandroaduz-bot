@@ -31,8 +31,8 @@ add("2026-11-26 19:00", "text", "Yo'l sohasidagi asosiy normativlar ro'yxati", t
 "📘 Yo'l quruvchining asosiy normativ hujjatlari\n\n▪️ ShNQ 2.05.02-07 — Avtomobil yo'llari (loyihalash)\n▪️ ShNQ 2.05.03-12 — Ko'priklar va quvurlar\n▪️ GOST 9128-2013 — Asfaltbeton aralashmalari\n▪️ GOST 12801-98 — Asfaltbeton sinov usullari\n▪️ GOST 22245-90 — Yo'l neft bitumi\n▪️ GOST 8267-93 — Chaqiq tosh va shag'al\n▪️ GOST 8736-2014 — Qurilish qumi\n▪️ GOST 25607-2009 — Shag'al-qum aralashmalari\n\n📎 Keyingi haftalarda har birini fayl bilan joylaymiz. Saqlab qo'ying 🔖",
 "#normativ #ShNQ #GOST"))
 
-add("2026-11-26 22:00", "text", "Dunyo yo'l rekordlari", text=txt(
-"🌍 Dunyodagi yo'l rekordlari — 4 fakt\n\n🚇 Eng uzun avtomobil tunneli — Lerdal (Norvegiya), 24,5 km\n🌉 Eng baland ko'prik — Beypanszyan (Xitoy), daryo ustidan ~565 m\n🗼 Eng baland piloni — Millo viadugi (Fransiya), 343 m\n🛣 Eng uzun ko'prik — Danyan–Kunshan (Xitoy), 164 km\n\nHar biri haqida kanalda alohida post bo'ladi — qaysi biridan boshlaylik? Izohda yozing 👇",
+add("2026-11-26 22:00", "text", "Dunyo yo'l rekordlari — 4 fakt", text=txt(
+"🌍 Dunyodagi yo'l rekordlari — 4 fakt\n\n🚇 Eng uzun avtomobil tunneli — Lerdal (Norvegiya), 24,5 km\n🗼 Eng baland piloni — Millo viadugi (Fransiya), 343 m\n🛤 Eng uzun ko'prik — Danyan–Kunshan (Xitoy), 164,8 km\n🌉 Eng baland ko'prik — Huajiang Grand Canyon (Xitoy), daryo ustidan 625 m, 2025-yilda ochilgan\n\nHar biri haqida kanalda alohida post bo'ladi — qaysi biridan boshlaylik? Izohda yozing 👇",
 "#dunyo_yollari #rekord"))
 
 add("2026-11-27 13:00", "text", "Avtomobil yo'li qanday loyihalanadi: 6 bosqich", text=txt(
@@ -114,8 +114,8 @@ add("2026-12-03 19:00", "text", "GOST 9128-2013", text=txt(
 "📘 GOST 9128-2013 «Asfaltbeton aralashmalari, yo'l va aerodrom asfaltbetoni»\n\nIchida: aralashmalar turlari va markalari, tarkibi, fizik-mexanik ko'rsatkichlari, qabul qilish qoidalari.\n\nKimga kerak: laboratoriya, AB zavodi, texnik nazorat.\n\n📎 PDF fayl kerak bo'lsa — izohda yozing 👇",
 "#normativ #GOST #asfaltbeton"))
 
-add("2026-12-03 22:00", "text", "Beypanszyan ko'prigi", text=txt(
-"🌉 Beypanszyan ko'prigi (Duge), Xitoy\n\nDaryo ustidan 565 metr balandlikda — dunyodagi eng baland ko'prik. Uzunligi 1341 m, 2016-yilda ochilgan.\n\n💡 Bunday chuqur darada oraliq tayanch qo'yib bo'lmaydi, shuning uchun vantli konstruksiya tanlangan.",
+add("2026-12-03 22:00", "text", "Huajiang Grand Canyon ko'prigi, Xitoy", text=txt(
+"🌉 Huajiang Grand Canyon ko'prigi, Xitoy\n\nDaryo ustidan 625 metr balandlikda — dunyodagi eng baland ko'prik. 2025-yil sentabrda ochilgan, uzunligi 2890 m, markaziy oralig'i 1420 m.\n\n💡 Kanyonni aylanib o'tish ilgari qariyb 2 soat olardi — endi 2 daqiqa. Oldingi rekordchi — 565 m lik Beypanszyan ko'prigi — endi ikkinchi o'rinda, u ham Guychjou provinsiyasida.",
 "#dunyo_yollari #koprik"))
 
 add("2026-12-04 13:00", "text", "Geosetka", text=txt(
@@ -180,8 +180,8 @@ Q2 = [
   "Geosetka qatlamlarni mustahkamlaydi va eski yoriqlarning yangi qoplamaga o'tishini sekinlashtiradi."),
  ("Dunyodagi eng uzun avtomobil tunneli — Lerdal (Norvegiya) uzunligi qancha?", ["~11 km", "~16 km", "~24,5 km", "~57 km"], 2,
   "Lerdal tunneli 24,5 km. 57 km — Gotard bazaviy tunneli, lekin u temir yo'l tunneli."),
- ("Daryo ustidan balandligi bo'yicha dunyodagi eng baland ko'prik qaysi?", ["Millo viadugi", "Beypanszyan (Duge) ko'prigi", "Golden Geyt", "Akashi-Kaykyo"], 1,
-  "Xitoydagi Beypanszyan ko'prigi daryo ustidan ~565 m balandlikda, 2016-yilda ochilgan."),
+ ("Daryo ustidan balandligi bo'yicha dunyodagi eng baland ko'prik qaysi?", ["Millo viadugi", "Huajiang Grand Canyon ko'prigi", "Golden Geyt", "Akashi-Kaykyo"], 1,
+  "Xitoydagi Huajiang ko'prigi daryodan 625 m balandda, 2025-yilda ochilgan. Oldingi rekordchi — Beypanszyan (565 m)."),
  ("Suv yo'l asosiga kirib qolsa nima bo'ladi?", ["Asos yumshaydi va chuqurlar paydo bo'ladi", "Yo'l mustahkamlanadi", "Hech narsa bo'lmaydi", "Asfalt qattiqlashadi"], 0,
   "Ho'l asos yukni ko'tara olmaydi: qoplama egiladi, yoriladi, keyin chuqur hosil bo'ladi."),
  ("Qum qo'shimcha qatlamining asosiy xususiyati nima?", ["Suvni yaxshi o'tkazishi (filtratsiya)", "Rangi", "Issiqni saqlashi", "Yopishqoqligi"], 0,

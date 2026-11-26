@@ -20,9 +20,9 @@
   "id": "2026-11-26_2200",
   "at": "2026-11-26 22:00",
   "kind": "text",
-  "title": "Dunyo yo'l rekordlari",
+  "title": "Dunyo yo'l rekordlari — 4 fakt",
   "ready": true,
-  "text": "🌍 Dunyodagi yo'l rekordlari — 4 fakt\n\n🚇 Eng uzun avtomobil tunneli — Lerdal (Norvegiya), 24,5 km\n🌉 Eng baland ko'prik — Beypanszyan (Xitoy), daryo ustidan ~565 m\n🗼 Eng baland piloni — Millo viadugi (Fransiya), 343 m\n🛣 Eng uzun ko'prik — Danyan–Kunshan (Xitoy), 164 km\n\nHar biri haqida kanalda alohida post bo'ladi — qaysi biridan boshlaylik? Izohda yozing 👇\n\n#dunyo_yollari #rekord"
+  "text": "🌍 Dunyodagi yo'l rekordlari — 4 fakt\n\n🚇 Eng uzun avtomobil tunneli — Lerdal (Norvegiya), 24,5 km\n🗼 Eng baland piloni — Millo viadugi (Fransiya), 343 m\n🛤 Eng uzun ko'prik — Danyan–Kunshan (Xitoy), 164,8 km\n🌉 Eng baland ko'prik — Huajiang Grand Canyon (Xitoy), daryo ustidan 625 m, 2025-yilda ochilgan\n\nHar biri haqida kanalda alohida post bo'ladi — qaysi biridan boshlaylik? Izohda yozing 👇\n\n#dunyo_yollari #rekord"
  },
  {
   "id": "2026-11-27_1300",
@@ -214,9 +214,9 @@
   "id": "2026-12-03_2200",
   "at": "2026-12-03 22:00",
   "kind": "text",
-  "title": "Beypanszyan ko'prigi",
+  "title": "Huajiang Grand Canyon ko'prigi, Xitoy",
   "ready": true,
-  "text": "🌉 Beypanszyan ko'prigi (Duge), Xitoy\n\nDaryo ustidan 565 metr balandlikda — dunyodagi eng baland ko'prik. Uzunligi 1341 m, 2016-yilda ochilgan.\n\n💡 Bunday chuqur darada oraliq tayanch qo'yib bo'lmaydi, shuning uchun vantli konstruksiya tanlangan.\n\n#dunyo_yollari #koprik"
+  "text": "🌉 Huajiang Grand Canyon ko'prigi, Xitoy\n\nDaryo ustidan 625 metr balandlikda — dunyodagi eng baland ko'prik. 2025-yil sentabrda ochilgan, uzunligi 2890 m, markaziy oralig'i 1420 m.\n\n💡 Kanyonni aylanib o'tish ilgari qariyb 2 soat olardi — endi 2 daqiqa. Oldingi rekordchi — 565 m lik Beypanszyan ko'prigi — endi ikkinchi o'rinda, u ham Guychjou provinsiyasida.\n\n#dunyo_yollari #koprik"
  },
  {
   "id": "2026-12-04_1300",
@@ -506,12 +506,12 @@
   "question": "🧠 Test 4/10\n\nDaryo ustidan balandligi bo'yicha dunyodagi eng baland ko'prik qaysi?",
   "options": [
    "Millo viadugi",
-   "Beypanszyan (Duge) ko'prigi",
+   "Huajiang Grand Canyon ko'prigi",
    "Golden Geyt",
    "Akashi-Kaykyo"
   ],
   "correct": 1,
-  "explanation": "Xitoydagi Beypanszyan ko'prigi daryo ustidan ~565 m balandlikda, 2016-yilda ochilgan."
+  "explanation": "Xitoydagi Huajiang ko'prigi daryodan 625 m balandda, 2025-yilda ochilgan. Oldingi rekordchi — Beypanszyan (565 m)."
  },
  {
   "id": "2026-12-06_1900_q05",
@@ -1046,7 +1046,7 @@
   "question": "📊 Oy davomida ko'rgan ko'priklardan qaysi biri eng chiroyli?",
   "options": [
    "Millo viadugi",
-   "Beypanszyan ko'prigi",
+   "Huajiang ko'prigi",
    "Gonkong–Chjuxay–Makao",
    "Atlantika yo'li",
    "Øresund"
@@ -1139,7 +1139,7 @@
   "kind": "text",
   "title": "Oyning eng qiziq 5 ta yo'li va ko'prigi",
   "ready": true,
-  "text": "🌍 Dekabr oyida ko'rgan eng qiziq inshootlar\n\n🌉 Beypanszyan — daryo ustidan ~565 m\n🗼 Millo viadugi — piloni 343 m\n🌊 Gonkong–Chjuxay–Makao — 55 km, dengiz ostida tunnel\n🚇 Lerdal — 24,5 km lik tunnel\n🏔 Stelvio — 48 ta serpantin\n\nQaysi biriga borib ko'rishni xohlardingiz? 👇\n\n#dunyo_yollari"
+  "text": "🌍 Dekabr oyida ko'rgan eng qiziq inshootlar\n\n🌉 Huajiang — daryo ustidan 625 m\n🗼 Millo viadugi — piloni 343 m\n🌊 Gonkong–Chjuxay–Makao — 55 km, dengiz ostida tunnel\n🚇 Lerdal — 24,5 km lik tunnel\n🏔 Stelvio — 48 ta serpantin\n\nQaysi biriga borib ko'rishni xohlardingiz? 👇\n\n#dunyo_yollari"
  },
  {
   "id": "2026-12-27_1300",

@@ -172,7 +172,7 @@ def register(add, txt):
       "#bilim #koprik")
     add("2026-12-23 19:00", "poll", "So'rovnoma: eng chiroyli ko'prik",
         question="📊 Oy davomida ko'rgan ko'priklardan qaysi biri eng chiroyli?",
-        options=["Millo viadugi", "Beypanszyan ko'prigi", "Gonkong–Chjuxay–Makao", "Atlantika yo'li", "Øresund"])
+        options=["Millo viadugi", "Huajiang ko'prigi", "Gonkong–Chjuxay–Makao", "Atlantika yo'li", "Øresund"])
     T("2026-12-23 22:00", "text", "Yangilik: yangi sement-beton ichki yo'llar loyihasi",
       "📰 Osiyo taraqqiyot banki bilan sement-beton ichki yo'llar loyihasi\n\nPrezidentning 2024-yil 15-apreldagi PQ-157-son qarori asosida Osiyo taraqqiyot banki ishtirokida «Sement-beton qoplamali ichki yo'llarni qurish» loyihasi amalga oshirilmoqda. Sirdaryo va Jizzax viloyatlari lotlari bo'yicha tenderlar o'tkazilgan.\n\n💬 Mutaxassis fikri: ichki yo'llarda sement-beton — uzoq muddatli tanlov. Asosiysi — choklarni to'g'ri kesish va asosni yaxshi tayyorlash.\n\nManba: gov.uz (Avtomobil yo'llari qo'mitasi)",
       "#yangilik #sement_beton")
@@ -204,7 +204,7 @@ def register(add, txt):
       "📘 Yo'l quruvchining eng muhim 5 hujjati\n\n1️⃣ ShNQ 2.05.02-07 — loyihalashning asosi\n2️⃣ GOST 9128-2013 — asfaltbeton aralashmalari\n3️⃣ GOST 12801-98 — laboratoriya sinovlari\n4️⃣ GOST 8267-93 — chaqiq tosh\n5️⃣ ShNQ 2.05.03-12 — ko'priklar va quvurlar\n\n🔖 Shu beshtasini bilsangiz, ob'ektdagi savollarning ko'piga javob topasiz.",
       "#normativ")
     T("2026-12-26 22:00", "text", "Oyning eng qiziq 5 ta yo'li va ko'prigi",
-      "🌍 Dekabr oyida ko'rgan eng qiziq inshootlar\n\n🌉 Beypanszyan — daryo ustidan ~565 m\n🗼 Millo viadugi — piloni 343 m\n🌊 Gonkong–Chjuxay–Makao — 55 km, dengiz ostida tunnel\n🚇 Lerdal — 24,5 km lik tunnel\n🏔 Stelvio — 48 ta serpantin\n\nQaysi biriga borib ko'rishni xohlardingiz? 👇",
+      "🌍 Dekabr oyida ko'rgan eng qiziq inshootlar\n\n🌉 Huajiang — daryo ustidan 625 m\n🗼 Millo viadugi — piloni 343 m\n🌊 Gonkong–Chjuxay–Makao — 55 km, dengiz ostida tunnel\n🚇 Lerdal — 24,5 km lik tunnel\n🏔 Stelvio — 48 ta serpantin\n\nQaysi biriga borib ko'rishni xohlardingiz? 👇",
       "#dunyo_yollari")
 
     T("2026-12-27 13:00", "text", "Bugun 19:00 da 10 ta test — e'lon",
