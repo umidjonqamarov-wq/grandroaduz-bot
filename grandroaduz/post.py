@@ -26,6 +26,30 @@ if os.environ.get("NOW"):
 else:
     now = datetime.datetime.utcnow() + datetime.timedelta(hours=5)  # Toshkent
 
+if os.environ.get("CHECK") == "1":
+    # Hech narsa joylamaydi: bot, kanal va admin huquqini tekshiradi
+    def get(m, **q):
+        u = f"https://api.telegram.org/bot{tok}/{m}?" + urllib.parse.urlencode(q)
+        try:
+            return json.load(urllib.request.urlopen(u, timeout=30))
+        except urllib.error.HTTPError as e:
+            return json.loads(e.read().decode(errors="replace"))
+    me = get("getMe")
+    if not me.get("ok"):
+        sys.exit("Token noto'g'ri: " + str(me.get("description")))
+    print("Bot:", "@" + me["result"]["username"])
+    chat = get("getChat", chat_id=ch)
+    if not chat.get("ok"):
+        sys.exit("Kanal topilmadi: " + str(chat.get("description")))
+    print("Kanal:", chat["result"].get("title"))
+    mem = get("getChatMember", chat_id=ch, user_id=me["result"]["id"])
+    r = mem.get("result", {})
+    print("Holati:", r.get("status"), "| post joylash huquqi:", r.get("can_post_messages"))
+    if r.get("status") != "administrator" or not r.get("can_post_messages"):
+        sys.exit("Bot kanalda admin emas yoki post joylash huquqi yo'q")
+    print("TEKSHIRUV OK — hammasi tayyor")
+    sys.exit(0)
+
 posts = json.load(open(f"{D}/posts.json", encoding="utf-8"))
 sp = f"{D}/state.json"
 st = json.load(open(sp)) if os.path.exists(sp) else {"sent": []}

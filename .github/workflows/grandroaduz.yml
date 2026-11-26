@@ -5,7 +5,12 @@ name: grandroaduz — avtopost
 on:
   schedule:
     - cron: "2,27 8,14,16,17 * * *"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      check:
+        description: "Faqat tekshirish (hech narsa joylamaydi)"
+        type: boolean
+        default: true
 permissions:
   contents: write
 concurrency:
@@ -21,6 +26,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHANNEL: "@grandroaduz"
+          CHECK: ${{ inputs.check && '1' || '' }}
         run: python3 grandroaduz/post.py
       - name: Holatni saqlash
         if: always()
