@@ -177,7 +177,7 @@ if PREVIEW:
     if not DRY:
         json.dump(st, open(sp, "w"), indent=0)
     sys.exit(0)
-digest_due = now.hour == 8 and st.get("digest") != now.strftime("%Y-%m-%d")
+digest_due = 8 <= now.hour < 12 and st.get("digest") != now.strftime("%Y-%m-%d")
 if os.environ.get("DIGEST") == "1" or (digest_due and owner):
     # Ertalabki eslatma: bugungi postlar ro'yxati — egasiga shaxsiy xabar
     if not owner:
