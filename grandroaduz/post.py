@@ -16,6 +16,17 @@ import os, sys, json, time, glob, datetime, mimetypes, urllib.request, urllib.pa
 
 D = os.path.dirname(os.path.abspath(__file__))
 DRY = os.environ.get("DRY_RUN") == "1"
+# push orqali ishga tushirilganda buyruqlar grandroaduz/run.json dan olinadi
+if os.environ.get("GITHUB_EVENT_NAME") == "push":
+    try:
+        _run = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "run.json")))
+        for _k in ("profile", "digest", "preview", "notify"):
+            if _run.get(_k):
+                os.environ[_k.upper()] = "1" if _run[_k] is True else str(_run[_k])
+        os.environ["CHECK"] = ""
+        print("run.json:", {k: v for k, v in _run.items() if k != "at"})
+    except FileNotFoundError:
+        pass
 tok = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
 if not tok and not DRY:
     sys.exit("TELEGRAM_BOT_TOKEN yo'q")

@@ -8,6 +8,10 @@ on:
     # Har 15 daqiqada, faqat post soatlarida (UTC). GitHub jadvalni kechiktirsa ham
     # 3 soatlik oyna ichida keyingi run postni chiqaradi.
     - cron: "*/15 3,4,8,9,10,14,15,16,17,18,19 * * *"
+  # Zaxira ishga tushirish: grandroaduz/run.json o'zgarganda (git push orqali)
+  push:
+    branches: [main]
+    paths: ["grandroaduz/run.json"]
   workflow_dispatch:
     inputs:
       check:
