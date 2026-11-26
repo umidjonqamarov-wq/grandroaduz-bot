@@ -121,6 +121,9 @@ def fmt(text, raw_html=False):
 
 def fetch(url, name):
     """Hujjatni (PDF) runner'ga yuklab oladi; muvaffaqiyatsiz bo'lsa None."""
+    local = os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs", name)
+    if os.path.exists(local):
+        return local
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
         data = urllib.request.urlopen(req, timeout=90).read()
@@ -145,8 +148,8 @@ def send_docs(p, chat=None):
         if path:
             files[f"f{i}"] = path
             media.append({"type": "document", "media": f"attach://f{i}", "caption": d.get("caption", ""), "parse_mode": "HTML"})
-        else:  # Telegram o'zi URL dan olishga urinadi
-            media.append({"type": "document", "media": d["url"], "caption": d.get("caption", ""), "parse_mode": "HTML"})
+    if not media:
+        return
     fields = {"chat_id": chat or ch, "disable_notification": "true", "media": json.dumps(media, ensure_ascii=False)}
     b = uuid.uuid4().hex
     body = b""
