@@ -129,9 +129,29 @@ def send(p):
     return r
 
 
-if os.environ.get("DIGEST") == "1":
+def find_owner():
+    # Botga birinchi bo'lib /start yozgan shaxsiy chat — egasi. Bir marta saqlanadi.
+    if st.get("owner") or DRY:
+        return st.get("owner")
+    try:
+        u = f"https://api.telegram.org/bot{tok}/getUpdates?" + urllib.parse.urlencode({"allowed_updates": '["message","my_chat_member"]'})
+        for x in json.load(urllib.request.urlopen(u, timeout=30)).get("result", []):
+            c = (x.get("message") or {}).get("chat", {})
+            if c.get("type") == "private":
+                st["owner"] = c["id"]
+                print("Egasi aniqlandi:", c.get("first_name"))
+                return c["id"]
+    except Exception as e:
+        print("getUpdates xato:", str(e).replace(tok, "***"))
+    return None
+
+
+owner = os.environ.get("OWNER_CHAT_ID", "").strip() or find_owner()
+digest_due = now.hour == 8 and st.get("digest") != now.strftime("%Y-%m-%d")
+if os.environ.get("DIGEST") == "1" or (digest_due and owner):
     # Ertalabki eslatma: bugungi postlar ro'yxati — egasiga shaxsiy xabar
-    owner = os.environ.get("OWNER_CHAT_ID", "").strip() or sys.exit("OWNER_CHAT_ID yo'q")
+    if not owner:
+        sys.exit("Egasining chat id'si yo'q — botga /start yozing")
     today = now.strftime("%Y-%m-%d")
     kun = ["Dushanba", "Seshanba", "Chorshanba", "Payshanba", "Juma", "Shanba", "Yakshanba"][now.weekday()]
     lines, groups = [], {}
@@ -160,7 +180,9 @@ if os.environ.get("DIGEST") == "1":
         text = f"☀️ Bugun, {now.strftime('%d.%m')} ({kun}) — rejada post yo'q."
     api("sendMessage", {"chat_id": owner, "text": text})
     print(text)
-    sys.exit(0)
+    st["digest"] = now.strftime("%Y-%m-%d")
+    if not DRY:
+        json.dump(st, open(sp, "w"), indent=0)
 
 sent_any = False
 for p in sorted(posts, key=lambda x: (x["at"], x["id"])):

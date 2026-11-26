@@ -1,16 +1,22 @@
 name: grandroaduz — avtopost
-# Toshkent = UTC+5. 13:00 / 19:00 / 21:00 / 22:00 Toshkent = 08 / 14 / 16 / 17 UTC.
+# Toshkent = UTC+5. 08:00 da egasiga bugungi postlar ro'yxati yuboriladi.
+# 13:00 / 19:00 / 21:00 / 22:00 Toshkent = 08 / 14 / 16 / 17 UTC.
 # Har slotda 2 marta (:02 va :27) ishga tushadi — GitHub kechiksa ham post qolib ketmaydi;
 # state.json takroriy yuborishga yo'l qo'ymaydi.
 on:
   schedule:
     - cron: "2,27 8,14,16,17 * * *"
+    - cron: "2,27 3 * * *"   # 08:00 Toshkent — ertalabki eslatma
   workflow_dispatch:
     inputs:
       check:
         description: "Faqat tekshirish (hech narsa joylamaydi)"
         type: boolean
         default: true
+      digest:
+        description: "Bugungi postlar ro'yxatini hozir menga yuborish"
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -27,6 +33,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHANNEL: "@grandroaduzb"
           CHECK: ${{ inputs.check && '1' || '' }}
+          DIGEST: ${{ inputs.digest && '1' || '' }}
         run: python3 grandroaduz/post.py
       - name: Holatni saqlash
         if: always()
