@@ -195,7 +195,8 @@ def _send(p, chat=None):
     if m is None:
         return api("sendMessage", dict(base, text=text, disable_web_page_preview="true"))
     method, field, path = m
-    if len(text) <= 1024:
+    import re as _re
+    if len(html.unescape(_re.sub(r'<[^>]+>', '', text))) <= 1024:
         return api(method, dict(base, caption=text), field, path)
     r = api(method, {k2: v for k2, v in base.items() if k2 not in ("parse_mode", "reply_markup")}, field, path)
     api("sendMessage", dict(base, text=text, disable_web_page_preview="true"))
