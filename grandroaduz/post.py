@@ -240,7 +240,7 @@ def find_owner():
 owner = os.environ.get("OWNER_CHAT_ID", "").strip() or find_owner()
 PREVIEW = os.environ.get("PREVIEW", "").strip()
 NOTIFY = os.environ.get("NOTIFY", "").strip()
-SITE_URL = "https://umidjonqamarov-wq.github.io/avtomobil-yollari.github.io/"  # sayt manbasi (ma'lumotlar shu yerda)
+SITE_URL = "https://avtomobil-yollari.github.io/"
 if os.environ.get("SITE_URL_OVERRIDE"):
     SITE_URL = os.environ["SITE_URL_OVERRIDE"]
 if NOTIFY:
