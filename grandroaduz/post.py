@@ -12,6 +12,9 @@ DRY_RUN=1 — hech narsa yubormay, nima yuborilishini ko'rsatadi.
 NOW="2026-11-29 13:05" — sinov uchun vaqtni almashtiradi.
 """
 import tempfile
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from alifbo import yangi
 import os, sys, json, time, glob, datetime, mimetypes, urllib.request, urllib.parse, uuid
 
 D = os.path.dirname(os.path.abspath(__file__))
@@ -124,12 +127,13 @@ FOOTER = ("\n\n━━━━━━━━━━━━━━━\n"
 SHARE = "https://t.me/share/url?" + urllib.parse.urlencode({"url": CH_URL, "text": "Yo'l qurilishi bo'yicha foydali kanal 👇"})
 SITE = "https://avtomobil-yollari.github.io/"
 BUTTONS = json.dumps({"inline_keyboard": [[{"text": "🔔 Obuna", "url": CH_URL},
-                                            {"text": "📤 Ulashish", "url": SHARE},
+                                            {"text": "📤 Ulaşiş", "url": SHARE},
                                             {"text": "🌐 Sayt", "url": SITE}]]}, ensure_ascii=False)
 
 
 def fmt(text, raw_html=False):
-    return (text if raw_html else html.escape(text, quote=False)) + FOOTER
+    # Barcha postlar yangi o'zbek lotin alifbosida (O'RQ-1184): ö, ğ, ş, ç, ʼ
+    return yangi((text if raw_html else html.escape(text, quote=False)) + FOOTER)
 
 
 def fetch(url, name):
@@ -192,11 +196,11 @@ def _send(p, chat=None):
     base = {"chat_id": chat or ch, "disable_notification": "true"}
     k = p["kind"]
     if k in ("poll", "quiz"):
-        f = dict(base, question=p["question"],
-                 options=json.dumps([{"text": o} for o in p["options"]], ensure_ascii=False),
+        f = dict(base, question=yangi(p["question"]),
+                 options=json.dumps([{"text": yangi(o)} for o in p["options"]], ensure_ascii=False),
                  is_anonymous="true")
         if k == "quiz":
-            f.update(type="quiz", correct_option_id=p["correct"], explanation=p.get("explanation", ""))
+            f.update(type="quiz", correct_option_id=p["correct"], explanation=yangi(p.get("explanation", "")))
         else:
             f["reply_markup"] = BUTTONS
             if p.get("multiple"):
