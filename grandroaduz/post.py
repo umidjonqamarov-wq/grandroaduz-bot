@@ -114,8 +114,8 @@ BUTTONS = json.dumps({"inline_keyboard": [[{"text": "🔔 Obuna bo'lish", "url":
                                             {"text": "📤 Do'stga ulashish", "url": SHARE}]]}, ensure_ascii=False)
 
 
-def fmt(text):
-    return html.escape(text, quote=False) + FOOTER
+def fmt(text, raw_html=False):
+    return (text if raw_html else html.escape(text, quote=False)) + FOOTER
 
 
 def send(p, chat=None):
@@ -132,7 +132,7 @@ def send(p, chat=None):
             if p.get("multiple"):
                 f["allows_multiple_answers"] = "true"
         return api("sendPoll", f)
-    text = fmt(p["text"])
+    text = fmt(p["text"], p.get("html"))
     base = dict(base, parse_mode="HTML", reply_markup=BUTTONS)
     m = media_for(p["id"])
     if m is None:
