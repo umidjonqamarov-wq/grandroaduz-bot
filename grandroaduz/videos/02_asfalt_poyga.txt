@@ -1,0 +1,28 @@
+02 — ASFALT: ISSIQLIK BILAN POYGA (post: 2026-11-26 22:00, 01-videoning o'rniga)
+
+Ohang: jiddiy, muhandislik, aqlli tomoshabin uchun. Bitta mavzu, barcha kadrlar asfalt yotqizish jarayonidan.
+
+HOOK variantlari (100 ball):
+1. "Asfalt yotqizilgan soniyadan ortga sanoq boshlanadi." — 84 (qiziqish bo'shlig'i, aniq obraz, klishe yo'q)
+2. "Katokchi nega shoshadi?" — 72
+3. "Sakson daraja — asfalt uchun nuqta." — 66
+Tanlandi: 1
+
+DIKTOR MATNI (~80 so'z):
+Asfalt yotqizilgan soniyadan ortga sanoq boshlanadi.
+U bir yuz qirq — bir yuz oltmish daraja issiqlikda yotqiziladi.
+Katoklar uni sovib ulgurmasidan zichlashi kerak.
+Taxminan sakson darajada bitum qotadi. Shundan keyin hech qanday katok uni zichlay olmaydi.
+Yupqa qatlamda bu vaqt ba'zan o'n daqiqadan ham kam.
+Xatoning narxi katta: havo bo'shlig'i bir foizga oshsa, yo'l umri taxminan o'n foizga qisqaradi.
+Eng qizig'i — eski asfalt chiqindi emas. AQShda qirib olingan asfaltning to'qson to'rt foizi yangi yo'lga qaytadi.
+Sizning obyektingizda zichlik qanday tekshiriladi? Izohda yozing.
+
+EKRANDAGI KATTA MATN: 140–160°C / ≈80°C / <10 daq / +1% → −10% / 94% / @yol_muhandis
+
+MANBALAR:
+- Yotqizish/zichlash harorati 140–160°C: FHWA (FHWA-RD-02-016, kompaksiya harorati jadvallari), Asphalt Institute
+- To'xtash (cessation) harorati ≈79°C (175°F): TxDOT Pavement Design Manual 8.4; NAPA Asphalt Pavement Handbook 8.4
+- "Odatda 10 daqiqadan kam" (yupqa qatlam / sovuq sharoit): TxDOT PDM, Section 7 Placement
+- Havo bo'shlig'i +1% (7% dan yuqori) → umr ~10% kam: TxDOT PDM 8.3 (Linden va b., 1989); NCAT (Auburn, 2016); SWOV
+- Qirib olingan asfaltning 94%+ yangi qoplamaga: NAPA/FHWA so'rovi (2019), driveasphalt.org

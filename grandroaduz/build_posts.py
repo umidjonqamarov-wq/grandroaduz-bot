@@ -31,9 +31,9 @@ add("2026-11-26 19:00", "text", "Yo'l sohasidagi asosiy normativlar ro'yxati", t
 "📘 Yo'l quruvchining asosiy normativ hujjatlari\n\n▪️ ShNQ 2.05.02-07 — Avtomobil yo'llari (loyihalash)\n▪️ ShNQ 2.05.03-12 — Ko'priklar va quvurlar\n▪️ GOST 9128-2013 — Asfaltbeton aralashmalari\n▪️ GOST 12801-98 — Asfaltbeton sinov usullari\n▪️ GOST 22245-90 — Yo'l neft bitumi\n▪️ GOST 8267-93 — Chaqiq tosh va shag'al\n▪️ GOST 8736-2014 — Qurilish qumi\n▪️ GOST 25607-2009 — Shag'al-qum aralashmalari\n\n📎 Keyingi haftalarda har birini fayl bilan joylaymiz. Saqlab qo'ying 🔖",
 "#normativ #ShNQ #GOST"))
 
-add("2026-11-26 22:00", "text", "Dunyo yo'l rekordlari — 4 fakt", text=txt(
-"🌍 Dunyodagi yo'l rekordlari — 4 fakt\n\n🚇 Eng uzun avtomobil tunneli — Lerdal (Norvegiya), 24,5 km\n🗼 Eng baland piloni — Millo viadugi (Fransiya), 343 m\n🛤 Eng uzun ko'prik — Danyan–Kunshan (Xitoy), 164,8 km\n🌉 Eng baland ko'prik — Huajiang Grand Canyon (Xitoy), daryo ustidan 625 m, 2025-yilda ochilgan\n\nHar biri haqida kanalda alohida post bo'ladi — qaysi biridan boshlaylik? Izohda yozing 👇",
-"#dunyo_yollari #rekord"))
+add("2026-11-26 22:00", "text", "Asfalt: issiqlik bilan poyga (video)", text=txt(
+"🔥 Asfalt: issiqlik bilan poyga\n\nAsfalt yotqizilgan paytdan ortga sanoq boshlanadi:\n\n🌡 140–160°C — yotqizish harorati\n🧊 ≈80°C — bitum qotadi, katok endi zichlay olmaydi\n⏱ Yupqa qatlamda bu oyna ba'zan 10 daqiqadan ham qisqa\n📉 Havo bo'shlig'i +1% (7% dan yuqori) — yo'l umri taxminan −10%\n♻️ AQShda qirib olingan asfaltning 94% yangi yo'lga qaytadi\n\nManbalar: TxDOT, NCAT, NAPA\n\nSizning obyektingizda zichlik qanday tekshiriladi — yadro zichlik o'lchagich, keren yoki boshqa usul? Izohda yozing 👇",
+"#asfalt #zichlash #yol_qurilishi"))
 
 add("2026-11-27 13:00", "text", "Avtomobil yo'li qanday loyihalanadi: 6 bosqich", text=txt(
 "📐 Avtomobil yo'li qanday loyihalanadi? 6 bosqich\n\n1️⃣ Izlanishlar — geodezik s'yomka, geologiya, gidrologiya.\n2️⃣ Trassa tanlash — bir nechta variant, eng arzon va xavfsizi tanlanadi.\n3️⃣ Plan — to'g'ri qismlar, egri chiziqlar va radiuslar.\n4️⃣ Bo'ylama profil — yo'lning balandligi, qiyaliklar, kesma va to'kmalar.\n5️⃣ Ko'ndalang kesimlar — harakat qismi, yo'l yoqasi, ariqlar, qatlamlar.\n6️⃣ Smeta va ekspertiza — hajmlar, narx va davlat ekspertizasidan o'tkazish.\n\nKeyingi postlarda har bir bosqichni alohida ochamiz.",
