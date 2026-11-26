@@ -342,6 +342,14 @@ if os.environ.get("DIGEST") == "1" or (digest_due and owner):
 if os.environ.get("PROFILE") == "1":
     # Kanal bio'si va avatarini yangilash (bot uchun "Kanal profilini o'zgartirish" huquqi kerak)
     desc = open(f"{D}/profile/description.txt", encoding="utf-8").read().strip()
+    # Botning o'z profili — kanal nomiga moslab
+    for m, f in (("setMyName", {"name": "Avtomobil Yo'llari UZ"}),
+                 ("setMyShortDescription", {"short_description": "Avtomobil Yo'llari UZ kanali boti · t.me/yol_muhandis · avtomobil-yollari.github.io"}),
+                 ("setMyDescription", {"description": "Avtomobil Yo'llari UZ — yo'l loyihalash va qurilishi bo'yicha kanal.\n\nKanal: https://t.me/yol_muhandis\nSayt: https://avtomobil-yollari.github.io/"})):
+        try:
+            api(m, f); print(m, "ok")
+        except Exception as e:
+            print(m, "xato:", e)
     try:
         api("setChatDescription", {"chat_id": ch, "description": desc})
         print("Bio yangilandi")
@@ -349,9 +357,9 @@ if os.environ.get("PROFILE") == "1":
         print("Bio o'zgarmadi:", e)
     try:
         api("setChatPhoto", {"chat_id": ch}, "photo", f"{D}/profile/avatar.png")
+        print("Avatar yangilandi")
     except Exception as e:
         print("Avatar o'zgarmadi:", e)
-    print("Avatar yangilandi")
     sys.exit(0)
 
 sent_any = False
