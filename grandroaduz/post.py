@@ -23,7 +23,7 @@ DRY = os.environ.get("DRY_RUN") == "1"
 if os.environ.get("GITHUB_EVENT_NAME") == "push":
     try:
         _run = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "run.json")))
-        for _k in ("profile", "digest", "preview", "notify", "izoh"):
+        for _k in ("profile", "digest", "preview", "notify", "izoh", "test"):
             if _run.get(_k):
                 os.environ[_k.upper()] = "1" if _run[_k] is True else str(_run[_k])
         os.environ["CHECK"] = ""
@@ -130,6 +130,7 @@ ROW = [{"text": "🔔 Obuna", "url": CH_URL},
        {"text": "📤 Ulaşiş", "url": SHARE},
        {"text": "🌐 Sayt", "url": SITE}]
 BUTTONS = json.dumps({"inline_keyboard": [ROW]}, ensure_ascii=False)
+GROUP_MSGS = []  # guruhga avtomatik o'tgan nusxalar (chat_id, message_id)
 KB_MID = []  # tugmali yuborilgan kanal xabarlari (izoh tugmasi uchun)
 
 
@@ -152,7 +153,7 @@ def add_comment_button(mid):
             fo = m.get("forward_origin") or {}
             src = fo.get("message_id") or m.get("forward_from_message_id")
             if m.get("is_automatic_forward") and src == mid:
-                g = m["chat"]; gid = m["message_id"]
+                g = m["chat"]; gid = m["message_id"]; GROUP_MSGS.append((g["id"], gid))
                 url = (f"https://t.me/{g['username']}/{gid}?thread={gid}" if g.get("username")
                        else f"https://t.me/c/{str(g['id'])[4:]}/{gid}?thread={gid}")
                 kb = json.dumps({"inline_keyboard": [ROW, [{"text": "💬 Izoh yozish", "url": url}]]}, ensure_ascii=False)
@@ -381,6 +382,24 @@ if os.environ.get("DIGEST") == "1" or (digest_due and owner):
     if not DRY:
         json.dump(st, open(sp, "w"), indent=0)
 
+
+if os.environ.get("TEST"):
+    # Sinov: postni kanalga yuboradi, 60 soniyadan keyin o'chiradi; state.json ga yozilmaydi
+    import time as _t
+    tp = next((x for x in posts if x.get("id") == os.environ["TEST"]), None)
+    if not tp:
+        sys.exit("Post topilmadi: " + os.environ["TEST"])
+    send(tp)
+    mids = list(KB_MID)
+    print("sinov yuborildi:", mids, GROUP_MSGS)
+    _t.sleep(60)
+    for gch, gid in GROUP_MSGS:
+        try: api("deleteMessage", {"chat_id": gch, "message_id": gid})
+        except Exception as e: print("guruh o'chirish:", e)
+    for mid in mids:
+        try: api("deleteMessage", {"chat_id": ch, "message_id": mid}); print("o'chirildi", mid)
+        except Exception as e: print("o'chirish xato:", e)
+    sys.exit(0)
 
 if os.environ.get("IZOH"):
     # Avval yuborilgan postlarga izoh tugmasini qo'shish: run.json {"izoh": "12,13,14"}
