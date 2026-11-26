@@ -38,14 +38,14 @@ if os.environ.get("CHECK") == "1":
     if not me.get("ok"):
         sys.exit("Token noto'g'ri: " + str(me.get("description")))
     print("Bot:", "@" + me["result"]["username"])
-    for u in get("getUpdates").get("result", []):
+    for u in get("getUpdates", allowed_updates='["message","my_chat_member"]').get("result", []):
         c = (u.get("message") or {}).get("chat", {})
         if c.get("type") == "private":
             print("Shaxsiy chat id:", c.get("id"), "|", c.get("first_name"))
     chat = get("getChat", chat_id=ch)
     if not chat.get("ok"):
         print("Kanal topilmadi:", chat.get("description"), "| bot qo'shilgan chatlar:")
-        for u in get("getUpdates", allowed_updates='["my_chat_member"]').get("result", []):
+        for u in get("getUpdates", allowed_updates='["message","my_chat_member"]').get("result", []):
             c = (u.get("my_chat_member") or {}).get("chat", {})
             if c:
                 print("  id:", c.get("id"), "| nomi:", c.get("title"), "| username:", c.get("username"))
