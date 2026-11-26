@@ -5,8 +5,10 @@ from PIL import Image, ImageDraw, ImageFont
 
 W, H, S = 1080, 1350, 2           # S — supersampling
 FPS = 30
-INTRO, STAGE, OUTRO = 3.5, 5.0, 4.5
-DUR = INTRO + 6 * STAGE + OUTRO
+# sahnalar diktor ovoziga moslangan (soniya)
+STARTS = [0.0, 4.49, 12.33, 19.43, 24.62, 30.94, 36.64, 42.82]   # intro, 1..6, outro
+DUR = 49.5
+INTRO = STARTS[1]
 OUT = sys.argv[1] if len(sys.argv) > 1 else "out.mp4"
 
 F = "/usr/share/fonts/opentype/inter/"
@@ -207,9 +209,11 @@ def frame(tt):
             if ph < a: dr.rectangle([P(540 - w, yy), P(540 + w, yy + h)], fill=Y)
         text(dr, (540, 330), "Avtomobil yöli", font("Black", 84), WHITE, "mm", ease(k * 3))
         text(dr, (540, 430), "qanday loyihalanadi?", font("Black", 74), Y, "mm", ease(k * 3 - 0.3))
-        text(dr, (540, 560), "6 ta bosqiç — 30 soniyada", font("SemiBold", 38), MUTED, "mm", ease(k * 3 - 0.8))
-    elif tt < INTRO + 6 * STAGE:
-        i = int((tt - INTRO) // STAGE); k = (tt - INTRO - i * STAGE) / STAGE
+        text(dr, (540, 560), "6 ta bosqiç", font("SemiBold", 38), MUTED, "mm", ease(k * 3 - 0.8))
+    elif tt < STARTS[7]:
+        i = max(j for j in range(1, 7) if STARTS[j] <= tt) - 1
+        STAGE = STARTS[i + 2] - STARTS[i + 1]
+        k = (tt - STARTS[i + 1]) / STAGE
         dots(dr, i, k)
         out = ease((k - 0.93) * 14)  # oxirida söniş
         al = 1 - out
@@ -229,7 +233,7 @@ def frame(tt):
         im = Image.blend(im, layer, al) if al < 1 else layer
         dr = ImageDraw.Draw(im)
     else:
-        k = (tt - INTRO - 6 * STAGE) / OUTRO
+        k = (tt - STARTS[7]) / (DUR - STARTS[7])
         dots(dr, 6, 1)
         text(dr, (540, 420), "Har bir bosqiçni", font("Black", 66), WHITE, "mm", ease(k * 4))
         text(dr, (540, 505), "alohida oçamiz", font("Black", 66), Y, "mm", ease(k * 4 - 0.3))
