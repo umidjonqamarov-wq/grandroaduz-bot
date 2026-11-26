@@ -24,7 +24,7 @@ WINDOW = datetime.timedelta(hours=3)
 if os.environ.get("NOW"):
     now = datetime.datetime.strptime(os.environ["NOW"], "%Y-%m-%d %H:%M")
 else:
-    now = datetime.datetime.utcnow() + datetime.timedelta(hours=5)  # Toshkent
+    now = datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None) + datetime.timedelta(hours=5)  # Toshkent
 
 if os.environ.get("CHECK") == "1":
     # Hech narsa joylamaydi: bot, kanal va admin huquqini tekshiradi
@@ -40,7 +40,12 @@ if os.environ.get("CHECK") == "1":
     print("Bot:", "@" + me["result"]["username"])
     chat = get("getChat", chat_id=ch)
     if not chat.get("ok"):
-        sys.exit("Kanal topilmadi: " + str(chat.get("description")))
+        print("Kanal topilmadi:", chat.get("description"), "| bot qo'shilgan chatlar:")
+        for u in get("getUpdates", allowed_updates='["my_chat_member"]').get("result", []):
+            c = (u.get("my_chat_member") or {}).get("chat", {})
+            if c:
+                print("  id:", c.get("id"), "| nomi:", c.get("title"), "| username:", c.get("username"))
+        sys.exit(1)
     print("Kanal:", chat["result"].get("title"))
     mem = get("getChatMember", chat_id=ch, user_id=me["result"]["id"])
     r = mem.get("result", {})
