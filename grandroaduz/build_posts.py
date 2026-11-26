@@ -67,17 +67,19 @@ add("2026-11-30 19:00", "poll", "So'rovnoma: qaysi dasturda ishlaysiz?", multipl
     question="🖥 Yo'l loyihalashda qaysi dasturlardan foydalanasiz? (bir nechtasini tanlash mumkin)",
     options=["AutoCAD", "Civil 3D", "Credo", "Robur", "Topomatic", "Excel / qo'lda", "Boshqa"])
 
-add("2026-11-30 22:00", "text", "Yangilik (shablon — to'ldiring)", ready=False, text="")
+add("2026-11-30 22:00", "text", "Yangilik: Urganch–Xiva pulli yo'li", text=txt(
+"📰 Urganch–Xiva pulli yo'lidan kuniga 1700 ga yaqin avtomobil o'tmoqda\n\nO'zbekistondagi birinchi pulli yo'l — 35 km, 4 tasmali Urganch–Xiva trassasi. Yengil avtomobillar uchun yo'l haqi 17 600 so'mgacha pasaytirildi, Yangiariq–Xiva yo'nalishida — 14 520 so'm. To'lov mashinani to'xtatmasdan, elektron undiriladi.\n\n💬 Mutaxassis fikri: 1700 ta mashina — yangi yo'l uchun yaxshi boshlanish. Pulli yo'llarning foydasi — qatnov vaqti va eski yo'lga tushadigan yukning kamayishi.\n\nManba: spot.uz, Avtomobil yo'llari qo'mitasi",
+"#yangilik #pulli_yol #Xorazm"))
 
 add("2026-12-01 13:00", "text", "Karyer yo'li oddiy yo'ldan nimasi bilan farq qiladi", text=txt(
 "⛏ Karyer yo'li oddiy avtomobil yo'lidan nimasi bilan farq qiladi?\n\nKon yo'llarida 90–200 tonnalik samosvallar yuradi, shuning uchun qoidalar boshqacha:\n▪️ Kenglik — ikki tomonlama harakat uchun eng katta samosval kengligining taxminan 3,5 barobari.\n▪️ Qiyalik — uzoq ko'tarilishda odatda 8–10% dan oshirilmaydi, aks holda dvigatel va tormoz tez ishdan chiqadi.\n▪️ Xavfsizlik uyumi (berma) — yo'l chetida, balandligi kamida g'ildirak diametrining yarmicha.\n▪️ Qoplama — asfalt kam, asosan zichlangan chaqiq tosh; doimiy greyder va suv sepish kerak.\n\nKonda ishlagan tajribamdan: yo'l holati yoqilg'i sarfi va shina xarajatiga to'g'ridan-to'g'ri ta'sir qiladi. Bu haqda alohida post qilaman.",
 "#tajriba #karyer_yollari #kon"))
 
-add("2026-12-01 19:00", "text", "ShNQ 2.05.02-07 (PDF kerak)", needs_media=True, text=txt(
-"📘 ShNQ 2.05.02-07 «Avtomobil yo'llari»\n\nO'zbekistonda avtomobil yo'llarini loyihalashning asosiy normativ hujjati.\n\nIchida: yo'l toifalari, hisobiy tezliklar, harakat qismi va yo'l yoqasi kengliklari, bo'ylama qiyaliklar, egri radiuslari, kesishmalar.\n\nKimga kerak: loyihachilar, texnik nazorat, talabalar.\n\n📎 Saqlab qo'ying 👆",
+add("2026-12-01 19:00", "text", "ShNQ 2.05.02-07", text=txt(
+"📘 ShNQ 2.05.02-07 «Avtomobil yo'llari»\n\nO'zbekistonda avtomobil yo'llarini loyihalashning asosiy normativ hujjati.\n\nIchida: yo'l toifalari, hisobiy tezliklar, harakat qismi va yo'l yoqasi kengliklari, bo'ylama qiyaliklar, egri radiuslari, kesishmalar.\n\nKimga kerak: loyihachilar, texnik nazorat, talabalar.\n\n📎 PDF fayl kerak bo'lsa — izohda yozing 👇",
 "#normativ #ShNQ #loyihalash"))
 
-add("2026-12-01 22:00", "text", "Millo viadugi (video/rasm kerak)", needs_media=True, text=txt(
+add("2026-12-01 22:00", "text", "Millo viadugi", text=txt(
 "🌉 Millo viadugi, Fransiya\n\nDunyodagi eng baland ko'priklardan biri: piloni uchi bilan 343 metr — Eyfel minorasidan ham baland. Uzunligi qariyb 2,5 km, 2004-yilda ochilgan.\n\n💡 Qiziq fakt: oraliq qurilmalar qirg'oqda yig'ilib, tayanchlar ustiga gidravlik qurilmalar bilan surib o'tkazilgan.",
 "#dunyo_yollari #koprik"))
 
@@ -90,17 +92,19 @@ add("2026-12-02 19:00", "quiz", "Test: qaysi qatlam yukni tarqatadi?",
     options=["Qoplama", "Asos", "Yo'l chizig'i", "Yo'l yoqasi"], correct=1,
     explanation="Asos (chaqiq tosh, shag'al-qum) yukni kengroq maydonga tarqatadi; qoplama esa g'ildirak bilan bevosita ishlaydi.")
 
-add("2026-12-02 22:00", "text", "Yangilik (shablon — to'ldiring)", ready=False, text="")
+add("2026-12-02 22:00", "text", "Yangilik: Toshkent–Samarqand pulli yo'li", text=txt(
+"📰 Toshkent–Samarqand pulli yo'li: loyiha haqida asosiy raqamlar\n\n▪️ Qurilish 2026-yil 22-iyulda boshlangan\n▪️ Qiymati — taxminan 2,2 mlrd dollar, asosiy qismi xorijiy sarmoya\n▪️ Pudratchi — Xitoyning COVEC kompaniyasi\n▪️ Foydalanishga topshirish — 2030-yil\n▪️ Mavjud yo'lda kuniga 55–60 ming mashina qatnaydi — yangi yo'l uni yengillashtiradi\n\n💬 Mutaxassis fikri: bunday hajmdagi loyiha — sohadagi minglab mutaxassislar uchun ish o'rni va tajriba maktabi.\n\nManba: president.uz, spot.uz",
+"#yangilik #pulli_yol #Toshkent_Samarqand"))
 
 add("2026-12-03 13:00", "text", "AutoCAD'da bo'ylama profil — 5 qadam", text=txt(
-"🖥 AutoCAD'da yo'lning bo'ylama profilini 5 qadamda chizish\n\n1. Trassa bo'ylab piketlarni belgilang (har 100 m — PK).\n2. Har piketda yer belgisini (otmetka) yozib oling.\n3. Masshtabni tanlang: gorizontal 1:5000, vertikal 1:500.\n4. Avval yer chizig'ini, keyin loyiha chizig'ini (qizil chiziq) torting.\n5. Pastki jadvalga qiyaliklar va kesma/to'kma balandliklarini yozing.\n\n🎥 Video qo'llanma yakshanba kuni chiqadi.",
+"🖥 AutoCAD'da yo'lning bo'ylama profilini 5 qadamda chizish\n\n1. Trassa bo'ylab piketlarni belgilang (har 100 m — PK).\n2. Har piketda yer belgisini (otmetka) yozib oling.\n3. Masshtabni tanlang: gorizontal 1:5000, vertikal 1:500.\n4. Avval yer chizig'ini, keyin loyiha chizig'ini (qizil chiziq) torting.\n5. Pastki jadvalga qiyaliklar va kesma/to'kma balandliklarini yozing.\n\n💡 Profil to'g'ri chizilsa, kesma-to'kma hajmi ham to'g'ri chiqadi.",
 "#AutoCAD #loyihalash #tajriba"))
 
-add("2026-12-03 19:00", "text", "GOST 9128-2013 (PDF kerak)", needs_media=True, text=txt(
-"📘 GOST 9128-2013 «Asfaltbeton aralashmalari, yo'l va aerodrom asfaltbetoni»\n\nIchida: aralashmalar turlari va markalari, tarkibi, fizik-mexanik ko'rsatkichlari, qabul qilish qoidalari.\n\nKimga kerak: laboratoriya, AB zavodi, texnik nazorat.\n\n📎 Saqlab qo'ying 👆",
+add("2026-12-03 19:00", "text", "GOST 9128-2013", text=txt(
+"📘 GOST 9128-2013 «Asfaltbeton aralashmalari, yo'l va aerodrom asfaltbetoni»\n\nIchida: aralashmalar turlari va markalari, tarkibi, fizik-mexanik ko'rsatkichlari, qabul qilish qoidalari.\n\nKimga kerak: laboratoriya, AB zavodi, texnik nazorat.\n\n📎 PDF fayl kerak bo'lsa — izohda yozing 👇",
 "#normativ #GOST #asfaltbeton"))
 
-add("2026-12-03 22:00", "text", "Beypanszyan ko'prigi (video/rasm kerak)", needs_media=True, text=txt(
+add("2026-12-03 22:00", "text", "Beypanszyan ko'prigi", text=txt(
 "🌉 Beypanszyan ko'prigi (Duge), Xitoy\n\nDaryo ustidan 565 metr balandlikda — dunyodagi eng baland ko'prik. Uzunligi 1341 m, 2016-yilda ochilgan.\n\n💡 Bunday chuqur darada oraliq tayanch qo'yib bo'lmaydi, shuning uchun vantli konstruksiya tanlangan.",
 "#dunyo_yollari #koprik"))
 
@@ -112,23 +116,25 @@ add("2026-12-04 19:00", "text", "Savol-javob kuni", text=txt(
 "💬 Savol-javob kuni!\n\nYo'l loyihalash, qurilish yoki normativ hujjatlar bo'yicha savolingiz bormi? Izohlarda yozing — eng qiziq savollarga keyingi hafta alohida post bilan javob beraman.",
 "#savol_javob"))
 
-add("2026-12-04 22:00", "text", "Yangilik (shablon — to'ldiring)", ready=False, text="")
+add("2026-12-04 22:00", "text", "Yangilik: Qoraqalpog'istonda yo'llar yangilanmoqda", text=txt(
+"📰 Qoraqalpog'istonda yo'l va ko'priklar rekonstruksiya qilinmoqda\n\nAvtomobil yo'llari qo'mitasi ma'lumotiga ko'ra, ishlar boshlangan obyektlar:\n▪️ A380 «G'uzor–Buxoro–Nukus–Beyneu» yo'lining 698–723-km oralig'i\n▪️ 4R176 «Nukus–Chimboy–Taxtako'pir» yo'lining 5 km qismi\n▪️ A380 yo'lining 787-km dagi yo'l o'tkazgich\n▪️ D231 «Qo'ng'irot–Mo'ynoq» yo'lidagi ko'prik\n\nLoyihalar Osiyo banklari ishtirokida amalga oshirilmoqda.\n\nManba: uza.uz",
+"#yangilik #Qoraqalpogiston #koprik"))
 
 add("2026-12-05 13:00", "text", "Kon yo'llarida chang bilan kurash", text=txt(
 "💨 Kon yo'llarida chang bilan qanday kurashiladi?\n\nChang — faqat noqulaylik emas: ko'rinish yomonlashadi, avariya xavfi oshadi, texnika filtrlari tez ishdan chiqadi.\n\n▪️ Suv sepish — eng oddiy usul, lekin issiq kunda ta'siri bir-ikki soatgina.\n▪️ Maxsus qo'shimchalar (tuz eritmalari, polimerlar) — qimmatroq, lekin ta'siri bir necha hafta.\n▪️ To'g'ri qoplama — mayda fraksiyasi kam chaqiq tosh kamroq chang beradi.\n\nSizning ob'ektingizda qaysi usul ishlatiladi? Izohda yozing 👇",
 "#tajriba #karyer_yollari"))
 
-add("2026-12-05 19:00", "text", "GOST 8267-93 (PDF kerak)", needs_media=True, text=txt(
-"📘 GOST 8267-93 «Qurilish ishlari uchun zich tog' jinslaridan olingan chaqiq tosh va shag'al»\n\nIchida: fraksiyalar, mustahkamlik markasi, yassi donalar miqdori, sinov va qabul qilish talablari.\n\nKimga kerak: karyer, laboratoriya, ta'minotchilar, texnik nazorat.\n\n📎 Saqlab qo'ying 👆",
+add("2026-12-05 19:00", "text", "GOST 8267-93", text=txt(
+"📘 GOST 8267-93 «Qurilish ishlari uchun zich tog' jinslaridan olingan chaqiq tosh va shag'al»\n\nIchida: fraksiyalar, mustahkamlik markasi, yassi donalar miqdori, sinov va qabul qilish talablari.\n\nKimga kerak: karyer, laboratoriya, ta'minotchilar, texnik nazorat.\n\n📎 PDF fayl kerak bo'lsa — izohda yozing 👇",
 "#normativ #GOST #chaqiq_tosh"))
 
-add("2026-12-05 22:00", "text", "Lerdal tunneli (video/rasm kerak)", needs_media=True, text=txt(
+add("2026-12-05 22:00", "text", "Lerdal tunneli", text=txt(
 "🚇 Lerdal tunneli, Norvegiya\n\n24,5 km — dunyodagi eng uzun avtomobil tunneli. 2000-yilda ochilgan.\n\n💡 Haydovchi charchamasligi uchun tunnel ichida ko'k va sariq nur bilan yoritilgan 3 ta katta «g'or» qilingan — har 6 km da bittadan.",
 "#dunyo_yollari #tunnel"))
 
-add("2026-12-06 13:00", "text", "AutoCAD video (video kerak)", needs_media=True, text=txt(
-"🎥 Va'da qilganimizdek: AutoCAD'da yo'lning bo'ylama profilini chizish — 1 daqiqada.\n\nSaqlab qo'ying va hamkasblaringizga yuboring 🔁",
-"#video #AutoCAD"))
+add("2026-12-06 13:00", "text", "Bugun 19:00 da 10 ta test — e'lon", text=txt(
+"🧠 Bugun soat 19:00 da — yana 10 ta test!\n\nMavzular: asfaltbeton turlari, geosetka, drenaj, chaqiq tosh fraksiyasi, karyer yo'llari va dunyo rekordlari.\n\nO'tgan haftadagi testda necha ball oldingiz? Izohda yozing 👇",
+"#test #yakshanba"))
 
 add("2026-12-06 21:00", "poll", "Haftaning eng foydali posti",
     question="📊 Bu haftaning eng foydali posti qaysi bo'ldi?",
@@ -184,35 +190,21 @@ for date, qs in (("2026-11-29", Q1), ("2026-12-06", Q2)):
         add(f"{date} 19:00", "quiz", f"Yakshanba testi {n}/10", suffix=f"q{n:02d}",
             question=f"🧠 Test {n}/10\n\n{q}", options=o, correct=a, explanation=e)
 
-# ---------------- 2–4-haftalar (matnlari yozilmagan — ready=False) ----------------
-LATER = [
- ("2026-12-07 13:00","Yo'l poyi va zichlash koeffitsienti"),("2026-12-07 19:00","Test: zichlash koeffitsienti"),("2026-12-07 22:00","Yangilik"),
- ("2026-12-08 13:00","Karyer yo'lida qiyalik va burilish radiusi"),("2026-12-08 19:00","ShNQ 2.05.03-12 Ko'priklar va quvurlar"),("2026-12-08 22:00","Gonkong–Chjuxay–Makao ko'prigi"),
- ("2026-12-09 13:00","Drenaj"),("2026-12-09 19:00","So'rovnoma: hududingizdagi muammo"),("2026-12-09 22:00","Yangilik"),
- ("2026-12-10 13:00","Geodeziya: trassani joyga ko'chirish"),("2026-12-10 19:00","GOST 8736-2014 Qurilish qumi"),("2026-12-10 22:00","Atlantika yo'li"),
- ("2026-12-11 13:00","Yo'l chiziqlari va belgilari"),("2026-12-11 19:00","Ob'ektingiz rasmini yuboring"),("2026-12-11 22:00","Yangilik"),
- ("2026-12-12 13:00","Yo'l holati va yoqilg'i sarfi"),("2026-12-12 19:00","GOST 12801-98"),("2026-12-12 22:00","Stelvio dovoni"),
- ("2026-12-13 13:00","Asfalt yotqizish videosi"),("2026-12-13 19:00","Yakshanba testlari (10 ta)"),("2026-12-13 21:00","Haftaning eng foydali posti"),
- ("2026-12-14 13:00","Qishda yo'l"),("2026-12-14 19:00","Test: qishki yo'l"),("2026-12-14 22:00","Yangilik"),
- ("2026-12-15 13:00","Kesma-to'kma hajmi"),("2026-12-15 19:00","SP 34.13330"),("2026-12-15 22:00","Danyan–Kunshan ko'prigi"),
- ("2026-12-16 13:00","Sement-beton va asfalt"),("2026-12-16 19:00","So'rovnoma: beton yoki asfalt"),("2026-12-16 22:00","Yangilik"),
- ("2026-12-17 13:00","Civil 3D'da trassa"),("2026-12-17 19:00","GOST 25607-2009"),("2026-12-17 22:00","Chesapeake Bay"),
- ("2026-12-18 13:00","Chuqurlar qanday paydo bo'ladi"),("2026-12-18 19:00","Savollaringizga javoblar"),("2026-12-18 22:00","Yangilik"),
- ("2026-12-19 13:00","Karyer yo'li chek-listi"),("2026-12-19 19:00","SP 78.13330"),("2026-12-19 22:00","Øresund ko'prigi"),
- ("2026-12-20 13:00","Kon yo'li videosi"),("2026-12-20 19:00","Yakshanba testlari (10 ta)"),("2026-12-20 21:00","Haftaning eng foydali posti"),
- ("2026-12-21 13:00","Yo'l toifalari"),("2026-12-21 19:00","Test: yo'l toifasi"),("2026-12-21 22:00","Yangilik"),
- ("2026-12-22 13:00","Kunlik hisob"),("2026-12-22 19:00","GOST 22245-90 Bitum"),("2026-12-22 22:00","Pan-Amerika magistrali"),
- ("2026-12-23 13:00","Ko'prik turlari"),("2026-12-23 19:00","So'rovnoma: eng chiroyli ko'prik"),("2026-12-23 22:00","Yangilik"),
- ("2026-12-24 13:00","5 ta keng tarqalgan xato"),("2026-12-24 19:00","Oy hujjatlari ro'yxati"),("2026-12-24 22:00","Huangjuewan razvyazkasi"),
- ("2026-12-25 13:00","2026-yil yakunlari"),("2026-12-25 19:00","So'rovnoma: 2027 mavzular"),("2026-12-25 22:00","Yangilik"),
- ("2026-12-26 13:00","2027-yil rejasi"),("2026-12-26 19:00","Eng ko'p yuklangan 5 hujjat"),("2026-12-26 22:00","Oyning eng yaxshi videolari"),
- ("2026-12-27 13:00","Oy yakuni videosi"),("2026-12-27 19:00","Yakshanba testlari (10 ta)"),("2026-12-27 21:00","Oyning eng foydali posti"),
-]
-for at, t in LATER:
-    add(at, "text", t + " (matn hali yozilmagan)", ready=False, text="")
+# ---------------- 2–4-haftalar ----------------
+import sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import weeks_2_4
+weeks_2_4.register(add, txt)
+for date, qs in weeks_2_4.QUIZZES.items():
+    for n, (q, o, a, e) in enumerate(qs, 1):
+        add(f"{date} 19:00", "quiz", f"Yakshanba testi {n}/10", suffix=f"q{n:02d}",
+            question=f"🧠 Test {n}/10\n\n{q}", options=o, correct=a, explanation=e)
 
 ids = [p["id"] for p in P]
 assert len(ids) == len(set(ids))
+for p in P:
+    if p["kind"] == "text":
+        assert len(p["text"]) <= 4096, p["id"]
 for p in P:
     if p["kind"] in ("poll", "quiz"):
         assert len(p["question"]) <= 300, p["id"]
