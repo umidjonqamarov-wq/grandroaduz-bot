@@ -1,4 +1,4 @@
-# @grandroaduzb — avtomatik postlar
+# @yol_muhandis (Avtomobil Yo'llari UZ) — avtomatik postlar
 
 Postlar GitHub serverlaridan jadval bo'yicha **bildirishnomasiz** yuboriladi — kompyuter o'chiq bo'lsa ham.
 
@@ -21,4 +21,4 @@ Bot orqali fayl hajmi 50 MB gacha.
 
 Bot: @grandroaduz_poster_bot (faqat shu kanal uchun, Tabiat Sirlari botidan alohida).
 Token: repo Settings → Secrets and variables → Actions → `TELEGRAM_BOT_TOKEN`.
-Bot @grandroaduzb kanalida admin bo'lishi kerak ("Xabar joylash" huquqi).
+Bot @yol_muhandis (Avtomobil Yo'llari UZ) kanalida admin bo'lishi kerak ("Xabar joylash" huquqi).

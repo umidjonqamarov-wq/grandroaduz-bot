@@ -66,11 +66,14 @@ road(av.convert("RGB"), 0, 0, 0, 0)  # no-op, keep API simple
 rgb = av.convert("RGB")
 road(rgb, A // 2, horizon, A, 300, half_top=5, dashes=8)
 d = ImageDraw.Draw(rgb)
-t1 = font("Poppins-Bold.ttf", 64)
-t2 = font("Poppins-Medium.ttf", 30)
-for txt, f, y, col in (("GRAND ROAD", t1, 150, WHITE), ("LOYIHALASH · QURISH", t2, 232, YEL)):
-    w = d.textlength(txt, font=f)
-    d.text(((A - w) / 2, y), txt, font=f, fill=col)
+t1 = font("Poppins-Bold.ttf", 66)
+for txt, y in (("AVTOMOBIL", 118), ("YO'LLARI", 186)):
+    w = d.textlength(txt, font=t1)
+    d.text(((A - w) / 2, y), txt, font=t1, fill=WHITE)
+uf = font("Poppins-Bold.ttf", 34)
+uw = d.textlength("UZ", font=uf)
+d.rounded_rectangle([(A - uw) / 2 - 22, 272, (A + uw) / 2 + 22, 318], radius=23, fill=YEL)
+d.text(((A - uw) / 2, 272), "UZ", font=uf, fill=NAVY1)
 rgb.save("/home/claude/design/avatar.png")
 
 # ---------------- Birinchi post rasmi 1280×720 ----------------
@@ -109,6 +112,6 @@ for icon, txt in rows:
     d.text((112 - iw / 2, y + 6), icon, font=fb, fill=NAVY1)
     d.text((150, y + 4), txt, font=fr, fill=WHITE)
     y += 58
-d.text((92, 622), "t.me/grandroaduzb", font=font("Poppins-Bold.ttf", 26), fill=YEL)
+d.text((92, 622), "@yol_muhandis  ·  Avtomobil Yo'llari UZ", font=font("Poppins-Bold.ttf", 26), fill=YEL)
 cvr.save("/home/claude/design/2026-11-26_1300.png")
 print("ok")

@@ -35,7 +35,8 @@ jobs:
       - name: Postlarni yuborish (bildirishnomasiz)
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHANNEL: "@grandroaduzb"
+          TELEGRAM_CHANNEL: "-1001686262897"
+          CHANNEL_USERNAME: "yol_muhandis"
           CHECK: ${{ inputs.check && '1' || '' }}
           DIGEST: ${{ inputs.digest && '1' || '' }}
           PROFILE: ${{ inputs.profile && '1' || '' }}

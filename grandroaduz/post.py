@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""@grandroaduzb kanaliga rejadagi postlarni bildirishnomasiz yuboradi.
+"""@yol_muhandis (Avtomobil Yo'llari UZ) kanaliga rejadagi postlarni bildirishnomasiz yuboradi.
 
 - Postlar: grandroaduz/posts.json  (vaqt — Toshkent vaqti, "YYYY-MM-DD HH:MM")
 - Media:   grandroaduz/media/<post id>.<jpg|png|mp4|pdf>  (masalan 2026-12-01_1900.pdf)
 - Holat:   grandroaduz/state.json  (yuborilgan postlar id'lari — avtomatik)
-- Token:   TELEGRAM_BOT_TOKEN (repo Secrets). Kanal: TELEGRAM_CHANNEL (standart @grandroaduzb)
+- Token:   TELEGRAM_BOT_TOKEN (repo Secrets). Kanal: TELEGRAM_CHANNEL (standart: kanal ID -1001686262897)
 
 Har ishga tushganda: vaqti kelgan (so'nggi 3 soat ichida), "ready": true va hali
 yuborilmagan postlarni yuboradi. Vaqti o'tib ketgan postlar yuborilmaydi.
@@ -18,7 +18,8 @@ DRY = os.environ.get("DRY_RUN") == "1"
 tok = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
 if not tok and not DRY:
     sys.exit("TELEGRAM_BOT_TOKEN yo'q")
-ch = os.environ.get("TELEGRAM_CHANNEL", "@grandroaduzb")
+ch = os.environ.get("TELEGRAM_CHANNEL", "-1001686262897")  # kanal ID — link o'zgarsa ham ishlaydi
+USERNAME = os.environ.get("CHANNEL_USERNAME", "yol_muhandis")
 WINDOW = datetime.timedelta(hours=3)
 
 if os.environ.get("NOW"):
@@ -104,10 +105,10 @@ def media_for(pid):
 
 
 import html
-CH_URL = "https://t.me/" + ch.lstrip("@")
+CH_URL = "https://t.me/" + USERNAME
 FOOTER = ("\n\n━━━━━━━━━━━━━━━\n"
-          "🛣 <b>Avtomobil yo'llari · Loyihalash va Qurish</b>\n"
-          f"👉 <a href=\"{CH_URL}\">@{ch.lstrip('@')}</a> — har kuni foydali ma'lumot")
+          "🛣 <b>Avtomobil Yo'llari UZ</b>\n"
+          f"👉 <a href=\"{CH_URL}\">@{USERNAME}</a> — har kuni foydali ma'lumot")
 SHARE = "https://t.me/share/url?" + urllib.parse.urlencode({"url": CH_URL, "text": "Yo'l qurilishi bo'yicha foydali kanal 👇"})
 BUTTONS = json.dumps({"inline_keyboard": [[{"text": "🔔 Obuna bo'lish", "url": CH_URL},
                                             {"text": "📤 Do'stga ulashish", "url": SHARE}]]}, ensure_ascii=False)
@@ -188,7 +189,7 @@ if os.environ.get("DIGEST") == "1" or (digest_due and owner):
                 icon = "✅"
         lines.append(f"🕐 {hm} — {title}\n      {icon}")
     if lines:
-        head = f"☀️ Bugun, {now.strftime('%d.%m')} ({kun}) — @{ch.lstrip('@')} da {len(lines)} ta post:\n\n"
+        head = f"☀️ Bugun, {now.strftime('%d.%m')} ({kun}) — @{USERNAME} da {len(lines)} ta post:\n\n"
         tail = f"\n\n⚠️ {warn} ta post tayyor emas — chiqmaydi." if warn else "\n\nHammasi tayyor ✅"
         text = head + "\n".join(lines) + tail
     else:
@@ -250,7 +251,7 @@ for p in sorted(posts, key=lambda x: (x["at"], x["id"])):
         continue
     st["sent"].append(p["id"])
     sent_any = True
-    print(f"yuborildi {p['id']} ({p['kind']}): https://t.me/{ch.lstrip('@')}/{r['result']['message_id']}")
+    print(f"yuborildi {p['id']} ({p['kind']}): https://t.me/{USERNAME}/{r['result']['message_id']}")
     if not DRY:
         json.dump(st, open(sp, "w"), indent=0)  # har postdan keyin saqlaymiz
         time.sleep(3)
