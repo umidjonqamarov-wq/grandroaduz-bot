@@ -37,7 +37,7 @@ add("2026-11-26 19:00", "text", "ShNQ 2.05.02-23 — asosiy raqamlar (lex.uz)", 
 "⚖️ <b>Hisobiy o'q yuki:</b> I–II toifa — 130 kN, III–V — 100 kN\n\n"
 "📑 12 bob: yo'l poyi, yo'l to'shamalari, kesishmalar, ko'priklar va quvurlar, harakat xavfsizligi va boshqalar.\n\n"
 "👉 <b><a href=\"https://lex.uz/docs/-7205692\">To'liq rasmiy matnni ochish — lex.uz</a></b>\n"
-"📚 <a href=\"https://umidjonqamarov-wq.github.io/yol-muhandis/#shnq-2-05-02-23\">Boshqa normativlar — kanal kutubxonasida</a>\n"
+"📚 <a href=\"https://avtomobil-yollari.github.io/#/kutubxona/shnq-2-05-02-23\">Boshqa normativlar va kalkulyatorlar — saytimizda</a>\n"
 "🔖 Saqlab qo'ying.",
 "#normativ #ShNQ #yol_loyihalash"))
 

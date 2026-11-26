@@ -1,8 +1,7 @@
 🛣 Avtomobil yo'llari, ko'priklar va tunnellar — loyihalash va qurilish
 
-📘 GOST va ShNQ normativlari
-⛏ Karyer yo'llari · geodeziya · AutoCAD
-📰 Soha yangiliklari
-🧠 Har yakshanba — 10 ta test
+📘 ShNQ, GOST · ⛏ karyer yo'llari · AutoCAD
+📰 Yangiliklar · 🧠 Yakshanba — 10 ta test
 
+🌐 avtomobil-yollari.github.io
 🕐 Har kuni 13:00 · 19:00 · 22:00
