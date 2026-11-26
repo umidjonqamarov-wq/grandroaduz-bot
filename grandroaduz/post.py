@@ -103,8 +103,8 @@ def media_for(pid):
     return None
 
 
-def send(p):
-    base = {"chat_id": ch, "disable_notification": "true"}
+def send(p, chat=None):
+    base = {"chat_id": chat or ch, "disable_notification": "true"}
     k = p["kind"]
     if k in ("poll", "quiz"):
         f = dict(base, question=p["question"],
@@ -180,6 +180,21 @@ if os.environ.get("DIGEST") == "1" or (digest_due and owner):
         text = f"☀️ Bugun, {now.strftime('%d.%m')} ({kun}) — rejada post yo'q."
     api("sendMessage", {"chat_id": owner, "text": text})
     print(text)
+    # Postlarning o'zi — kanalda qanday ko'rinsa, shunday (oldindan ko'rish)
+    for (hm, kind, _, _), ps in groups.items():
+        p = ps[0]
+        if not p.get("ready"):
+            continue
+        api("sendMessage", {"chat_id": owner, "text": f"⬇️ {hm} da chiqadi:", "disable_notification": "true"})
+        if kind == "quiz" and len(ps) > 1:
+            body = f"🧠 {hm} — {len(ps)} ta test (to'g'ri javoblar bilan):\n\n" + "\n\n".join(
+                f"{i}. {x['question'].split(chr(10)*2, 1)[-1]}\n✅ {x['options'][x['correct']]}" for i, x in enumerate(ps, 1))
+            for k in range(0, len(body), 4000):
+                api("sendMessage", {"chat_id": owner, "text": body[k:k+4000], "disable_notification": "true"})
+        else:
+            send(p, chat=owner)
+        if not DRY:
+            time.sleep(1)
     st["digest"] = now.strftime("%Y-%m-%d")
     if not DRY:
         json.dump(st, open(sp, "w"), indent=0)
