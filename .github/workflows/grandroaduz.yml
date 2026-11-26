@@ -21,6 +21,10 @@ on:
         description: "Bugungi postlar ro'yxatini hozir menga yuborish"
         type: boolean
         default: false
+      preview:
+        description: "Bitta postni faqat menga yuborish (masalan 2026-11-26_2200)"
+        type: string
+        default: ""
 permissions:
   contents: write
 concurrency:
@@ -40,6 +44,7 @@ jobs:
           CHECK: ${{ inputs.check && '1' || '' }}
           DIGEST: ${{ inputs.digest && '1' || '' }}
           PROFILE: ${{ inputs.profile && '1' || '' }}
+          PREVIEW: ${{ inputs.preview }}
         run: python3 grandroaduz/post.py
       - name: Holatni saqlash
         if: always()

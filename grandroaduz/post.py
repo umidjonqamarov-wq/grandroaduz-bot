@@ -163,6 +163,20 @@ def find_owner():
 
 
 owner = os.environ.get("OWNER_CHAT_ID", "").strip() or find_owner()
+PREVIEW = os.environ.get("PREVIEW", "").strip()
+if PREVIEW:
+    # Bitta postni faqat egasiga ko'rsatish (kanalga emas)
+    if not owner:
+        sys.exit("Egasining chat id'si yo'q — botga /start yozing")
+    pp = next((x for x in posts if x.get("id") == PREVIEW), None)
+    if not pp:
+        sys.exit("Post topilmadi: " + PREVIEW)
+    api("sendMessage", {"chat_id": owner, "text": f"👀 Ko'rib chiqish: {PREVIEW}", "disable_notification": "true"})
+    send(pp, chat=owner)
+    print("preview yuborildi:", PREVIEW)
+    if not DRY:
+        json.dump(st, open(sp, "w"), indent=0)
+    sys.exit(0)
 digest_due = now.hour == 8 and st.get("digest") != now.strftime("%Y-%m-%d")
 if os.environ.get("DIGEST") == "1" or (digest_due and owner):
     # Ertalabki eslatma: bugungi postlar ro'yxati — egasiga shaxsiy xabar
