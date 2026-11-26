@@ -1,0 +1,124 @@
+#!/usr/bin/env python3
+"""@grandroaduz kanaliga rejadagi postlarni bildirishnomasiz yuboradi.
+
+- Postlar: grandroaduz/posts.json  (vaqt — Toshkent vaqti, "YYYY-MM-DD HH:MM")
+- Media:   grandroaduz/media/<post id>.<jpg|png|mp4|pdf>  (masalan 2026-12-01_1900.pdf)
+- Holat:   grandroaduz/state.json  (yuborilgan postlar id'lari — avtomatik)
+- Token:   TELEGRAM_BOT_TOKEN (repo Secrets). Kanal: TELEGRAM_CHANNEL (standart @grandroaduz)
+
+Har ishga tushganda: vaqti kelgan (so'nggi 3 soat ichida), "ready": true va hali
+yuborilmagan postlarni yuboradi. Vaqti o'tib ketgan postlar yuborilmaydi.
+DRY_RUN=1 — hech narsa yubormay, nima yuborilishini ko'rsatadi.
+NOW="2026-11-29 13:05" — sinov uchun vaqtni almashtiradi.
+"""
+import os, sys, json, time, glob, datetime, mimetypes, urllib.request, urllib.parse, uuid
+
+D = os.path.dirname(os.path.abspath(__file__))
+DRY = os.environ.get("DRY_RUN") == "1"
+tok = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+if not tok and not DRY:
+    sys.exit("TELEGRAM_BOT_TOKEN yo'q")
+ch = os.environ.get("TELEGRAM_CHANNEL", "@grandroaduz")
+WINDOW = datetime.timedelta(hours=3)
+
+if os.environ.get("NOW"):
+    now = datetime.datetime.strptime(os.environ["NOW"], "%Y-%m-%d %H:%M")
+else:
+    now = datetime.datetime.utcnow() + datetime.timedelta(hours=5)  # Toshkent
+
+posts = json.load(open(f"{D}/posts.json", encoding="utf-8"))
+sp = f"{D}/state.json"
+st = json.load(open(sp)) if os.path.exists(sp) else {"sent": []}
+
+
+def api(method, fields, file_field=None, path=None):
+    if DRY:
+        return {"ok": True, "result": {"message_id": 0}}
+    url = f"https://api.telegram.org/bot{tok}/{method}"
+    if path:
+        b = uuid.uuid4().hex
+        body = b""
+        for k, v in fields.items():
+            body += f"--{b}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{v}\r\n".encode()
+        ctype = mimetypes.guess_type(path)[0] or "application/octet-stream"
+        body += (f"--{b}\r\nContent-Disposition: form-data; name=\"{file_field}\"; "
+                 f"filename=\"{os.path.basename(path)}\"\r\nContent-Type: {ctype}\r\n\r\n").encode()
+        body += open(path, "rb").read() + f"\r\n--{b}--\r\n".encode()
+        req = urllib.request.Request(url, data=body, headers={"Content-Type": f"multipart/form-data; boundary={b}"})
+    else:
+        req = urllib.request.Request(url, data=urllib.parse.urlencode(fields).encode())
+    try:
+        r = json.load(urllib.request.urlopen(req, timeout=120))
+    except urllib.error.HTTPError as e:
+        r = {"ok": False, "description": e.read().decode(errors="replace")}
+    except Exception as e:
+        r = {"ok": False, "description": str(e)}
+    if not r.get("ok"):
+        raise RuntimeError(str(r.get("description")).replace(tok, "***"))
+    return r
+
+
+def media_for(pid):
+    for f in sorted(glob.glob(f"{D}/media/{pid}.*")):
+        ext = f.rsplit(".", 1)[-1].lower()
+        if ext in ("jpg", "jpeg", "png", "webp"):
+            return "sendPhoto", "photo", f
+        if ext in ("mp4", "mov"):
+            return "sendVideo", "video", f
+        return "sendDocument", "document", f
+    return None
+
+
+def send(p):
+    base = {"chat_id": ch, "disable_notification": "true"}
+    k = p["kind"]
+    if k in ("poll", "quiz"):
+        f = dict(base, question=p["question"],
+                 options=json.dumps([{"text": o} for o in p["options"]], ensure_ascii=False),
+                 is_anonymous="true")
+        if k == "quiz":
+            f.update(type="quiz", correct_option_id=p["correct"], explanation=p.get("explanation", ""))
+        elif p.get("multiple"):
+            f["allows_multiple_answers"] = "true"
+        return api("sendPoll", f)
+    text = p["text"]
+    m = media_for(p["id"])
+    if m is None:
+        if p.get("needs_media"):
+            return None  # media yuklanmagan — o'tkazib yuboriladi
+        return api("sendMessage", dict(base, text=text, disable_web_page_preview="true"))
+    method, field, path = m
+    if len(text) <= 1024:
+        return api(method, dict(base, caption=text), field, path)
+    r = api(method, base, field, path)
+    api("sendMessage", dict(base, text=text, disable_web_page_preview="true"))
+    return r
+
+
+sent_any = False
+for p in sorted(posts, key=lambda x: (x["at"], x["id"])):
+    if p["id"] in st["sent"]:
+        continue
+    at = datetime.datetime.strptime(p["at"], "%Y-%m-%d %H:%M")
+    if not (at <= now <= at + WINDOW):
+        continue
+    if not p.get("ready"):
+        print(f"o'tkazildi (tayyor emas): {p['id']} — {p.get('title','')}")
+        continue
+    try:
+        r = send(p)
+    except RuntimeError as e:
+        print(f"XATO {p['id']}: {e}")
+        continue
+    if r is None:
+        print(f"o'tkazildi (media yo'q: media/{p['id']}.*): {p['id']}")
+        continue
+    st["sent"].append(p["id"])
+    sent_any = True
+    print(f"yuborildi {p['id']} ({p['kind']}): https://t.me/{ch.lstrip('@')}/{r['result']['message_id']}")
+    if not DRY:
+        json.dump(st, open(sp, "w"), indent=0)  # har postdan keyin saqlaymiz
+        time.sleep(3)
+
+if not sent_any:
+    print("yuboriladigan post yo'q")

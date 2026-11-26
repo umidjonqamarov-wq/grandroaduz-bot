@@ -1,0 +1,34 @@
+name: grandroaduz — avtopost
+# Toshkent = UTC+5. 13:00 / 19:00 / 21:00 / 22:00 Toshkent = 08 / 14 / 16 / 17 UTC.
+# Har slotda 2 marta (:02 va :27) ishga tushadi — GitHub kechiksa ham post qolib ketmaydi;
+# state.json takroriy yuborishga yo'l qo'ymaydi.
+on:
+  schedule:
+    - cron: "2,27 8,14,16,17 * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: grandroaduz
+  cancel-in-progress: false
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Postlarni yuborish (bildirishnomasiz)
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: "@grandroaduz"
+        run: python3 grandroaduz/post.py
+      - name: Holatni saqlash
+        if: always()
+        run: |
+          git config user.name "grandroaduz-bot"
+          git config user.email "grandroaduz-bot@users.noreply.github.com"
+          git add grandroaduz/state.json || true
+          if ! git diff --cached --quiet; then
+            git commit -m "grandroaduz: yuborilgan postlar holati"
+            for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+          fi
