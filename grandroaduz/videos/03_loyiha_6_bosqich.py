@@ -6,8 +6,8 @@ from PIL import Image, ImageDraw, ImageFont
 W, H, S = 1080, 1350, 2           # S — supersampling
 FPS = 30
 # sahnalar diktor ovoziga moslangan (soniya)
-STARTS = [0.0, 4.49, 12.33, 19.43, 24.62, 30.94, 36.64, 42.82]   # intro, 1..6, outro
-DUR = 49.5
+STARTS = [0.0, 3.0, 8.1, 12.6, 16.45, 21.35, 26.05, 30.5]   # intro, 1..6, outro
+DUR = 35.5
 INTRO = STARTS[1]
 OUT = sys.argv[1] if len(sys.argv) > 1 else "out.mp4"
 
@@ -36,7 +36,7 @@ for gy in range(0, H, 54):
     d.line([P(0, gy), P(W, gy)], fill=(22, 36, 56), width=S)
 
 STAGES = [
-    ("Izlanişlar", "Geodezik s’yomka, geologiya, gidrologiya"),
+    ("Izlanişlar", "Geodezik syomka, geologiya, gidrologiya"),
     ("Trassa tanlaş", "Bir neçta variant — eng arzon va xavfsizi"),
     ("Plan", "Töğri qismlar, egri çiziqlar, radiuslar"),
     ("Böylama profil", "Balandlik, qiyalik, kesma va tökmalar"),

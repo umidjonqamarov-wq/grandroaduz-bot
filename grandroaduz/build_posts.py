@@ -43,8 +43,7 @@ add("2026-11-26 22:00", "text", "Asfalt: issiqlik bilan poyga (video)", text=txt
 
 add("2026-11-27 13:00", "text", "Avtomobil yo'li qanday loyihalanadi: 6 bosqich (video)", html=True, text=txt(
 "<b>📐 Yo'l qurilishidan oldin — 6 bosqichli loyiha</b>\n\n"
-"Birinchi katok chiqishidan ancha oldin yo'l qog'ozda «quriladi». Videoda — 30 soniyada:\n\n"
-"<blockquote><b>1 · Izlanishlar</b> — geodeziya, geologiya, gidrologiya\n"
+"<blockquote><b>1 · Izlanishlar</b> — geodezik syomka, geologiya, gidrologiya\n"
 "<b>2 · Trassa tanlash</b> — variantlar ichidan eng arzon va xavfsizi\n"
 "<b>3 · Plan</b> — to'g'ri qismlar, egri chiziqlar, radiuslar\n"
 "<b>4 · Bo'ylama profil</b> — qiyalik, kesma va to'kmalar\n"
