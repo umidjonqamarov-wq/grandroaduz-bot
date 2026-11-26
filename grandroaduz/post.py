@@ -224,6 +224,33 @@ def find_owner():
 
 owner = os.environ.get("OWNER_CHAT_ID", "").strip() or find_owner()
 PREVIEW = os.environ.get("PREVIEW", "").strip()
+NOTIFY = os.environ.get("NOTIFY", "").strip()
+SITE_URL = "https://umidjonqamarov-wq.github.io/yol-muhandis/"
+if os.environ.get("SITE_URL_OVERRIDE"):
+    SITE_URL = os.environ["SITE_URL_OVERRIDE"]
+if NOTIFY:
+    # Saytdagi o'zgarish yoki muammo haqida egasiga xabar
+    if owner and not DRY:
+        api("sendMessage", {"chat_id": owner, "text": "🌐 Sayt bo'yicha xabar\n\n" + NOTIFY.replace("\\n", "\n")})
+    print("notify yuborildi")
+    sys.exit(0)
+
+
+def site_status():
+    """Sayt ishlayaptimi va kanal postlari yangilanyaptimi — qisqa holat qatori."""
+    try:
+        urllib.request.urlopen(urllib.request.Request(SITE_URL, headers={"User-Agent": "Mozilla/5.0"}), timeout=30).read(200)
+        d = json.load(urllib.request.urlopen(SITE_URL + "data/posts.json", timeout=30))
+        n = len(d.get("posts", []))
+        upd = d.get("updated")
+        age = (datetime.datetime.utcnow() - datetime.datetime.fromisoformat(upd.rstrip("Z"))).total_seconds() / 3600 if upd else 999
+        if n == 0:
+            return "🌐 Sayt ishlayapti ✅, lekin kanal postlari saytga tushmayapti ⚠️ (kanalda «Kontentni saqlashni cheklash» yoqilgan bo'lishi mumkin)"
+        if age > 26:
+            return f"🌐 Sayt ishlayapti ✅, lekin postlar {int(age)} soatdan beri yangilanmagan ⚠️"
+        return f"🌐 Sayt ishlayapti ✅ · arxivda {n} ta post"
+    except Exception as e:
+        return f"🌐 Sayt ochilmayapti ❌ ({str(e)[:80]})"
 if PREVIEW:
     # Bitta postni faqat egasiga ko'rsatish (kanalga emas)
     if not owner:
@@ -268,6 +295,7 @@ if os.environ.get("DIGEST") == "1" or (digest_due and owner):
         text = head + "\n".join(lines) + tail
     else:
         text = f"☀️ Bugun, {now.strftime('%d.%m')} ({kun}) — rejada post yo'q."
+    text += "\n\n" + site_status()
     api("sendMessage", {"chat_id": owner, "text": text})
     print(text)
     # Postlarning o'zi — kanalda qanday ko'rinsa, shunday (oldindan ko'rish)

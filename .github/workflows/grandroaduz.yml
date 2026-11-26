@@ -26,6 +26,10 @@ on:
         description: "Bitta postni faqat menga yuborish (masalan 2026-11-26_2200)"
         type: string
         default: ""
+      notify:
+        description: "Sayt haqida menga xabar yuborish (matn)"
+        type: string
+        default: ""
 permissions:
   contents: write
 concurrency:
@@ -46,6 +50,7 @@ jobs:
           DIGEST: ${{ inputs.digest && '1' || '' }}
           PROFILE: ${{ inputs.profile && '1' || '' }}
           PREVIEW: ${{ inputs.preview }}
+          NOTIFY: ${{ inputs.notify }}
         run: python3 grandroaduz/post.py
       - name: Holatni saqlash
         if: always()
