@@ -41,9 +41,17 @@ add("2026-11-26 22:00", "text", "Asfalt: issiqlik bilan poyga (video)", text=txt
 "🔥 Asfalt: issiqlik bilan poyga\n\nAsfalt yotqizilgan paytdan ortga sanoq boshlanadi:\n\n🌡 140–160°C — yotqizish harorati\n🧊 ≈80°C — bitum qotadi, katok endi zichlay olmaydi\n⏱ Yupqa qatlamda bu oyna ba'zan 10 daqiqadan ham qisqa\n📉 Havo bo'shlig'i +1% (7% dan yuqori) — yo'l umri taxminan −10%\n♻️ AQShda qirib olingan asfaltning 94% yangi yo'lga qaytadi\n\nManbalar: TxDOT, NCAT, NAPA\n\nSizning obyektingizda zichlik qanday tekshiriladi — yadro zichlik o'lchagich, keren yoki boshqa usul? Izohda yozing 👇",
 "#asfalt #zichlash #yol_qurilishi"))
 
-add("2026-11-27 13:00", "text", "Avtomobil yo'li qanday loyihalanadi: 6 bosqich", text=txt(
-"📐 Avtomobil yo'li qanday loyihalanadi? 6 bosqich\n\n1️⃣ Izlanishlar — geodezik s'yomka, geologiya, gidrologiya.\n2️⃣ Trassa tanlash — bir nechta variant, eng arzon va xavfsizi tanlanadi.\n3️⃣ Plan — to'g'ri qismlar, egri chiziqlar va radiuslar.\n4️⃣ Bo'ylama profil — yo'lning balandligi, qiyaliklar, kesma va to'kmalar.\n5️⃣ Ko'ndalang kesimlar — harakat qismi, yo'l yoqasi, ariqlar, qatlamlar.\n6️⃣ Smeta va ekspertiza — hajmlar, narx va davlat ekspertizasidan o'tkazish.\n\nKeyingi postlarda har bir bosqichni alohida ochamiz.",
-"#bilim #loyihalash"))
+add("2026-11-27 13:00", "text", "Avtomobil yo'li qanday loyihalanadi: 6 bosqich (video)", html=True, text=txt(
+"<b>📐 Yo'l qurilishidan oldin — 6 bosqichli loyiha</b>\n\n"
+"Birinchi katok chiqishidan ancha oldin yo'l qog'ozda «quriladi». Videoda — 30 soniyada:\n\n"
+"<blockquote><b>1 · Izlanishlar</b> — geodeziya, geologiya, gidrologiya\n"
+"<b>2 · Trassa tanlash</b> — variantlar ichidan eng arzon va xavfsizi\n"
+"<b>3 · Plan</b> — to'g'ri qismlar, egri chiziqlar, radiuslar\n"
+"<b>4 · Bo'ylama profil</b> — qiyalik, kesma va to'kmalar\n"
+"<b>5 · Ko'ndalang kesim</b> — harakat qismi va qatlamlar\n"
+"<b>6 · Smeta va ekspertiza</b> — hajm, narx, davlat xulosasi</blockquote>\n\n"
+"💬 Qaysi bosqichni birinchi bo'lib batafsil ochaylik? Izohda raqamini yozing 👇",
+"#loyihalash #bilim"))
 
 add("2026-11-27 19:00", "poll", "So'rovnoma: siz sohada kimsiz?",
     question="👷 Kanal a'zolari bilan tanishamiz! Siz yo'l sohasida kimsiz?",
