@@ -25,7 +25,7 @@ jobs:
       - name: Postlarni yuborish (bildirishnomasiz)
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHANNEL: "@grandroaduz"
+          TELEGRAM_CHANNEL: "@grandroaduzb"
           CHECK: ${{ inputs.check && '1' || '' }}
         run: python3 grandroaduz/post.py
       - name: Holatni saqlash

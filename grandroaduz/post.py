@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""@grandroaduz kanaliga rejadagi postlarni bildirishnomasiz yuboradi.
+"""@grandroaduzb kanaliga rejadagi postlarni bildirishnomasiz yuboradi.
 
 - Postlar: grandroaduz/posts.json  (vaqt — Toshkent vaqti, "YYYY-MM-DD HH:MM")
 - Media:   grandroaduz/media/<post id>.<jpg|png|mp4|pdf>  (masalan 2026-12-01_1900.pdf)
 - Holat:   grandroaduz/state.json  (yuborilgan postlar id'lari — avtomatik)
-- Token:   TELEGRAM_BOT_TOKEN (repo Secrets). Kanal: TELEGRAM_CHANNEL (standart @grandroaduz)
+- Token:   TELEGRAM_BOT_TOKEN (repo Secrets). Kanal: TELEGRAM_CHANNEL (standart @grandroaduzb)
 
 Har ishga tushganda: vaqti kelgan (so'nggi 3 soat ichida), "ready": true va hali
 yuborilmagan postlarni yuboradi. Vaqti o'tib ketgan postlar yuborilmaydi.
@@ -18,7 +18,7 @@ DRY = os.environ.get("DRY_RUN") == "1"
 tok = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
 if not tok and not DRY:
     sys.exit("TELEGRAM_BOT_TOKEN yo'q")
-ch = os.environ.get("TELEGRAM_CHANNEL", "@grandroaduz")
+ch = os.environ.get("TELEGRAM_CHANNEL", "@grandroaduzb")
 WINDOW = datetime.timedelta(hours=3)
 
 if os.environ.get("NOW"):
