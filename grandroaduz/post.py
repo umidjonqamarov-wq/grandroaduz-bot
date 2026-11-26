@@ -192,7 +192,13 @@ if os.environ.get("DIGEST") == "1" or (digest_due and owner):
             for k in range(0, len(body), 4000):
                 api("sendMessage", {"chat_id": owner, "text": body[k:k+4000], "disable_notification": "true"})
         else:
-            send(p, chat=owner)
+            try:
+                send(p, chat=owner)
+            except RuntimeError as e:
+                print("oldindan ko'rish xatosi:", p["id"], e)
+                if p["kind"] == "poll":
+                    api("sendMessage", {"chat_id": owner, "disable_notification": "true",
+                                        "text": "📊 " + p["question"] + "\n\n" + "\n".join("• " + o for o in p["options"])})
         if not DRY:
             time.sleep(1)
     st["digest"] = now.strftime("%Y-%m-%d")
