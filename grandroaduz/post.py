@@ -23,7 +23,7 @@ DRY = os.environ.get("DRY_RUN") == "1"
 if os.environ.get("GITHUB_EVENT_NAME") == "push":
     try:
         _run = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "run.json")))
-        for _k in ("profile", "digest", "preview", "notify"):
+        for _k in ("profile", "digest", "preview", "notify", "izoh"):
             if _run.get(_k):
                 os.environ[_k.upper()] = "1" if _run[_k] is True else str(_run[_k])
         os.environ["CHECK"] = ""
@@ -126,9 +126,43 @@ FOOTER = ("\n\n━━━━━━━━━━━━━━━\n"
           f"👉 <a href=\"{CH_URL}\">@{USERNAME}</a> — har kuni foydali ma'lumot")
 SHARE = "https://t.me/share/url?" + urllib.parse.urlencode({"url": CH_URL, "text": "Yo'l qurilishi bo'yicha foydali kanal 👇"})
 SITE = "https://avtomobil-yollari.github.io/"
-BUTTONS = json.dumps({"inline_keyboard": [[{"text": "🔔 Obuna", "url": CH_URL},
-                                            {"text": "📤 Ulaşiş", "url": SHARE},
-                                            {"text": "🌐 Sayt", "url": SITE}]]}, ensure_ascii=False)
+ROW = [{"text": "🔔 Obuna", "url": CH_URL},
+       {"text": "📤 Ulaşiş", "url": SHARE},
+       {"text": "🌐 Sayt", "url": SITE}]
+BUTTONS = json.dumps({"inline_keyboard": [ROW]}, ensure_ascii=False)
+KB_MID = []  # tugmali yuborilgan kanal xabarlari (izoh tugmasi uchun)
+
+
+def add_comment_button(mid):
+    """Bot tugmalari Telegramning o'z "Izoh qoldirish" tugmasini yashiradi.
+    Shuning uchun muhokama guruhiga avtomatik o'tgan nusxani topib, "💬 Izoh" tugmasini qo'shamiz."""
+    if DRY:
+        return
+    import time as _t
+    for _ in range(8):
+        _t.sleep(3)
+        try:
+            u = f"https://api.telegram.org/bot{tok}/getUpdates?" + urllib.parse.urlencode(
+                {"allowed_updates": '["message"]', "timeout": 0})
+            res = json.load(urllib.request.urlopen(u, timeout=30)).get("result", [])
+        except Exception as e:
+            print("izoh: getUpdates xato:", e); return
+        for x in res:
+            m = x.get("message") or {}
+            fo = m.get("forward_origin") or {}
+            src = fo.get("message_id") or m.get("forward_from_message_id")
+            if m.get("is_automatic_forward") and src == mid:
+                g = m["chat"]; gid = m["message_id"]
+                url = (f"https://t.me/{g['username']}/{gid}?thread={gid}" if g.get("username")
+                       else f"https://t.me/c/{str(g['id'])[4:]}/{gid}?thread={gid}")
+                kb = json.dumps({"inline_keyboard": [ROW, [{"text": "💬 Izoh yozish", "url": url}]]}, ensure_ascii=False)
+                try:
+                    api("editMessageReplyMarkup", {"chat_id": ch, "message_id": mid, "reply_markup": kb})
+                    print("izoh tugmasi qo'shildi:", url)
+                except Exception as e:
+                    print("izoh tugmasi xato:", e)
+                return
+    print("izoh: guruhdagi nusxa topilmadi")
 
 
 def fmt(text, raw_html=False):
@@ -187,7 +221,11 @@ def send_docs(p, chat=None):
 
 
 def send(p, chat=None):
+    KB_MID.clear()
     r = _send(p, chat)
+    if chat is None:
+        for mid in KB_MID:
+            add_comment_button(mid)
     send_docs(p, chat)
     return r
 
@@ -205,18 +243,23 @@ def _send(p, chat=None):
             f["reply_markup"] = BUTTONS
             if p.get("multiple"):
                 f["allows_multiple_answers"] = "true"
-        return api("sendPoll", f)
+        r = api("sendPoll", f)
+        if "reply_markup" in f: KB_MID.append(r["result"]["message_id"])
+        return r
     text = fmt(p["text"], p.get("html"))
     base = dict(base, parse_mode="HTML", reply_markup=BUTTONS)
     m = media_for(p["id"])
     if m is None:
-        return api("sendMessage", dict(base, text=text, disable_web_page_preview="true"))
+        r = api("sendMessage", dict(base, text=text, disable_web_page_preview="true"))
+        KB_MID.append(r["result"]["message_id"]); return r
     method, field, path = m
     import re as _re
     if len(html.unescape(_re.sub(r'<[^>]+>', '', text))) <= 1024:
-        return api(method, dict(base, caption=text), field, path)
+        r = api(method, dict(base, caption=text), field, path)
+        KB_MID.append(r["result"]["message_id"]); return r
     r = api(method, {k2: v for k2, v in base.items() if k2 not in ("parse_mode", "reply_markup")}, field, path)
-    api("sendMessage", dict(base, text=text, disable_web_page_preview="true"))
+    r2 = api("sendMessage", dict(base, text=text, disable_web_page_preview="true"))
+    KB_MID.append(r2["result"]["message_id"])
     return r
 
 
@@ -338,6 +381,13 @@ if os.environ.get("DIGEST") == "1" or (digest_due and owner):
     if not DRY:
         json.dump(st, open(sp, "w"), indent=0)
 
+
+if os.environ.get("IZOH"):
+    # Avval yuborilgan postlarga izoh tugmasini qo'shish: run.json {"izoh": "12,13,14"}
+    for _m in os.environ["IZOH"].split(","):
+        if _m.strip().isdigit():
+            add_comment_button(int(_m))
+    sys.exit(0)
 
 if os.environ.get("PROFILE") == "1":
     # Kanal bio'si va avatarini yangilash (bot uchun "Kanal profilini o'zgartirish" huquqi kerak)
