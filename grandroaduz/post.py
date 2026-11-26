@@ -38,6 +38,10 @@ if os.environ.get("CHECK") == "1":
     if not me.get("ok"):
         sys.exit("Token noto'g'ri: " + str(me.get("description")))
     print("Bot:", "@" + me["result"]["username"])
+    for u in get("getUpdates").get("result", []):
+        c = (u.get("message") or {}).get("chat", {})
+        if c.get("type") == "private":
+            print("Shaxsiy chat id:", c.get("id"), "|", c.get("first_name"))
     chat = get("getChat", chat_id=ch)
     if not chat.get("ok"):
         print("Kanal topilmadi:", chat.get("description"), "| bot qo'shilgan chatlar:")
@@ -56,6 +60,7 @@ if os.environ.get("CHECK") == "1":
     sys.exit(0)
 
 posts = json.load(open(f"{D}/posts.json", encoding="utf-8"))
+
 sp = f"{D}/state.json"
 st = json.load(open(sp)) if os.path.exists(sp) else {"sent": []}
 
@@ -123,6 +128,39 @@ def send(p):
     api("sendMessage", dict(base, text=text, disable_web_page_preview="true"))
     return r
 
+
+if os.environ.get("DIGEST") == "1":
+    # Ertalabki eslatma: bugungi postlar ro'yxati — egasiga shaxsiy xabar
+    owner = os.environ.get("OWNER_CHAT_ID", "").strip() or sys.exit("OWNER_CHAT_ID yo'q")
+    today = now.strftime("%Y-%m-%d")
+    kun = ["Dushanba", "Seshanba", "Chorshanba", "Payshanba", "Juma", "Shanba", "Yakshanba"][now.weekday()]
+    lines, groups = [], {}
+    for p in sorted(posts, key=lambda x: (x["at"], x["id"])):
+        if p["at"].startswith(today):
+            groups.setdefault((p["at"][11:], p["kind"], p.get("ready"), p["title"].split(" ")[0] if p["kind"] == "quiz" else p["id"]), []).append(p)
+    warn = 0
+    for (hm, kind, _, _), ps in groups.items():
+        p = ps[0]
+        if kind == "quiz" and len(ps) > 1:
+            title, icon = f"{len(ps)} ta test", "✅"
+        else:
+            title = p["title"].split(" (")[0]
+            if not p.get("ready"):
+                icon = "❌ matn yozilmagan"; warn += 1
+            elif p.get("needs_media") and media_for(p["id"]) is None:
+                icon = f"⚠️ fayl kerak: media/{p['id']}.pdf|mp4|jpg"; warn += 1
+            else:
+                icon = "✅"
+        lines.append(f"🕐 {hm} — {title}\n      {icon}")
+    if lines:
+        head = f"☀️ Bugun, {now.strftime('%d.%m')} ({kun}) — @{ch.lstrip('@')} da {len(lines)} ta post:\n\n"
+        tail = f"\n\n⚠️ {warn} ta post tayyor emas — chiqmaydi." if warn else "\n\nHammasi tayyor ✅"
+        text = head + "\n".join(lines) + tail
+    else:
+        text = f"☀️ Bugun, {now.strftime('%d.%m')} ({kun}) — rejada post yo'q."
+    api("sendMessage", {"chat_id": owner, "text": text})
+    print(text)
+    sys.exit(0)
 
 sent_any = False
 for p in sorted(posts, key=lambda x: (x["at"], x["id"])):
