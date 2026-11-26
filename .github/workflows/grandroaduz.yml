@@ -62,3 +62,5 @@ jobs:
             git commit -m "grandroaduz: yuborilgan postlar holati"
             for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
           fi
+
+# jadval qayta faollashtirildi 26.11.2026
