@@ -103,6 +103,20 @@ def media_for(pid):
     return None
 
 
+import html
+CH_URL = "https://t.me/" + ch.lstrip("@")
+FOOTER = ("\n\n━━━━━━━━━━━━━━━\n"
+          "🛣 <b>Avtomobil yo'llari · Loyihalash va Qurish</b>\n"
+          f"👉 <a href=\"{CH_URL}\">@{ch.lstrip('@')}</a> — har kuni foydali ma'lumot")
+SHARE = "https://t.me/share/url?" + urllib.parse.urlencode({"url": CH_URL, "text": "Yo'l qurilishi bo'yicha foydali kanal 👇"})
+BUTTONS = json.dumps({"inline_keyboard": [[{"text": "🔔 Obuna bo'lish", "url": CH_URL},
+                                            {"text": "📤 Do'stga ulashish", "url": SHARE}]]}, ensure_ascii=False)
+
+
+def fmt(text):
+    return html.escape(text, quote=False) + FOOTER
+
+
 def send(p, chat=None):
     base = {"chat_id": chat or ch, "disable_notification": "true"}
     k = p["kind"]
@@ -112,19 +126,20 @@ def send(p, chat=None):
                  is_anonymous="true")
         if k == "quiz":
             f.update(type="quiz", correct_option_id=p["correct"], explanation=p.get("explanation", ""))
-        elif p.get("multiple"):
-            f["allows_multiple_answers"] = "true"
+        else:
+            f["reply_markup"] = BUTTONS
+            if p.get("multiple"):
+                f["allows_multiple_answers"] = "true"
         return api("sendPoll", f)
-    text = p["text"]
+    text = fmt(p["text"])
+    base = dict(base, parse_mode="HTML", reply_markup=BUTTONS)
     m = media_for(p["id"])
     if m is None:
-        if p.get("needs_media"):
-            return None  # media yuklanmagan — o'tkazib yuboriladi
         return api("sendMessage", dict(base, text=text, disable_web_page_preview="true"))
     method, field, path = m
     if len(text) <= 1024:
         return api(method, dict(base, caption=text), field, path)
-    r = api(method, base, field, path)
+    r = api(method, {k2: v for k2, v in base.items() if k2 not in ("parse_mode", "reply_markup")}, field, path)
     api("sendMessage", dict(base, text=text, disable_web_page_preview="true"))
     return r
 
@@ -204,6 +219,16 @@ if os.environ.get("DIGEST") == "1" or (digest_due and owner):
     st["digest"] = now.strftime("%Y-%m-%d")
     if not DRY:
         json.dump(st, open(sp, "w"), indent=0)
+
+
+if os.environ.get("PROFILE") == "1":
+    # Kanal bio'si va avatarini yangilash (bot uchun "Kanal profilini o'zgartirish" huquqi kerak)
+    desc = open(f"{D}/profile/description.txt", encoding="utf-8").read().strip()
+    api("setChatDescription", {"chat_id": ch, "description": desc})
+    print("Bio yangilandi")
+    api("setChatPhoto", {"chat_id": ch}, "photo", f"{D}/profile/avatar.png")
+    print("Avatar yangilandi")
+    sys.exit(0)
 
 sent_any = False
 for p in sorted(posts, key=lambda x: (x["at"], x["id"])):

@@ -13,6 +13,10 @@ on:
         description: "Faqat tekshirish (hech narsa joylamaydi)"
         type: boolean
         default: true
+      profile:
+        description: "Kanal bio va avatarini yangilash"
+        type: boolean
+        default: false
       digest:
         description: "Bugungi postlar ro'yxatini hozir menga yuborish"
         type: boolean
@@ -34,6 +38,7 @@ jobs:
           TELEGRAM_CHANNEL: "@grandroaduzb"
           CHECK: ${{ inputs.check && '1' || '' }}
           DIGEST: ${{ inputs.digest && '1' || '' }}
+          PROFILE: ${{ inputs.profile && '1' || '' }}
         run: python3 grandroaduz/post.py
       - name: Holatni saqlash
         if: always()

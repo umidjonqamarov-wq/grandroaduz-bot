@@ -14,7 +14,7 @@ def txt(body, tags):
 
 # ---------------- 26–28-noyabr (qayta ishga tushish) ----------------
 add("2026-11-26 13:00", "text", "Kanal qayta ishga tushdi", text=txt(
-"🔁 Kanal yangi formatda qayta ishga tushdi!\n\nBugundan boshlab har kuni 3 ta post:\n📘 normativ hujjatlar (GOST, ShNQ)\n🧱 yo'l qurilishi bo'yicha foydali bilimlar\n⛏ karyer va kon yo'llari bo'yicha amaliy tajriba\n📰 soha yangiliklari\n🌉 dunyoning eng qiziq yo'llari va ko'priklari\n\nHar yakshanba 19:00 da — 10 ta test 🧠\n\nKanalni yo'l sohasidagi hamkasblaringizga ulashing 👇\nt.me/grandroaduzb",
+"🛣 KANAL YANGI FORMATDA!\n\nAssalomu alaykum, hurmatli hamkasblar! 👷\n\nBugundan boshlab kanalda har kuni 3 ta foydali post:\n\n🕐 13:00 — bilim va amaliy tajriba\n🕖 19:00 — normativ hujjatlar, so'rovnoma va testlar\n🕙 22:00 — soha yangiliklari va dunyoning eng qiziq yo'llari\n\n🧠 Har yakshanba 19:00 da — 10 ta test\n\nSavol bering, fikr bildiring — kanal siz uchun! 👇",
 "#kanal #avtomobil_yollari"))
 
 add("2026-11-26 19:00", "text", "Yo'l sohasidagi asosiy normativlar ro'yxati", text=txt(
@@ -51,7 +51,7 @@ add("2026-11-28 22:00", "text", "Eng uzun avtomobil tunnellari TOP-3", text=txt(
 
 # ---------------- 1-hafta ----------------
 add("2026-11-29 13:00", "text", "Bugun 19:00 da 10 ta test — e'lon", text=txt(
-"🧠 Bugun soat 19:00 da — 10 ta test!\n\nMavzular: yo'l qatlamlari, bitum, yo'l texnikasi (greyder, finisher, freza, katok), piket va bo'ylama profil.\n\nO'zingizni sinab ko'ring va hamkasblaringizni ham chaqiring 👇\nt.me/grandroaduzb",
+"🧠 Bugun soat 19:00 da — 10 ta test!\n\nMavzular: yo'l qatlamlari, bitum, yo'l texnikasi (greyder, finisher, freza, katok), piket va bo'ylama profil.\n\nO'zingizni sinab ko'ring va hamkasblaringizni ham chaqiring 👇",
 "#test #yakshanba"))
 
 add("2026-11-29 21:00", "poll", "So'rovnoma: qaysi mavzu kerakli?", multiple=True,

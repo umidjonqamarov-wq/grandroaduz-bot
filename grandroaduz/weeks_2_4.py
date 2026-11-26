@@ -198,7 +198,7 @@ def register(add, txt):
       "#yangilik #yil_yakuni")
 
     T("2026-12-26 13:00", "text", "Kanalning 2027-yil rejasi",
-      "📅 Kanalning 2027-yil rejasi\n\nBir oyda kanal yangi formatda ishladi: har kuni 3 ta post, har yakshanba test.\n\n2027-yilda:\n▪️ Normativ hujjatlar — fayl bilan\n▪️ Ko'proq amaliy tajriba: karyer yo'llari, geodeziya, hisob-kitoblar\n▪️ Qisqa video qo'llanmalar (AutoCAD, Civil 3D)\n▪️ Haftalik testlar davom etadi\n\nSizdan: qaysi mavzu yetishmayotganini izohda yozing va kanalni hamkasblarga ulashing 👇\nt.me/grandroaduzb",
+      "📅 Kanalning 2027-yil rejasi\n\nBir oyda kanal yangi formatda ishladi: har kuni 3 ta post, har yakshanba test.\n\n2027-yilda:\n▪️ Normativ hujjatlar — fayl bilan\n▪️ Ko'proq amaliy tajriba: karyer yo'llari, geodeziya, hisob-kitoblar\n▪️ Qisqa video qo'llanmalar (AutoCAD, Civil 3D)\n▪️ Haftalik testlar davom etadi\n\nSizdan: qaysi mavzu yetishmayotganini izohda yozing va kanalni hamkasblarga ulashing 👇",
       "#kanal")
     T("2026-12-26 19:00", "text", "Yo'l quruvchining eng muhim 5 hujjati",
       "📘 Yo'l quruvchining eng muhim 5 hujjati\n\n1️⃣ ShNQ 2.05.02-07 — loyihalashning asosi\n2️⃣ GOST 9128-2013 — asfaltbeton aralashmalari\n3️⃣ GOST 12801-98 — laboratoriya sinovlari\n4️⃣ GOST 8267-93 — chaqiq tosh\n5️⃣ ShNQ 2.05.03-12 — ko'priklar va quvurlar\n\n🔖 Shu beshtasini bilsangiz, ob'ektdagi savollarning ko'piga javob topasiz.",
