@@ -72,9 +72,10 @@
   "id": "2026-11-28_1300",
   "at": "2026-11-28 13:00",
   "kind": "text",
-  "title": "Nivelir bilan ishlashda 5 ta xato",
+  "title": "Nivelir bilan ishlashda 5 ta xato (video)",
   "ready": true,
-  "text": "📏 Geodeziyachi daftaridan: nivelir bilan ishlashda 5 ta keng tarqalgan xato\n\n1️⃣ Asbobni tekshirmaslik — i-burchak xatosi butun yo'nalishni buzadi.\n2️⃣ Reyka tik turmaydi — og'ishi hisobni oshirib yuboradi.\n3️⃣ Orqa va old nuqtalargacha masofa teng emas.\n4️⃣ Yo'lni yopmaslik — nevyazkani tekshirmay ishni tugatish.\n5️⃣ Daftarga shoshib yozish — bitta raqam xatosi kesma-to'kma hajmini o'zgartiradi.\n\nSiz qaysi xatoga ko'p duch kelgansiz? 👇\n\n#tajriba #geodeziya"
+  "html": true,
+  "text": "<b>📏 Nivelir bilan ishlashda 5 ta keng tarqalgan xato</b>\n\n1️⃣ <b>Asbobni tekshirmaslik</b> — i-burchak xatosi har bir hisobda to'planadi.\n✓ Ishdan oldin «ikki qoziq» usulida tekshiring.\n\n2️⃣ <b>Reyka tik turmaydi</b> — og'sa, hisob doim kattaroq chiqadi.\n✓ Doiraviy daraja bilan tik tuting yoki tebratib, eng kichik hisobni yozing.\n\n3️⃣ <b>Orqa va old masofa teng emas</b> — teng bo'lsa, i-burchak va Yer egriligi xatolari yo'qoladi.\n✓ Masofani dalnomer iplari bilan o'lchang.\n\n4️⃣ <b>Yo'lni yopmaslik</b> — yo'l ma'lum reperda tugashi kerak.\n✓ Nevyazka ≤ ruxsat etilgan (texnik nivelirlashda ±50 mm·√L, L — km).\n\n5️⃣ <b>Daftarga shoshib yozish</b> — bitta raqam kesma-to'kma hajmini o'zgartiradi.\n✓ Har stansiyada qora–qizil farqini tekshiring: ±5 mm dan oshmasin.\n\n💬 Siz qaysi xatoga ko'p duch kelgansiz? Izohda yozing 👇\n\n#tajriba #geodeziya #nivelir"
  },
  {
   "id": "2026-11-28_1900",

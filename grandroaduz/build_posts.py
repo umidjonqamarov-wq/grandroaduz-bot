@@ -83,9 +83,15 @@ add("2026-11-27 22:00", "text", "Yangilik: Samarqand — Buxoro 1,5 soatda (vide
 "Manba: kun.uz (04.11.2026)",
 "#yangilik #pullik_yol #samarqand #buxoro"))
 
-add("2026-11-28 13:00", "text", "Nivelir bilan ishlashda 5 ta xato", text=txt(
-"📏 Geodeziyachi daftaridan: nivelir bilan ishlashda 5 ta keng tarqalgan xato\n\n1️⃣ Asbobni tekshirmaslik — i-burchak xatosi butun yo'nalishni buzadi.\n2️⃣ Reyka tik turmaydi — og'ishi hisobni oshirib yuboradi.\n3️⃣ Orqa va old nuqtalargacha masofa teng emas.\n4️⃣ Yo'lni yopmaslik — nevyazkani tekshirmay ishni tugatish.\n5️⃣ Daftarga shoshib yozish — bitta raqam xatosi kesma-to'kma hajmini o'zgartiradi.\n\nSiz qaysi xatoga ko'p duch kelgansiz? 👇",
-"#tajriba #geodeziya"))
+add("2026-11-28 13:00", "text", "Nivelir bilan ishlashda 5 ta xato (video)", html=True, text=txt(
+"<b>📏 Nivelir bilan ishlashda 5 ta keng tarqalgan xato</b>\n\n"
+"1️⃣ <b>Asbobni tekshirmaslik</b> — i-burchak xatosi har bir hisobda to'planadi.\n✓ Ishdan oldin «ikki qoziq» usulida tekshiring.\n\n"
+"2️⃣ <b>Reyka tik turmaydi</b> — og'sa, hisob doim kattaroq chiqadi.\n✓ Doiraviy daraja bilan tik tuting yoki tebratib, eng kichik hisobni yozing.\n\n"
+"3️⃣ <b>Orqa va old masofa teng emas</b> — teng bo'lsa, i-burchak va Yer egriligi xatolari yo'qoladi.\n✓ Masofani dalnomer iplari bilan o'lchang.\n\n"
+"4️⃣ <b>Yo'lni yopmaslik</b> — yo'l ma'lum reperda tugashi kerak.\n✓ Nevyazka ≤ ruxsat etilgan (texnik nivelirlashda ±50 mm·√L, L — km).\n\n"
+"5️⃣ <b>Daftarga shoshib yozish</b> — bitta raqam kesma-to'kma hajmini o'zgartiradi.\n✓ Har stansiyada qora–qizil farqini tekshiring: ±5 mm dan oshmasin.\n\n"
+"💬 Siz qaysi xatoga ko'p duch kelgansiz? Izohda yozing 👇",
+"#tajriba #geodeziya #nivelir"))
 
 add("2026-11-28 19:00", "text", "ShNQ, QMQ, GOST, SP — farqi nima?", text=txt(
 "📘 ShNQ, QMQ, GOST, SP — farqi nima?\n\n▪️ ShNQ — Shaharsozlik normalari va qoidalari. O'zbekistonda loyihalash va qurilishning asosiy talablari.\n▪️ QMQ — Qurilish me'yorlari va qoidalari. Oldingi O'zbekiston normalari, ko'pi ShNQ bilan almashtirilgan.\n▪️ GOST — davlatlararo standart: materiallar, mahsulotlar va sinov usullari.\n▪️ O'z DSt — O'zbekiston davlat standarti.\n▪️ SP — Rossiyaning qoidalar to'plami (yangilangan SNiP). Taqqoslash uchun foydali.\n\n💡 Qoida: loyihalashda — ShNQ, material sifatida — GOST.",
