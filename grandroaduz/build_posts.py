@@ -41,6 +41,21 @@ add("2026-11-26 22:00", "text", "Asfalt: issiqlik bilan poyga (video)", text=txt
 "🔥 Asfalt: issiqlik bilan poyga\n\nAsfalt yotqizilgan paytdan ortga sanoq boshlanadi:\n\n🌡 140–160°C — yotqizish harorati\n🧊 ≈80°C — bitum qotadi, katok endi zichlay olmaydi\n⏱ Yupqa qatlamda bu oyna ba'zan 10 daqiqadan ham qisqa\n📉 Havo bo'shlig'i +1% (7% dan yuqori) — yo'l umri taxminan −10%\n♻️ AQShda qirib olingan asfaltning 94% yangi yo'lga qaytadi\n\nManbalar: TxDOT, NCAT, NAPA\n\nSizning obyektingizda zichlik qanday tekshiriladi — yadro zichlik o'lchagich, keren yoki boshqa usul? Izohda yozing 👇",
 "#asfalt #zichlash #yol_qurilishi"))
 
+add("2026-11-27 10:00", "text", "Yo'l bitumlari va markalari (video)", html=True, text=txt(
+"<b>🛢 Bitum — yo'lning yelimi</b>\n\n"
+"Asfaltbeton massasining atigi ~5–7% i, lekin butun qoplamani bog'lab turadi. Noto'g'ri tanlansa — yozda iz, qishda yoriq.\n\n"
+"<b>1. Yopishqoq yo'l bitumlari (BND)</b> — GOST 22245-90\n"
+"<blockquote>BND 40/60 — juda issiq hudud, og'ir yuk\n"
+"<b>BND 60/90 — O'zbekiston uchun universal</b>\n"
+"BND 90/130 — mo'tadil va salqin\n"
+"BND 130/200, 200/300 — sovuq iqlim</blockquote>\n"
+"Raqamlar — penetratsiya: +25 °C da igna necha 0,1 mm botadi. Raqam kichik — bitum qattiq.\n"
+"GOST 33133-2014 da: BND 35/50, 50/70, 70/100, 100/130.\n\n"
+"<b>2. Suyuq bitumlar</b> — GOST 11955-82: SG, MG, MGO (sovuq asfalt, grunt mustahkamlash)\n\n"
+"<b>3. Polimer-bitum (PBB)</b> — bitum + SBS polimer: issiq-sovuqqa va yoriqqa chidamli.\n\n"
+"💬 Obyektingizda qaysi marka ishlatiladi? Izohda yozing 👇",
+"#bitum #asfalt #material #bilim"))
+
 add("2026-11-27 13:00", "text", "Avtomobil yo'li qanday loyihalanadi: 6 bosqich (video)", html=True, text=txt(
 "<b>📐 Yo'l qurilishidan oldin — 6 bosqichli loyiha</b>\n\n"
 "<blockquote><b>1 · Izlanishlar</b> — geodezik syomka, geologiya, gidrologiya\n"
@@ -58,7 +73,7 @@ add("2026-11-27 19:00", "poll", "So'rovnoma: siz sohada kimsiz?",
 
 add("2026-11-27 22:00", "text", "Yangilik: Samarqand — Buxoro 1,5 soatda (video)", html=True, text=txt(
 "<b>📰 Samarqand — Buxoro: 5 soat o'rniga 1,5 soat</b>\n\n"
-"Prezident 4-noyabr kuni Buxoroga tashrifi chog'ida ikki shahar o'rtasida <b>sement-beton qoplamali pullik avtomagistral</b> qurishni topshirdi.\n\n"
+"Prezidentimiz 4-noyabr kuni Buxoroga tashrifi chog'ida ikki shahar o'rtasida <b>sement-beton qoplamali pullik avtomagistral</b> qurishni topshirdi.\n\n"
 "<blockquote>🕔 Hozir: ~5 soat\n"
 "🚀 Yangi yo'lda: ~1,5 soat\n"
 "📋 Avval bosh reja, keyin sheriklar bilan muzokaralar\n"

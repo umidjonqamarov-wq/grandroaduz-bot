@@ -9,8 +9,8 @@ P, text, font, ease, back, mix, polyline = m.P, m.text, m.font, m.ease, m.back, 
 Y, WHITE, MUTED, NAVY, GREY, BLUE, GREEN = m.Y, m.WHITE, m.MUTED, m.NAVY, m.GREY, m.BLUE, m.GREEN
 BG = m.BG
 
-STARTS = [0.0, 3.12, 14.65, 22.41, 30.4, 38.62, 56.38, 61.68]
-DUR = 66.1
+STARTS = [0.0, 3.15, 14.53, 22.41, 30.32, 38.59, 56.22, 61.34]
+DUR = 65.8
 SAM, BUX = (860, 820), (220, 980)
 
 def tag(dr, a):
@@ -50,7 +50,7 @@ def scene_title(dr, k):
 def scene_map(dr, k):
     tag(dr, 1)
     text(dr, (60, 270), "Yangi pullik avtomagistral", font("Black", 58), WHITE, "la", ease(k * 4))
-    text(dr, (60, 345), "Prezident topşiriği · Buxoro, 4-noyabr", font("SemiBold", 32), MUTED, "la", ease(k * 4 - 0.4))
+    text(dr, (60, 345), "Prezidentimiz topşiriği · Buxoro, 4-noyabr", font("SemiBold", 32), MUTED, "la", ease(k * 4 - 0.4))
     polyline(dr, oldroad(k), 1, (70, 85, 105), 8)
     text(dr, (540, 1180), "hozirgi yöl", font("Medium", 28), GREY, "mm", ease(k * 3))
     polyline(dr, [SAM, BUX], ease(k * 1.6 - 0.2), Y, 14)
