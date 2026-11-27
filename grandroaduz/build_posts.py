@@ -93,12 +93,12 @@ add("2026-11-28 13:00", "text", "Nivelir bilan ishlashda 5 ta xato (video)", htm
 "💬 Siz qaysi xatoga ko'p duch kelgansiz? Izohda yozing 👇",
 "#tajriba #geodeziya #nivelir"))
 
-add("2026-11-28 19:00", "text", "ShNQ, QMQ, GOST, SP — farqi nima?", text=txt(
-"📘 ShNQ, QMQ, GOST, SP — farqi nima?\n\n▪️ ShNQ — Shaharsozlik normalari va qoidalari. O'zbekistonda loyihalash va qurilishning asosiy talablari.\n▪️ QMQ — Qurilish me'yorlari va qoidalari. Oldingi O'zbekiston normalari, ko'pi ShNQ bilan almashtirilgan.\n▪️ GOST — davlatlararo standart: materiallar, mahsulotlar va sinov usullari.\n▪️ O'z DSt — O'zbekiston davlat standarti.\n▪️ SP — Rossiyaning qoidalar to'plami (yangilangan SNiP). Taqqoslash uchun foydali.\n\n💡 Qoida: loyihalashda — ShNQ, material sifatida — GOST.",
+add("2026-11-28 19:00", "text", "ShNQ, QMQ, GOST, SP — farqi nima? (video)", text=txt(
+"📘 ShNQ, QMQ, GOST, SP — farqi nima?\n\n▪️ ShNQ — Shaharsozlik normalari va qoidalari. O'zbekistonda loyihalash va qurilishning asosiy talablari (masalan, ShNQ 2.05.02-23 — Avtomobil yo'llari).\n▪️ QMQ — Qurilish me'yorlari va qoidalari. Oldingi O'zbekiston normalari, ko'pi ShNQ bilan almashtirilgan — amaldagi tahririni tekshiring.\n▪️ GOST — davlatlararo standart: materiallar, mahsulotlar va sinov usullari.\n▪️ O'z DSt — O'zbekiston davlat standarti.\n▪️ SP — Rossiyaning qoidalar to'plami (yangilangan SNiP). Taqqoslash uchun foydali.\n\n💡 Qoida: loyihalashda — ShNQ, material va sinovlarda — GOST.\n\n💬 Sizga qaysi hujjat ko'proq kerak? Izohda yozing 👇",
 "#normativ #bilim"))
 
-add("2026-11-28 22:00", "text", "Eng uzun avtomobil tunnellari TOP-3", text=txt(
-"🚇 Dunyodagi eng uzun avtomobil tunnellari — TOP-3\n\n🥇 Lerdal, Norvegiya — 24,5 km\n🥈 Yamate, Yaponiya (Tokio) — 18,2 km\n🥉 Chjongnanshan, Xitoy — 18 km\n\n💡 Lerdal tunnelida haydovchi charchamasligi uchun har 6 km da ko'k nur bilan yoritilgan katta «g'or» qilingan.",
+add("2026-11-28 22:00", "text", "Eng uzun avtomobil tunnellari TOP-3 (video)", text=txt(
+"🚇 Dunyodagi eng uzun avtomobil tunnellari — TOP-3\n\n🥇 Lerdal, Norvegiya — 24,5 km (2000-yildan beri rekordchi)\n🥈 Tyanshan Shengli, Xitoy — 22,1 km (2025-yil dekabrda ochildi, dunyodagi eng uzun avtomagistral tunneli)\n🥉 Yamate, Yaponiya (Tokio) — 18,2 km\n\n💡 Lerdal tunnelida haydovchi charchamasligi uchun har ~6 km da ko'k nur bilan yoritilgan katta «g'or» qilingan.\n\n💬 Siz qaysi tunneldan o'tishni xohlardingiz? Izohda yozing 👇",
 "#dunyo_yollari #tunnel"))
 
 # ---------------- 1-hafta ----------------

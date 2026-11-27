@@ -314,11 +314,15 @@ if PREVIEW:
     # Bitta postni faqat egasiga ko'rsatish (kanalga emas)
     if not owner:
         sys.exit("Egasining chat id'si yo'q — botga /start yozing")
-    pp = next((x for x in posts if x.get("id") == PREVIEW), None)
-    if not pp:
+    toks = [t.strip() for t in PREVIEW.split(",") if t.strip()]
+    sel = [x for x in posts if any(x.get("id") == t or x.get("id", "").startswith(t) for t in toks)]
+    sel.sort(key=lambda x: (x.get("at", ""), x.get("id", "")))
+    if not sel:
         sys.exit("Post topilmadi: " + PREVIEW)
-    api("sendMessage", {"chat_id": owner, "text": f"👀 Ko'rib chiqish: {PREVIEW}", "disable_notification": "true"})
-    send(pp, chat=owner)
+    for pp in sel:
+        api("sendMessage", {"chat_id": owner, "text": f"👀 Ko'rib chiqish: {pp['id']} — {pp.get('at', '')}", "disable_notification": "true"})
+        send(pp, chat=owner)
+        time.sleep(2)
     print("preview yuborildi:", PREVIEW)
     if not DRY:
         json.dump(st, open(sp, "w"), indent=0)
