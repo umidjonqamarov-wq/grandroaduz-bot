@@ -41,7 +41,7 @@ add("2026-11-26 22:00", "text", "Asfalt: issiqlik bilan poyga (video)", text=txt
 "🔥 Asfalt: issiqlik bilan poyga\n\nAsfalt yotqizilgan paytdan ortga sanoq boshlanadi:\n\n🌡 140–160°C — yotqizish harorati\n🧊 ≈80°C — bitum qotadi, katok endi zichlay olmaydi\n⏱ Yupqa qatlamda bu oyna ba'zan 10 daqiqadan ham qisqa\n📉 Havo bo'shlig'i +1% (7% dan yuqori) — yo'l umri taxminan −10%\n♻️ AQShda qirib olingan asfaltning 94% yangi yo'lga qaytadi\n\nManbalar: TxDOT, NCAT, NAPA\n\nSizning obyektingizda zichlik qanday tekshiriladi — yadro zichlik o'lchagich, keren yoki boshqa usul? Izohda yozing 👇",
 "#asfalt #zichlash #yol_qurilishi"))
 
-add("2026-11-27 10:00", "text", "Yo'l bitumlari va markalari (video)", html=True, text=txt(
+add("2026-11-27 10:30", "text", "Yo'l bitumlari va markalari (video)", html=True, text=txt(
 "<b>🛢 Bitum — yo'lning yelimi</b>\n\n"
 "Asfaltbeton massasining atigi ~5–7% i, lekin butun qoplamani bog'lab turadi. Noto'g'ri tanlansa — yozda iz, qishda yoriq.\n\n"
 "<b>1. Yopishqoq yo'l bitumlari (BND)</b> — GOST 22245-90\n"
