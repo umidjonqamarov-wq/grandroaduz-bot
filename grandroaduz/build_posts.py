@@ -50,7 +50,7 @@ add("2026-11-27 10:00", "text", "Yo'l bitumlari va markalari (video)", html=True
 "BND 90/130 — mo'tadil va salqin\n"
 "BND 130/200, 200/300 — sovuq iqlim</blockquote>\n"
 "Raqamlar — penetratsiya: +25 °C da igna necha 0,1 mm botadi. Raqam kichik — bitum qattiq.\n"
-"GOST 33133-2014 da: BND 35/50, 50/70, 70/100, 100/130.\n\n"
+"GOST 33133-2014 da: BND 35/50, 50/70, 70/100, 100/130, 130/200.\n\n"
 "<b>2. Suyuq bitumlar</b> — GOST 11955-82: SG, MG, MGO (sovuq asfalt, grunt mustahkamlash)\n\n"
 "<b>3. Polimer-bitum (PBB)</b> — bitum + SBS polimer: issiq-sovuqqa va yoriqqa chidamli.\n\n"
 "💬 Obyektingizda qaysi marka ishlatiladi? Izohda yozing 👇",

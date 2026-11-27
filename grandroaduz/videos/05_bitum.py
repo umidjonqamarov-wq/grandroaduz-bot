@@ -83,7 +83,7 @@ def s_pen(dr, k):
 
 def s_grades(dr, k):
     head(dr, "BND markalari", "GOST 22245-90 · penetratsiya, 0,1 mm", k)
-    rows = [("BND 40/60", "41–60", "juda issiq · oğir yuk", RED),
+    rows = [("BND 40/60", "40–60", "juda issiq · oğir yuk", RED),
             ("BND 60/90", "61–90", "Özbekiston uçun universal", Y),
             ("BND 90/130", "91–130", "möʼtadil · salqin", GREEN),
             ("BND 130/200", "131–200", "sovuq iqlim", BLUE),
@@ -99,7 +99,7 @@ def s_grades(dr, k):
         text(dr, (100, y + 62), mk, font("Black", 42), WHITE, "lm", a)
         text(dr, (470, y + 62), pen, font("Black", 40), col, "lm", a)
         text(dr, (640, y + 62), use, font("SemiBold", 25), WHITE if hl else MUTED, "lm", a)
-    text(dr, (60, 1215), "GOST 33133-2014 da: BND 35/50, 50/70, 70/100, 100/130", font("SemiBold", 28), MUTED, "la", ease(k * 3 - 2.2))
+    text(dr, (60, 1215), "GOST 33133-2014: BND 35/50 · 50/70 · 70/100 · 100/130 · 130/200", font("SemiBold", 28), MUTED, "la", ease(k * 3 - 2.2))
 
 def s_liquid(dr, k):
     head(dr, "Suyuq yöl bitumlari", "GOST 11955-82 · sovuq asfalt, grunt mustahkamlaş", k)
