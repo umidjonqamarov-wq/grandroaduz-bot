@@ -6,8 +6,8 @@ from PIL import Image, ImageDraw, ImageFont
 W, H, S = 1080, 1350, 2           # S — supersampling
 FPS = 30
 # sahnalar diktor ovoziga moslangan (soniya)
-STARTS = [0.0, 5.72, 19.6, 30.39, 39.43, 50.9, 62.31, 70.18]   # intro, 1..6, outro
-DUR = 74.3
+STARTS = [0.0, 6.24, 18.99, 28.89, 37.79, 48.68, 59.14, 66.23]   # intro, 1..6, outro
+DUR = 69.8
 INTRO = STARTS[1]
 OUT = sys.argv[1] if len(sys.argv) > 1 else "out.mp4"
 
@@ -39,7 +39,7 @@ STAGES = [
     ("Izlanişlar", "Geodezik syomka, geologiya, gidrologiya"),
     ("Trassa tanlaş", "Bir neçta variant — eng arzon va xavfsizi"),
     ("Plan", "Töğri qismlar, egri çiziqlar, radiuslar"),
-    ("Böylama profil", "Balandlik, qiyalik, kesma va tökmalar"),
+    ("Böylama profil", "Balandlik, qiyalik, öyma va kötarmalar"),
     ("Köndalang kesim", "Harakat qismi, yöl yoqasi, qatlamlar"),
     ("Smeta va ekspertiza", "Hajmlar, narx, davlat ekspertizasi"),
 ]
@@ -145,8 +145,8 @@ def d4(dr, t):  # böylama profil
     polyline(dr, design, ease((t - 0.25) * 2), Y, 6)
     b = ease((t - 0.65) * 3)
     text(dr, (980, 760), "loyiha çiziği  i = 20‰", font("Bold", 28), Y, "ra", b)
-    text(dr, (100, 1150), "■ kesma", font("SemiBold", 26), RED, "la", b)
-    text(dr, (300, 1150), "■ tökma", font("SemiBold", 26), GREEN, "la", b)
+    text(dr, (100, 1150), "■ öyma", font("SemiBold", 26), RED, "la", b)
+    text(dr, (300, 1150), "■ kötarma", font("SemiBold", 26), GREEN, "la", b)
     text(dr, (980, 1150), "— yer sathi", font("SemiBold", 26), (150, 120, 90), "ra", b)
 
 def d5(dr, t):  # köndalang kesim
@@ -196,7 +196,7 @@ DIAG = [d1, d2, d3, d4, d5, d6]
 FACTS = ["Relyef · grunt namunasi · suv oqimi",
          "Uzunlik · köpriklar · yer işlari hajmi",
          "Radius katta — tezlik yuqori, xavf kam",
-         "Kesma hajmi ≈ tökma hajmi",
+         "Öyma hajmi ≈ kötarma hajmi",
          "Asfaltbeton → çaqiq tosh → qum-şağal",
          "Ekspertizasiz quriliş boşlanmaydi"]
 

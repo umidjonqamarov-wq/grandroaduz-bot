@@ -9,8 +9,8 @@ Y, WHITE, MUTED, NAVY, GREY, BLUE, GREEN, RED = m.Y, m.WHITE, m.MUTED, m.NAVY, m
 BG = m.BG
 CARD = (24, 38, 58)
 LEAD = 0.3                      # ovoz videodan shuncha keyin boşlanadi
-STARTS = [0.0, 3.29, 16.64, 27.08, 38.56, 47.79, 60.14]
-DUR = 63.18 + LEAD + 0.6
+STARTS = [0.0, 2.95, 16.43, 26.74, 38.75, 47.57, 59.34]
+DUR = 62.22 + LEAD + 0.6
 STARTS = [0.0] + [s + LEAD for s in STARTS[1:]]
 
 # diktor matni (sahnalar ičida yozuvlar shu gaplar boşlanişiga moslanadi)
@@ -29,7 +29,7 @@ NAR = [
      "Nivelir yo'li ma'lum reperda tugashi kerak.",
      "Shunda nevyazka chiqadi va uni ruxsat etilgan qiymat bilan solishtirasiz."],
     ["Beshinchi xato — daftarga shoshib yozish.",
-     "Bitta raqam xatosi kesma va to'kma hajmini o'zgartirib yuboradi.",
+     "Bitta raqam xatosi o'yma va ko'tarma hajmini o'zgartirib yuboradi.",
      "Har stansiyada reykaning qora va qizil tomonlari farqini tekshiring: farq besh millimetrdan oshmasin."],
     ["Siz qaysi xatoga ko'p duch kelgansiz? Izohda yozing."],
 ]
@@ -175,7 +175,7 @@ def s5(dr, k):
             colr = mix((40, 40, 40), RED, bad) if (r == 2 and j >= 2) else (40, 40, 40)
             text(dr, (100 + j * 235, y), v, font("Bold", 38), colr, "la", a)
     if bad > 0:
-        text(dr, (540, 830), "Bitta raqam xatosi → kesma va tökma hajmi özgaradi", font("Bold", 30), RED, "mm", bad)
+        text(dr, (540, 830), "Bitta raqam xatosi → öyma va kötarma hajmi özgaradi", font("Bold", 30), RED, "mm", bad)
     tip(dr, 1000, ["Har stansiyada qora–qizil farqini", "tekşiring: ±5 mm dan oşmasin"], at(2))
 
 def s_outro(dr, k):

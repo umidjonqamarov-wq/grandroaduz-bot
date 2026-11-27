@@ -61,7 +61,7 @@ add("2026-11-27 13:00", "text", "Avtomobil yo'li qanday loyihalanadi: 6 bosqich 
 "<blockquote><b>1 · Izlanishlar</b> — geodezik syomka, geologiya, gidrologiya\n"
 "<b>2 · Trassa tanlash</b> — variantlar ichidan eng arzon va xavfsizi\n"
 "<b>3 · Plan</b> — to'g'ri qismlar, egri chiziqlar, radiuslar\n"
-"<b>4 · Bo'ylama profil</b> — qiyalik, kesma va to'kmalar\n"
+"<b>4 · Bo'ylama profil</b> — qiyalik, o'yma va ko'tarmalar\n"
 "<b>5 · Ko'ndalang kesim</b> — harakat qismi va qatlamlar\n"
 "<b>6 · Smeta va ekspertiza</b> — hajm, narx, davlat xulosasi</blockquote>\n\n"
 "💬 Qaysi bosqichni birinchi bo'lib batafsil ochaylik? Izohda raqamini yozing 👇",
@@ -89,7 +89,7 @@ add("2026-11-28 13:00", "text", "Nivelir bilan ishlashda 5 ta xato (video)", htm
 "2️⃣ <b>Reyka tik turmaydi</b> — og'sa, hisob doim kattaroq chiqadi.\n✓ Doiraviy daraja bilan tik tuting yoki tebratib, eng kichik hisobni yozing.\n\n"
 "3️⃣ <b>Orqa va old masofa teng emas</b> — teng bo'lsa, i-burchak va Yer egriligi xatolari yo'qoladi.\n✓ Masofani dalnomer iplari bilan o'lchang.\n\n"
 "4️⃣ <b>Yo'lni yopmaslik</b> — yo'l ma'lum reperda tugashi kerak.\n✓ Nevyazka ≤ ruxsat etilgan (texnik nivelirlashda ±50 mm·√L, L — km).\n\n"
-"5️⃣ <b>Daftarga shoshib yozish</b> — bitta raqam kesma-to'kma hajmini o'zgartiradi.\n✓ Har stansiyada qora–qizil farqini tekshiring: ±5 mm dan oshmasin.\n\n"
+"5️⃣ <b>Daftarga shoshib yozish</b> — bitta raqam o'yma-ko'tarma hajmini o'zgartiradi.\n✓ Har stansiyada qora–qizil farqini tekshiring: ±5 mm dan oshmasin.\n\n"
 "💬 Siz qaysi xatoga ko'p duch kelgansiz? Izohda yozing 👇",
 "#tajriba #geodeziya #nivelir"))
 
@@ -149,7 +149,7 @@ add("2026-12-02 22:00", "text", "Yangilik: Toshkent–Samarqand pulli yo'li", te
 "#yangilik #pulli_yol #Toshkent_Samarqand"))
 
 add("2026-12-03 13:00", "text", "AutoCAD'da bo'ylama profil — 5 qadam", text=txt(
-"🖥 AutoCAD'da yo'lning bo'ylama profilini 5 qadamda chizish\n\n1. Trassa bo'ylab piketlarni belgilang (har 100 m — PK).\n2. Har piketda yer belgisini (otmetka) yozib oling.\n3. Masshtabni tanlang: gorizontal 1:5000, vertikal 1:500.\n4. Avval yer chizig'ini, keyin loyiha chizig'ini (qizil chiziq) torting.\n5. Pastki jadvalga qiyaliklar va kesma/to'kma balandliklarini yozing.\n\n💡 Profil to'g'ri chizilsa, kesma-to'kma hajmi ham to'g'ri chiqadi.",
+"🖥 AutoCAD'da yo'lning bo'ylama profilini 5 qadamda chizish\n\n1. Trassa bo'ylab piketlarni belgilang (har 100 m — PK).\n2. Har piketda yer belgisini (otmetka) yozib oling.\n3. Masshtabni tanlang: gorizontal 1:5000, vertikal 1:500.\n4. Avval yer chizig'ini, keyin loyiha chizig'ini (qizil chiziq) torting.\n5. Pastki jadvalga qiyaliklar va o'yma/ko'tarma balandliklarini yozing.\n\n💡 Profil to'g'ri chizilsa, o'yma-ko'tarma hajmi ham to'g'ri chiqadi.",
 "#AutoCAD #loyihalash #tajriba"))
 
 add("2026-12-03 19:00", "text", "GOST 9128-2013", text=txt(
