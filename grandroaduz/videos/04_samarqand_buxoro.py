@@ -9,7 +9,7 @@ P, text, font, ease, back, mix, polyline = m.P, m.text, m.font, m.ease, m.back, 
 Y, WHITE, MUTED, NAVY, GREY, BLUE, GREEN = m.Y, m.WHITE, m.MUTED, m.NAVY, m.GREY, m.BLUE, m.GREEN
 BG = m.BG
 
-STARTS = [0.0, 3.15, 14.53, 22.41, 30.32, 38.59, 56.22, 61.34]
+STARTS = [0.0, 3.27, 12.45, 22.49, 30.43, 38.67, 56.28, 61.41]
 DUR = 65.8
 SAM, BUX = (860, 820), (220, 980)
 

@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw, ImageFont
 W, H, S = 1080, 1350, 2           # S — supersampling
 FPS = 30
 # sahnalar diktor ovoziga moslangan (soniya)
-STARTS = [0.0, 5.61, 20.79, 30.98, 40.31, 50.9, 62.31, 70.07]   # intro, 1..6, outro
+STARTS = [0.0, 5.72, 19.6, 30.39, 39.43, 50.9, 62.31, 70.18]   # intro, 1..6, outro
 DUR = 74.3
 INTRO = STARTS[1]
 OUT = sys.argv[1] if len(sys.argv) > 1 else "out.mp4"
