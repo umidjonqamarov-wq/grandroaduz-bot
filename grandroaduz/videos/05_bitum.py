@@ -91,10 +91,10 @@ def s_pen(dr, k):
 def s_grades(dr, k):
     head(dr, "BND markalari", "GOST 22245-90 · penetratsiya, 0,1 mm", k)
     rows = [("BND 40/60", "40–60", "juda issiq · oğir yuk", RED),
-            ("BND 60/90", "61–90", "Özbekiston uçun universal", Y),
-            ("BND 90/130", "91–130", "moʼtadil · salqin", GREEN),
-            ("BND 130/200", "131–200", "sovuq iqlim", BLUE),
-            ("BND 200/300", "201–300", "keskin sovuq · yengil", (140, 160, 230))]
+            ("BND 60/90", "60–90", "Özbekiston uçun universal", Y),
+            ("BND 90/130", "90–130", "moʼtadil · salqin", GREEN),
+            ("BND 130/200", "130–200", "sovuq iqlim", BLUE),
+            ("BND 200/300", "200–300", "sovuq iqlim", (140, 160, 230))]
     for j, (mk, pen, use, col) in enumerate(rows):
         a = ease(k * 4 - j * 0.35)
         if a <= 0: continue
@@ -104,9 +104,9 @@ def s_grades(dr, k):
         dr.rounded_rectangle([P(60, y), P(1020, y + 125)], 24 * S, fill=mix(NAVY, (48, 44, 20) if hl else (24, 38, 58), a),
                              outline=mix(NAVY, Y, a) if hl else None, width=3 * S)
         dr.rectangle([P(60, y + 20), P(72, y + 105)], fill=mix(NAVY, col, a))
-        text(dr, (100, y + 62), mk, font("Black", 42), WHITE, "lm", a)
-        text(dr, (470, y + 62), pen, font("Black", 40), col, "lm", a)
-        text(dr, (640, y + 62), use, font("SemiBold", 25), WHITE if hl else MUTED, "lm", a)
+        text(dr, (95, y + 62), mk, font("Black", 40), WHITE, "lm", a)
+        text(dr, (430, y + 62), pen, font("Black", 38), col, "lm", a)
+        text(dr, (650, y + 62), use, font("SemiBold", 25), WHITE if hl else MUTED, "lm", a)
     text(dr, (60, 1215), "GOST 33133-2014: BND 35/50 · 50/70 · 70/100 · 100/130 · 130/200", font("SemiBold", 28), MUTED, "la", ease(k * 3 - 2.2))
 
 def s_liquid(dr, k):
