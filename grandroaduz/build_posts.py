@@ -63,9 +63,9 @@ add("2026-11-27 22:00", "text", "Yangilik: Samarqand — Buxoro 1,5 soatda (vide
 "🚀 Yangi yo'lda: ~1,5 soat\n"
 "📋 Avval bosh reja, keyin sheriklar bilan muzokaralar\n"
 "🚄 Tezyurar poyezdlar uchun yangi temir yo'l ham rejalashtirilgan</blockquote>\n\n"
-"Narxi va qurilish muddati hali e'lon qilinmagan.\n\n"
+"Narxi va qurilish muddati hali e'lon qilinmagan. Qonunga ko'ra, pullik yo'l yonida bepul muqobil yo'l qolishi shart.\n\n"
 "💬 Bu yo'ldan foydalanarmidingiz? Izohda yozing 👇\n\n"
-"Manba: kun.uz, 04.11.2026",
+"Manba: kun.uz (04.11.2026)",
 "#yangilik #pullik_yol #samarqand #buxoro"))
 
 add("2026-11-28 13:00", "text", "Nivelir bilan ishlashda 5 ta xato", text=txt(

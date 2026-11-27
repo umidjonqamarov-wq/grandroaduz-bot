@@ -9,8 +9,8 @@ P, text, font, ease, back, mix, polyline = m.P, m.text, m.font, m.ease, m.back, 
 Y, WHITE, MUTED, NAVY, GREY, BLUE, GREEN = m.Y, m.WHITE, m.MUTED, m.NAVY, m.GREY, m.BLUE, m.GREEN
 BG = m.BG
 
-STARTS = [0.0, 5.4, 9.2, 14.5, 19.3, 24.45]
-DUR = 29.0
+STARTS = [0.0, 3.12, 14.65, 22.41, 30.4, 38.62, 56.38, 61.68]
+DUR = 66.1
 SAM, BUX = (860, 820), (220, 980)
 
 def tag(dr, a):
@@ -117,9 +117,46 @@ def scene_outro(dr, k):
     dr.rounded_rectangle([P(300, 640), P(780, 730)], 45 * S, fill=mix(NAVY, Y, b))
     text(dr, (540, 685), "Izohda yozing", font("Bold", 38), NAVY, "mm", b)
     text(dr, (540, 830), "@yol_muhandis", font("SemiBold", 32), MUTED, "mm", ease(k * 4 - 1.2))
-    text(dr, (540, 1250), "Manba: kun.uz, 04.11.2026", font("Medium", 24), GREY, "mm", ease(k * 4 - 1.2))
+    text(dr, (540, 1250), "Manba: kun.uz (04.11.2026), spot.uz, anhor.uz", font("Medium", 24), GREY, "mm", ease(k * 4 - 1.2))
 
-SCENES = [scene_title, scene_map, scene_bars, scene_steps, scene_rail, scene_outro]
+def scene_concrete(dr, k):
+    tag(dr, 1)
+    text(dr, (60, 270), "Nega sement-beton?", font("Black", 64), WHITE, "la", ease(k * 4))
+    # ikki qoplama kesimi
+    for j, (name, col, top, life, c2) in enumerate([("Asfaltbeton", (45, 48, 56), 600, "odatda qisqaroq", MUTED),
+                                                     ("Sement-beton", (175, 178, 182), 600, "odatda uzoqroq", Y)]):
+        a = ease(k * 3 - j * 0.4)
+        if a <= 0: continue
+        x0 = 90 + j * 470
+        dr.rounded_rectangle([P(x0, top), P(x0 + 420, top + 140 * a)], 16 * S, fill=col)
+        dr.rectangle([P(x0, top + 140), P(x0 + 420, top + 140 + 120 * a)], fill=(120, 110, 95))
+        text(dr, (x0 + 210, top - 50), name, font("Black", 42), WHITE, "mm", a)
+        text(dr, (x0 + 210, top + 330), "xizmat muddati:", font("Medium", 28), MUTED, "mm", a)
+        text(dr, (x0 + 210, top + 375), life, font("Bold", 34), c2, "mm", a)
+    for j, lbl in enumerate(["oğir yuk maşinalari", "issiq iqlim", "kam ta’mir"]):
+        b = ease(k * 3 - 1.2 - j * 0.3)
+        if b > 0:
+            y = 1080 + j * 62
+            dr.ellipse([P(100, y - 14), P(128, y + 14)], fill=mix(NAVY, GREEN, b))
+            text(dr, (150, y), lbl, font("Bold", 34), WHITE, "lm", b)
+
+def scene_law(dr, k):
+    tag(dr, 1)
+    text(dr, (60, 270), "Pullik yöllar", font("Black", 64), WHITE, "la", ease(k * 4))
+    rows = [("§", "Qonun: yonida bepul muqobil yöl — majburiy", Y),
+            ("1", "Urganç — Xiva: birinçi pullik yöl", WHITE),
+            ("2", "Toşkent — Andijon: tender 2027-yil martgaça", WHITE),
+            ("3", "Samarqand — Buxoro: bosh reja tayyorlanmoqda", Y)]
+    for j, (ic, t, c) in enumerate(rows):
+        a = ease(k * 3.2 - j * 0.6)
+        if a <= 0: continue
+        y = 450 + j * 190
+        dr.rounded_rectangle([P(60, y), P(1020, y + 150)], 26 * S, fill=mix(NAVY, (24, 38, 58), a))
+        dr.ellipse([P(90, y + 35), P(170, y + 115)], fill=mix(NAVY, Y if c == Y else (70, 90, 120), a))
+        text(dr, (130, y + 77), ic, font("Black", 40), NAVY if c == Y else WHITE, "mm", a)
+        text(dr, (200, y + 75), t, font("Bold", 33), c, "lm", a)
+
+SCENES = [scene_title, scene_map, scene_concrete, scene_bars, scene_steps, scene_law, scene_rail, scene_outro]
 
 def frame(tt):
     im = BG.copy(); dr = ImageDraw.Draw(im)

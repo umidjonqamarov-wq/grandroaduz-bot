@@ -6,8 +6,8 @@ from PIL import Image, ImageDraw, ImageFont
 W, H, S = 1080, 1350, 2           # S — supersampling
 FPS = 30
 # sahnalar diktor ovoziga moslangan (soniya)
-STARTS = [0.0, 3.94, 9.04, 13.54, 17.39, 22.29, 26.99, 31.44]   # intro, 1..6, outro
-DUR = 35.8
+STARTS = [0.0, 5.61, 20.79, 30.98, 40.31, 50.9, 62.31, 70.07]   # intro, 1..6, outro
+DUR = 74.3
 INTRO = STARTS[1]
 OUT = sys.argv[1] if len(sys.argv) > 1 else "out.mp4"
 
@@ -144,7 +144,7 @@ def d4(dr, t):  # böylama profil
     polyline(dr, ground, ease(t * 1.8), (150, 120, 90), 5)
     polyline(dr, design, ease((t - 0.25) * 2), Y, 6)
     b = ease((t - 0.65) * 3)
-    text(dr, (980, 760), "loyiha çizig‘i  i = 20‰", font("Bold", 28), Y, "ra", b)
+    text(dr, (980, 760), "loyiha çiziği  i = 20‰", font("Bold", 28), Y, "ra", b)
     text(dr, (100, 1150), "■ kesma", font("SemiBold", 26), RED, "la", b)
     text(dr, (300, 1150), "■ tökma", font("SemiBold", 26), GREEN, "la", b)
     text(dr, (980, 1150), "— yer sathi", font("SemiBold", 26), (150, 120, 90), "ra", b)
@@ -193,6 +193,12 @@ def d6(dr, t):  # smeta
         text(dr, (cx, cy), "TASDIQ", font("Black", 26), RED, "mm", c)
 
 DIAG = [d1, d2, d3, d4, d5, d6]
+FACTS = ["Relyef · grunt namunasi · suv oqimi",
+         "Uzunlik · köpriklar · yer işlari hajmi",
+         "Radius katta — tezlik yuqori, xavf kam",
+         "Kesma hajmi ≈ tökma hajmi",
+         "Asfaltbeton → çaqiq tosh → qum-şağal",
+         "Ekspertizasiz quriliş boşlanmaydi"]
 
 def frame(tt):
     im = BG.copy(); dr = ImageDraw.Draw(im)
@@ -229,7 +235,12 @@ def frame(tt):
         dr.line([P(90, 500), P(90 + 900 * ease(k * 3), 500)], fill=mix(NAVY, (40, 60, 90), al), width=2 * S)
         layer = Image.new("RGB", im.size, NAVY); ld = ImageDraw.Draw(layer)
         layer.paste(im)
-        DIAG[i](ld, k / 0.9)
+        el = tt - STARTS[i + 1]
+        DIAG[i](ld, min(1.0, el / 5.0))
+        fa = ease((el - 5.5) / 0.8) * al
+        if fa > 0:
+            ld.rounded_rectangle([P(90, 1205), P(990, 1290)], 22 * S, fill=mix(NAVY, (28, 44, 66), fa))
+            text(ld, (540, 1248), FACTS[i], font("Bold", 32), Y, "mm", fa)
         im = Image.blend(im, layer, al) if al < 1 else layer
         dr = ImageDraw.Draw(im)
     else:
