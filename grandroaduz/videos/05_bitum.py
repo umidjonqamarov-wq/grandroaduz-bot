@@ -10,6 +10,8 @@ BG = m.BG
 STARTS = [0.0, 6, 12, 17, 26, 40, 52, 62, 72, 80]   # main() da ovozga moslab almashtiriladi
 DUR = 90.0
 BLK = (20, 20, 24)
+FRAC = [0.0]   # joriy sahna ulushi (0..1)
+SUB = {}       # sahna ichidagi vaqt belgilari (ulush)
 
 def head(dr, title, sub, k):
     text(dr, (60, 230), title, font("Black", 62), WHITE, "la", ease(k * 4))
@@ -58,7 +60,12 @@ def s_types(dr, k):
         a = ease(k * 3 - j * 0.5)
         if a <= 0: continue
         y = 420 + j * 230
-        dr.rounded_rectangle([P(60, y), P(1020, y + 190)], 28 * S, fill=mix(NAVY, (24, 38, 58), a))
+        on = FRAC[0] >= SUB.get("types_hl", 2)
+        hl = on and j == 0
+        dim = 0.35 if (on and j > 0) else 1.0
+        a = a * dim
+        dr.rounded_rectangle([P(60, y), P(1020, y + 190)], 28 * S, fill=mix(NAVY, (48, 44, 20) if hl else (24, 38, 58), a),
+                             outline=mix(NAVY, Y, a) if hl else None, width=3 * S)
         dr.ellipse([P(95, y + 45), P(195, y + 145)], fill=mix(NAVY, col, a))
         text(dr, (145, y + 97), n, font("Black", 56), NAVY, "mm", a)
         text(dr, (230, y + 72), t.replace("bog‘lovçilar", "boğlovçilar"), font("Black", 44), WHITE, "lm", a)
@@ -85,14 +92,15 @@ def s_grades(dr, k):
     head(dr, "BND markalari", "GOST 22245-90 · penetratsiya, 0,1 mm", k)
     rows = [("BND 40/60", "40–60", "juda issiq · oğir yuk", RED),
             ("BND 60/90", "61–90", "Özbekiston uçun universal", Y),
-            ("BND 90/130", "91–130", "möʼtadil · salqin", GREEN),
+            ("BND 90/130", "91–130", "moʼtadil · salqin", GREEN),
             ("BND 130/200", "131–200", "sovuq iqlim", BLUE),
             ("BND 200/300", "201–300", "keskin sovuq · yengil", (140, 160, 230))]
     for j, (mk, pen, use, col) in enumerate(rows):
         a = ease(k * 4 - j * 0.35)
         if a <= 0: continue
         y = 420 + j * 150
-        hl = j == 1
+        f = FRAC[0]
+        hl = (j == 1 and f < SUB.get("g1", 0.33)) or (j == 0 and SUB.get("g1", .33) <= f < SUB.get("g2", .66)) or (j >= 2 and f >= SUB.get("g2", .66))
         dr.rounded_rectangle([P(60, y), P(1020, y + 125)], 24 * S, fill=mix(NAVY, (48, 44, 20) if hl else (24, 38, 58), a),
                              outline=mix(NAVY, Y, a) if hl else None, width=3 * S)
         dr.rectangle([P(60, y + 20), P(72, y + 105)], fill=mix(NAVY, col, a))
@@ -166,8 +174,9 @@ def frame(tt):
     end = STARTS[i + 1] if i + 1 < len(SCENES) else DUR
     el = tt - STARTS[i]
     k = min(1.0, el / min(6.0, end - STARTS[i]))     # animatsiya 6 s ichida
-    layer = im.copy(); SCENES[i](ImageDraw.Draw(layer), k)
     kk = (tt - STARTS[i]) / (end - STARTS[i])
+    FRAC[0] = kk
+    layer = im.copy(); SCENES[i](ImageDraw.Draw(layer), k)
     al = 1 - ease((kk - 1 + 0.35 / (end - STARTS[i])) * (end - STARTS[i]) / 0.35) if i + 1 < len(SCENES) else 1
     im = Image.blend(im, layer, max(0.0, min(1.0, al)))
     return im.resize((W, H), Image.LANCZOS)
@@ -176,6 +185,9 @@ if __name__ == "__main__":
     OUT = sys.argv[1]
     if len(sys.argv) > 2 and sys.argv[2] == "--starts":
         STARTS = [float(x) for x in sys.argv[3].split(",")]; DUR = float(sys.argv[4])
+        if len(sys.argv) > 5:
+            for kv in sys.argv[5].split(","):
+                kx, vx = kv.split("="); SUB[kx] = float(vx)
     elif len(sys.argv) > 2:
         frame(float(sys.argv[2])).save(OUT); sys.exit()
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",

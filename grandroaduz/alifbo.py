@@ -13,9 +13,14 @@ _RULES = [
 _SKIP = re.compile(r"(<[^>]+>|https?://\S+|t\.me/\S+|@\w+|#\w+|[\w.-]+\.(?:uz|io|com|org|ru)\S*)")
 
 
+# o' + tutuq belgisi (mo'tadil, mo'jiza...) — bu yerda o' emas, o + ʼ
+_TUTUQ = re.compile(r"\b([Mm])o['\u2018\u2019\u02bb\u02bc`](tadil|jiza|min|tabar|tamad|tabarlik)", re.U)
+
 def _plain(t):
+    t = _TUTUQ.sub(lambda m: m.group(1) + "o\ue000" + m.group(2), t)
     for rx, rep in _RULES:
         t = rx.sub(rep, t)
+    t = t.replace("\ue000", "\u02bc")
     return t
 
 
