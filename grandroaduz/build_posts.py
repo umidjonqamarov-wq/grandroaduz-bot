@@ -56,9 +56,17 @@ add("2026-11-27 19:00", "poll", "So'rovnoma: siz sohada kimsiz?",
     question="👷 Kanal a'zolari bilan tanishamiz! Siz yo'l sohasida kimsiz?",
     options=["Loyihachi", "Quruvchi / prorab", "Texnik nazorat / laboratoriya", "Kon / karyer sohasi", "Talaba", "Boshqa"])
 
-add("2026-11-27 22:00", "text", "Yangilik: 2026-yilda yo'llarga 442 mln dollar", text=txt(
-"📰 2026-yilda yo'l infratuzilmasiga 442 mln dollar yo'naltirilmoqda\n\nAvtomobil yo'llari qo'mitasi ma'lumotiga ko'ra, 2026-yilda 200 km avtomobil yo'lini qurish va rekonstruksiya qilish rejalashtirilgan. Yanvar–sentabrda 9 ta loyiha doirasida 110 km yo'l rekonstruksiya qilingan, bajarilgan ishlar qiymati 214,3 mln dollar.\n\n💬 Mutaxassis fikri: yiliga 200 km — katta hajm. Endi asosiy savol sifat: qatlamlar zichligi va drenajga qanchalik e'tibor berilsa, yo'l shuncha uzoq xizmat qiladi.\n\nManba: uz.kursiv.media",
-"#yangilik #yol_qurilishi"))
+add("2026-11-27 22:00", "text", "Yangilik: Samarqand — Buxoro 1,5 soatda (video)", html=True, text=txt(
+"<b>📰 Samarqand — Buxoro: 5 soat o'rniga 1,5 soat</b>\n\n"
+"Prezident 4-noyabr kuni Buxoroga tashrifi chog'ida ikki shahar o'rtasida <b>sement-beton qoplamali pullik avtomagistral</b> qurishni topshirdi.\n\n"
+"<blockquote>🕔 Hozir: ~5 soat\n"
+"🚀 Yangi yo'lda: ~1,5 soat\n"
+"📋 Avval bosh reja, keyin sheriklar bilan muzokaralar\n"
+"🚄 Tezyurar poyezdlar uchun yangi temir yo'l ham rejalashtirilgan</blockquote>\n\n"
+"Narxi va qurilish muddati hali e'lon qilinmagan.\n\n"
+"💬 Bu yo'ldan foydalanarmidingiz? Izohda yozing 👇\n\n"
+"Manba: kun.uz, 04.11.2026",
+"#yangilik #pullik_yol #samarqand #buxoro"))
 
 add("2026-11-28 13:00", "text", "Nivelir bilan ishlashda 5 ta xato", text=txt(
 "📏 Geodeziyachi daftaridan: nivelir bilan ishlashda 5 ta keng tarqalgan xato\n\n1️⃣ Asbobni tekshirmaslik — i-burchak xatosi butun yo'nalishni buzadi.\n2️⃣ Reyka tik turmaydi — og'ishi hisobni oshirib yuboradi.\n3️⃣ Orqa va old nuqtalargacha masofa teng emas.\n4️⃣ Yo'lni yopmaslik — nevyazkani tekshirmay ishni tugatish.\n5️⃣ Daftarga shoshib yozish — bitta raqam xatosi kesma-to'kma hajmini o'zgartiradi.\n\nSiz qaysi xatoga ko'p duch kelgansiz? 👇",
