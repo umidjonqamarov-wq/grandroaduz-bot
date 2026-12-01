@@ -123,16 +123,16 @@ add("2026-11-30 22:00", "text", "Yangilik: Urganch–Xiva pulli yo'li", text=txt
 "📰 Urganch–Xiva pulli yo'lidan kuniga 1700 ga yaqin avtomobil o'tmoqda\n\nO'zbekistondagi birinchi pulli yo'l — 35 km, 4 tasmali Urganch–Xiva trassasi. Yengil avtomobillar uchun yo'l haqi 17 600 so'mgacha pasaytirildi, Yangiariq–Xiva yo'nalishida — 14 520 so'm. To'lov mashinani to'xtatmasdan, elektron undiriladi.\n\n💬 Mutaxassis fikri: 1700 ta mashina — yangi yo'l uchun yaxshi boshlanish. Pulli yo'llarning foydasi — qatnov vaqti va eski yo'lga tushadigan yukning kamayishi.\n\nManba: spot.uz, Avtomobil yo'llari qo'mitasi",
 "#yangilik #pulli_yol #Xorazm"))
 
-add("2026-12-01 13:00", "text", "Karyer yo'li oddiy yo'ldan nimasi bilan farq qiladi", text=txt(
+add("2026-12-01 13:00", "text", "Karyer yo'li oddiy yo'ldan nimasi bilan farq qiladi (video)", text=txt(
 "⛏ Karyer yo'li oddiy avtomobil yo'lidan nimasi bilan farq qiladi?\n\nKon yo'llarida 90–200 tonnalik samosvallar yuradi, shuning uchun qoidalar boshqacha:\n▪️ Kenglik — ikki tomonlama harakat uchun eng katta samosval kengligining taxminan 3,5 barobari.\n▪️ Qiyalik — uzoq ko'tarilishda odatda 8–10% dan oshirilmaydi, aks holda dvigatel va tormoz tez ishdan chiqadi.\n▪️ Xavfsizlik uyumi (berma) — yo'l chetida, balandligi kamida g'ildirak diametrining yarmicha.\n▪️ Qoplama — asfalt kam, asosan zichlangan chaqiq tosh; doimiy greyder va suv sepish kerak.\n\nKonda ishlagan tajribamdan: yo'l holati yoqilg'i sarfi va shina xarajatiga to'g'ridan-to'g'ri ta'sir qiladi. Bu haqda alohida post qilaman.",
 "#tajriba #karyer_yollari #kon"))
 
-add("2026-12-01 19:00", "text", "ShNQ 2.05.02-23", text=txt(
+add("2026-12-01 19:00", "text", "ShNQ 2.05.02-23 (video)", text=txt(
 "📘 ShNQ 2.05.02-23 «Avtomobil yo'llari. Loyihalash talablari»\n\nO'zbekistonda avtomobil yo'llarini loyihalashning asosiy normativ hujjati.\n\nIchida: yo'l toifalari, hisobiy tezliklar, harakat qismi va yo'l yoqasi kengliklari, bo'ylama qiyaliklar, egri radiuslari, kesishmalar.\n\nKimga kerak: loyihachilar, texnik nazorat, talabalar.\n\n👉 To'liq hujjat — saytimizda: https://avtomobil-yollari.github.io/#/kutubxona/shnq-2-05-02-23",
 "#normativ #ShNQ #loyihalash"))
 
-add("2026-12-01 22:00", "text", "Millo viadugi", text=txt(
-"🌉 Millo viadugi, Fransiya\n\nDunyodagi eng baland ko'priklardan biri: piloni uchi bilan 343 metr — Eyfel minorasidan ham baland. Uzunligi qariyb 2,5 km, 2004-yilda ochilgan.\n\n💡 Qiziq fakt: oraliq qurilmalar qirg'oqda yig'ilib, tayanchlar ustiga gidravlik qurilmalar bilan surib o'tkazilgan.",
+add("2026-12-01 22:00", "text", "Millo viadugi (video)", text=txt(
+"🌉 Millo viadugi, Fransiya\n\nDunyodagi eng baland ko'priklardan biri: piloni uchi bilan 343 metr — Eyfel minorasidan (330 m) baland, Toshkent teleminorasidan (375 m) biroz past.\n\n📏 Uzunligi 2 460 m · 7 ta tayanch · eng balandi 245 m · yo'l sathi Tarn daryosidan ~270 m balandlikda. 2004-yilda ochilgan.\n\n💡 Qiziq fakt: yo'l qismi plato ustida yig'ilib, gidravlik qurilmalar bilan tayanchlar ustiga ikki tomondan surib o'tkazilgan va 2004-yil may oyida o'rtada tutashgan.\n\n👷 Muhandis — Mishel Virlojo, arxitektor — Norman Foster.\n\n💬 Bu ko'prikdan o'tishni xohlarmidingiz? Izohda yozing 👇",
 "#dunyo_yollari #koprik"))
 
 add("2026-12-02 13:00", "text", "Asfaltbeton turlari", text=txt(
