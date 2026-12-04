@@ -35,10 +35,12 @@ def text(dr, xy, s, size, col, anchor="la", a=1.0, w="Bold", bg=NAVY):
 def tw(dr, s, size, w="Bold"): return dr.textlength(s, font=font(w, size)) / S
 
 def rrect(dr, box, r, fill=None, outline=None, width=0, a=1.0, bg=NAVY):
+    if a <= 0.02: return
     dr.rounded_rectangle(B(*box), int(r * S), fill=mix(bg, fill, a) if fill else None,
                          outline=mix(bg, outline, a) if outline else None, width=int(width * S))
 
 def line(dr, pts, col, w, a=1.0, bg=NAVY):
+    if a <= 0.02: return
     dr.line([P(*p) for p in pts], fill=mix(bg, col, a), width=int(w * S), joint="curve")
 
 def draw_path(dr, pts, prog, col, w, a=1.0):

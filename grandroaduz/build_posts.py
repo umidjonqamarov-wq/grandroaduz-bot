@@ -160,17 +160,17 @@ add("2026-12-03 22:00", "text", "Huajiang Grand Canyon ko'prigi, Xitoy", text=tx
 "🌉 Huajiang Grand Canyon ko'prigi, Xitoy\n\nDaryo ustidan 625 metr balandlikda — dunyodagi eng baland ko'prik. 2025-yil sentabrda ochilgan, uzunligi 2890 m, markaziy oralig'i 1420 m.\n\n💡 Kanyonni aylanib o'tish ilgari qariyb 2 soat olardi — endi 2 daqiqa. Oldingi rekordchi — 565 m lik Beypanszyan ko'prigi — endi ikkinchi o'rinda, u ham Guychjou provinsiyasida.",
 "#dunyo_yollari #koprik"))
 
-add("2026-12-04 13:00", "text", "Geosetka", text=txt(
-"🕸 Geosetka nima va nima uchun kerak?\n\nGeosetka — polimer yoki shisha toladan qilingan to'r. Yo'l qatlamlari orasiga yotqiziladi.\n\n✅ Asfaltda yoriqlar paydo bo'lishini sekinlashtiradi (ayniqsa eski qoplama ustidan yangisi yotqizilganda).\n✅ Chaqiq tosh asosini «ushlab turadi», yon tomonga siljishini kamaytiradi.\n✅ Bo'sh gruntlarda asos qalinligini kamaytirish imkonini beradi.\n\n📎 Geosetka bo'yicha batafsil ko'rsatma kanalda bor — 29-may postini qarang.",
+add("2026-12-04 13:00", "text", "Geosetka (video)", text=txt(
+"🕸 Geosetka nima va nima uchun kerak?\n\nGeosetka — polimer yoki shisha toladan to'qilgan mustahkam to'r. Yo'l qatlamlari orasiga yotqiziladi.\n\n✅ Aks etgan yoriqlarni sekinlashtiradi — eski qoplama ustidan yangi asfalt yotqizilganda pastdagi yoriqlar yuqoriga chiqmaydi.\n✅ Chaqiq tosh asosni mustahkamlaydi — toshlar to'r katakchalarida qisiladi, yuk kengroq maydonga tarqaladi.\n✅ Bo'sh gruntlarda asos qalinligini kamaytirish imkonini beradi.\n\n⚠️ To'g'ri turi tanlanishi va qatlamlar orasida yaxshi yopishtirilishi kerak — aks holda qatlamlar ajralib ketadi.\n\n💬 Sizning obyektingizda geosetka ishlatilganmi? Izohda yozing 👇",
 "#bilim #geosetka"))
 
-add("2026-12-04 19:00", "text", "Savol-javob kuni", text=txt(
-"💬 Savol-javob kuni!\n\nYo'l loyihalash, qurilish yoki normativ hujjatlar bo'yicha savolingiz bormi? Izohlarda yozing — eng qiziq savollarga keyingi hafta alohida post bilan javob beraman.",
-"#savol_javob"))
+add("2026-12-04 19:00", "text", "Juma testi: 5 savol (video)", text=txt(
+"🧠 Juma testi — 5 savol!\n\nHar bir savolga 6 soniya. Videoni ko'ring, javobni ekranda ko'rsatilguncha toping.\n\nSavollar shu haftadagi postlardan: bitum markalari, ShNQ, nivelir, karyer yo'li va tunnellar.\n\n💬 Nechta to'g'ri topdingiz? Natijangizni izohda yozing. Savollaringiz bo'lsa — ularni ham yozing, keyingi hafta javob beraman 👇",
+"#test #savol_javob"))
 
-add("2026-12-04 22:00", "text", "Yangilik: Qoraqalpog'istonda yo'llar yangilanmoqda", text=txt(
-"📰 Qoraqalpog'istonda yo'l va ko'priklar rekonstruksiya qilinmoqda\n\nAvtomobil yo'llari qo'mitasi ma'lumotiga ko'ra, ishlar boshlangan obyektlar:\n▪️ A380 «G'uzor–Buxoro–Nukus–Beyneu» yo'lining 698–723-km oralig'i\n▪️ 4R176 «Nukus–Chimboy–Taxtako'pir» yo'lining 5 km qismi\n▪️ A380 yo'lining 787-km dagi yo'l o'tkazgich\n▪️ D231 «Qo'ng'irot–Mo'ynoq» yo'lidagi ko'prik\n\nLoyihalar Osiyo banklari ishtirokida amalga oshirilmoqda.\n\nManba: uza.uz",
-"#yangilik #Qoraqalpogiston #koprik"))
+add("2026-12-04 22:00", "text", "Yangilik: A380 Qoraqalpog'istonda yangilanmoqda (video)", text=txt(
+"📰 Qoraqalpog'istonda A380 magistrali yangilanmoqda\n\n▪️ Osiyo taraqqiyot banki loyihasi doirasida A380 ning Qo'ng'irot tumanidan Qozog'iston chegarasigacha bo'lgan 240 km qismi rekonstruksiya qilinmoqda.\n▪️ Beruniy — Qorao'zak oralig'idagi 25 km ham yangilanmoqda.\n▪️ Ishlar 2027-yilda yakunlanishi kutilmoqda.\n\nEslatma: sentabrda Prezidentimiz ishtirokida A380 ning To'rtko'l, Ellikqal'a va Beruniy tumanlaridan o'tuvchi 92 km qismida qurilish boshlangan edi.\n\nA380 «G'uzor — Buxoro — Nukus — Beyneu» — CAREC xalqaro transport yo'lagining qismi.\n\nManba: Gazeta.uz (20.11.2026), UzA\n\n💬 A380 dan tez-tez foydalanasizmi? Izohda yozing 👇",
+"#yangilik #A380 #Qoraqalpogiston"))
 
 add("2026-12-05 13:00", "text", "Kon yo'llarida chang bilan kurash", text=txt(
 "💨 Kon yo'llarida chang bilan qanday kurashiladi?\n\nChang — faqat noqulaylik emas: ko'rinish yomonlashadi, avariya xavfi oshadi, texnika filtrlari tez ishdan chiqadi.\n\n▪️ Suv sepish — eng oddiy usul, lekin issiq kunda ta'siri bir-ikki soatgina.\n▪️ Maxsus qo'shimchalar (tuz eritmalari, polimerlar) — qimmatroq, lekin ta'siri bir necha hafta.\n▪️ To'g'ri qoplama — mayda fraksiyasi kam chaqiq tosh kamroq chang beradi.\n\nSizning ob'ektingizda qaysi usul ishlatiladi? Izohda yozing 👇",
