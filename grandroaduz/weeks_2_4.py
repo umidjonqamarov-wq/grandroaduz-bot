@@ -13,13 +13,6 @@ def register(add, txt):
     T("2026-12-07 14:30", "text", "Yo'l poyi va zichlash koeffitsienti (video)",
       "🏗 Yo'l poyi va zichlash koeffitsienti\n\nYo'l poyi — butun yo'l konstruksiyasi turadigan grunt asos. U yaxshi zichlanmasa, yillar o'tib yo'l cho'kadi va yoriladi.\n\n📐 Zichlash koeffitsienti: Ky = gruntning joydagi quruq zichligi ÷ laboratoriyada standart zichlashda olingan maksimal zichlik.\nMisol: 1 750 ÷ 1 800 kg/m³ = 0,97.\n\n▪️ Yuqori qatlamlarda talab yuqoriroq (odatda 0,98–1,0), pastki qatlamlarda pastroq (taxminan 0,95). Aniq qiymat yo'l toifasi va normativ jadvalidan olinadi.\n▪️ Grunt qatlamma-qatlam (20–30 sm) yotqiziladi va katok bilan zichlanadi.\n\n💡 Quruq grunt ham, juda ho'l grunt ham yaxshi zichlanmaydi — eng yuqori zichlik optimal namlikda olinadi.\n\n💬 Obyektda zichlikni qanday tekshirasiz? Izohda yozing 👇",
       "#bilim #yol_poyi #zichlash")
-    T("2026-12-07 18:58", "text", "Dushanba testi: zichlash (video)",
-      "🧠 Dushanba testi — 5 savol!\n\nBugungi «Yo'l poyi va zichlash» postidan. Har savolga 6 soniya — javobni ekranda ko'rsatilguncha toping.\n\n👇 Pastda yana bitta savol — o'zingiz javob bering!\n💬 Nechta to'g'ri topdingiz? Izohda yozing.",
-      "#test #zichlash")
-    add("2026-12-07 19:00", "quiz", "Test: zichlash koeffitsienti",
-        question="🧠 Zichlash koeffitsienti (Ky) qanday aniqlanadi?",
-        options=["Gruntning joydagi quruq zichligi ÷ maksimal standart zichlik", "Grunt og'irligi ÷ hajmi", "Katok o'tishlari soni", "Namlik ÷ zichlik"], correct=0,
-        explanation="Ky — joydagi quruq zichlikning laboratoriyada standart zichlashda olingan maksimal zichlikka nisbati.")
     T("2026-12-07 22:00", "text", "Yangilik: yo'l xo'jaligida yangi ilmiy-amaliyot markazi (video)",
       "📰 Yo'l xo'jaligida yangi ilmiy-amaliyot markazi\n\nPrezidentimiz 27-noyabr kuni Avtomobil yo'llari qo'mitasining ilmiy-amaliyot markaziga tashrif buyurdi.\n\n▪️ Maydoni 2,7 gektar, 80 ta doimiy ish o'rni.\n▪️ O'quv poligonida I–V texnik toifadagi yo'llar, sement-beton, issiq va sovuq asfaltbeton, shag'al va chaqiq tosh qoplamalar haqiqiy o'lchamlarda — jami 75 turdagi yo'l elementi.\n▪️ 9 nafar operator A-373 yo'lining Qamchiq dovoni orqali o'tuvchi 100 km qismini real vaqtda kuzatmoqda.\n▪️ 15 nafar olim va 5 nafar izlanuvchi ilmiy ish olib bormoqda.\n\nShu yerda investorlar bilan uchrashuv ham bo'ldi: loyihalar tayyor texnik-iqtisodiy asoslari bilan taqdim etiladi, investorlar yo'l bo'yida savdo va servis obyektlarini tashkil etish huquqiga ega bo'ladi.\n\nManba: president.uz, daryo.uz, spot.uz (27.11.2026)\n\n💬 Bunday poligonda amaliyot o'tashni xohlarmidingiz? Izohda yozing 👇",
       "#yangilik #yol_xojaligi")
@@ -283,4 +276,4 @@ Q5 = [
  ("GOST 8267-93 qaysi materialga tegishli?", ["Bitum", "Chaqiq tosh va shag'al", "Qum", "Sement"], 1,
   "GOST 8267-93 — qurilish ishlari uchun zich tog' jinslaridan olingan chaqiq tosh va shag'al."),
 ]
-QUIZZES = {"2026-12-13": Q3, "2026-12-20": Q4, "2026-12-27": Q5}
+QUIZZES = {"2026-12-20": Q4, "2026-12-27": Q5}

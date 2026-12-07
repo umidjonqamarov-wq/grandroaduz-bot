@@ -252,6 +252,17 @@ for date, qs in weeks_2_4.QUIZZES.items():
         add(f"{date} 19:00", "quiz", f"Yakshanba testi {n}/10", suffix=f"q{n:02d}",
             question=f"🧠 Test {n}/10\n\n{q}", options=o, correct=a, explanation=e)
 
+# ---------------- kunlik 10 ta test ----------------
+import daily_tests
+for date, qs in daily_tests.all_days().items():
+    import datetime as _dt
+    wd = _dt.date.fromisoformat(date).weekday()
+    hm = "19:00" if wd in (0, 6) else "20:00"     # dushanba va yakshanba 19:00, qolgan kunlar 20:00
+    for n, (q, o, a, e) in enumerate(qs, 1):
+        add(f"{date} {hm}", "quiz", f"Kunlik test {n}/10", suffix=f"t{n:02d}",
+            question=f"🧠 Test {n}/10\n\n{q}", options=o, correct=a, explanation=e)
+        assert len(e) <= 200 and all(len(x) <= 100 for x in o), (date, n)
+
 ids = [p["id"] for p in P]
 assert len(ids) == len(set(ids))
 for p in P:

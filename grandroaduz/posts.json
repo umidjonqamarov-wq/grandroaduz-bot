@@ -631,30 +631,6 @@
   "text": "🏗 Yo'l poyi va zichlash koeffitsienti\n\nYo'l poyi — butun yo'l konstruksiyasi turadigan grunt asos. U yaxshi zichlanmasa, yillar o'tib yo'l cho'kadi va yoriladi.\n\n📐 Zichlash koeffitsienti: Ky = gruntning joydagi quruq zichligi ÷ laboratoriyada standart zichlashda olingan maksimal zichlik.\nMisol: 1 750 ÷ 1 800 kg/m³ = 0,97.\n\n▪️ Yuqori qatlamlarda talab yuqoriroq (odatda 0,98–1,0), pastki qatlamlarda pastroq (taxminan 0,95). Aniq qiymat yo'l toifasi va normativ jadvalidan olinadi.\n▪️ Grunt qatlamma-qatlam (20–30 sm) yotqiziladi va katok bilan zichlanadi.\n\n💡 Quruq grunt ham, juda ho'l grunt ham yaxshi zichlanmaydi — eng yuqori zichlik optimal namlikda olinadi.\n\n💬 Obyektda zichlikni qanday tekshirasiz? Izohda yozing 👇\n\n#bilim #yol_poyi #zichlash"
  },
  {
-  "id": "2026-12-07_1858",
-  "at": "2026-12-07 18:58",
-  "kind": "text",
-  "title": "Dushanba testi: zichlash (video)",
-  "ready": true,
-  "text": "🧠 Dushanba testi — 5 savol!\n\nBugungi «Yo'l poyi va zichlash» postidan. Har savolga 6 soniya — javobni ekranda ko'rsatilguncha toping.\n\n👇 Pastda yana bitta savol — o'zingiz javob bering!\n💬 Nechta to'g'ri topdingiz? Izohda yozing.\n\n#test #zichlash"
- },
- {
-  "id": "2026-12-07_1900",
-  "at": "2026-12-07 19:00",
-  "kind": "quiz",
-  "title": "Test: zichlash koeffitsienti",
-  "ready": true,
-  "question": "🧠 Zichlash koeffitsienti (Ky) qanday aniqlanadi?",
-  "options": [
-   "Gruntning joydagi quruq zichligi ÷ maksimal standart zichlik",
-   "Grunt og'irligi ÷ hajmi",
-   "Katok o'tishlari soni",
-   "Namlik ÷ zichlik"
-  ],
-  "correct": 0,
-  "explanation": "Ky — joydagi quruq zichlikning laboratoriyada standart zichlashda olingan maksimal zichlikka nisbati."
- },
- {
   "id": "2026-12-07_2200",
   "at": "2026-12-07 22:00",
   "kind": "text",
@@ -1187,166 +1163,6 @@
   ]
  },
  {
-  "id": "2026-12-13_1900_q01",
-  "at": "2026-12-13 19:00",
-  "kind": "quiz",
-  "title": "Yakshanba testi 1/10",
-  "ready": true,
-  "question": "🧠 Test 1/10\n\nZichlash koeffitsienti (Ky) nimani ko'rsatadi?",
-  "options": [
-   "Grunt qanchalik zichlanganini (maksimalga nisbatan)",
-   "Grunt namligini",
-   "Grunt rangini",
-   "Qatlam qalinligini"
-  ],
-  "correct": 0,
-  "explanation": "Ky — joydagi quruq zichlikning standart zichlashdagi maksimal zichlikka nisbati."
- },
- {
-  "id": "2026-12-13_1900_q02",
-  "at": "2026-12-13 19:00",
-  "kind": "quiz",
-  "title": "Yakshanba testi 2/10",
-  "ready": true,
-  "question": "🧠 Test 2/10\n\nSuv muzlaganda hajmi taxminan qanchaga ortadi?",
-  "options": [
-   "1%",
-   "9%",
-   "25%",
-   "50%"
-  ],
-  "correct": 1,
-  "explanation": "~9%. Shuning uchun yoriqdagi muzlagan suv qoplamani buzadi."
- },
- {
-  "id": "2026-12-13_1900_q03",
-  "at": "2026-12-13 19:00",
-  "kind": "quiz",
-  "title": "Yakshanba testi 3/10",
-  "ready": true,
-  "question": "🧠 Test 3/10\n\nAsfaltbeton qoplamada ko'ndalang qiyalik odatda qancha bo'ladi?",
-  "options": [
-   "0,2%",
-   "1,5–2%",
-   "8–10%",
-   "15%"
-  ],
-  "correct": 1,
-  "explanation": "1,5–2% suvni chetga oqizishga yetarli va haydovchi uchun sezilmaydi."
- },
- {
-  "id": "2026-12-13_1900_q04",
-  "at": "2026-12-13 19:00",
-  "kind": "quiz",
-  "title": "Yakshanba testi 4/10",
-  "ready": true,
-  "question": "🧠 Test 4/10\n\nNivelir nimani o'lchaydi?",
-  "options": [
-   "Nuqtalar orasidagi balandlik farqini",
-   "Grunt zichligini",
-   "Harorat",
-   "Asfalt qalinligini"
-  ],
-  "correct": 0,
-  "explanation": "Nivelir gorizontal nur yordamida reykadagi sanoqlar orqali balandlik farqini aniqlaydi."
- },
- {
-  "id": "2026-12-13_1900_q05",
-  "at": "2026-12-13 19:00",
-  "kind": "quiz",
-  "title": "Yakshanba testi 5/10",
-  "ready": true,
-  "question": "🧠 Test 5/10\n\nTaxeometr nimani o'lchaydi?",
-  "options": [
-   "Faqat balandlikni",
-   "Burchak va masofalarni",
-   "Faqat haroratni",
-   "Namlikni"
-  ],
-  "correct": 1,
-  "explanation": "Taxeometr burchak va masofani o'lchab, nuqtalar koordinatasini aniqlaydi."
- },
- {
-  "id": "2026-12-13_1900_q06",
-  "at": "2026-12-13 19:00",
-  "kind": "quiz",
-  "title": "Yakshanba testi 6/10",
-  "ready": true,
-  "question": "🧠 Test 6/10\n\nReper nima?",
-  "options": [
-   "Balandligi ma'lum bo'lgan mustahkam nuqta",
-   "Yo'l belgisi",
-   "Asfalt markasi",
-   "Katok turi"
-  ],
-  "correct": 0,
-  "explanation": "Reper — geodezik ishlar boshlanadigan, balandligi aniq ma'lum nuqta."
- },
- {
-  "id": "2026-12-13_1900_q07",
-  "at": "2026-12-13 19:00",
-  "kind": "quiz",
-  "title": "Yakshanba testi 7/10",
-  "ready": true,
-  "question": "🧠 Test 7/10\n\nYo'l chizig'i 1.1 (uzluksiz) nimani bildiradi?",
-  "options": [
-   "Kesib o'tish taqiqlanadi",
-   "Kesib o'tish mumkin",
-   "To'xtash joyi",
-   "Piyoda o'tish joyi"
-  ],
-  "correct": 0,
-  "explanation": "Uzluksiz 1.1 chiziq qarama-qarshi oqimlarni ajratadi va uni kesib o'tish taqiqlanadi."
- },
- {
-  "id": "2026-12-13_1900_q08",
-  "at": "2026-12-13 19:00",
-  "kind": "quiz",
-  "title": "Yakshanba testi 8/10",
-  "ready": true,
-  "question": "🧠 Test 8/10\n\nKechasi chiziq yaxshi ko'rinishi uchun razmetkaga nima sepiladi?",
-  "options": [
-   "Qum",
-   "Shisha mikrosharchalar",
-   "Tuz",
-   "Sement"
-  ],
-  "correct": 1,
-  "explanation": "Shisha mikrosharchalar chiroq nurini haydovchiga qaytaradi."
- },
- {
-  "id": "2026-12-13_1900_q09",
-  "at": "2026-12-13 19:00",
-  "kind": "quiz",
-  "title": "Yakshanba testi 9/10",
-  "ready": true,
-  "question": "🧠 Test 9/10\n\nOsh tuzi (NaCl) muzga qarshi taxminan qaysi haroratgacha samarali?",
-  "options": [
-   "0°C",
-   "−10°C atrofida",
-   "−40°C",
-   "−70°C"
-  ],
-  "correct": 1,
-  "explanation": "Taxminan −10°C dan sovuqda tuzning eritish samarasi keskin kamayadi."
- },
- {
-  "id": "2026-12-13_1900_q10",
-  "at": "2026-12-13 19:00",
-  "kind": "quiz",
-  "title": "Yakshanba testi 10/10",
-  "ready": true,
-  "question": "🧠 Test 10/10\n\nSuvni yo'l ostidan o'tkazadigan inshoot qanday ataladi?",
-  "options": [
-   "Estakada",
-   "Suv o'tkazuvchi quvur",
-   "Viaduk",
-   "Pilon"
-  ],
-  "correct": 1,
-  "explanation": "Suv o'tkazuvchi quvurlar kichik soy va ariqlarni yo'l ostidan o'tkazadi."
- },
- {
   "id": "2026-12-20_1900_q01",
   "at": "2026-12-20 19:00",
   "kind": "quiz",
@@ -1665,5 +1481,1125 @@
   ],
   "correct": 1,
   "explanation": "GOST 8267-93 — qurilish ishlari uchun zich tog' jinslaridan olingan chaqiq tosh va shag'al."
+ },
+ {
+  "id": "2026-12-07_1900_t01",
+  "at": "2026-12-07 19:00",
+  "kind": "quiz",
+  "title": "Kunlik test 1/10",
+  "ready": true,
+  "question": "🧠 Test 1/10\n\nKy = 0,95 nimani bildiradi?",
+  "options": [
+   "Joydagi quruq zichlik maksimal zichlikning 95 % i",
+   "Laboratoriya zichligi joydagi zichlikning 95 % i",
+   "Zichlashdan keyin grunt hajmi 95 % gacha kamaygan",
+   "Grunt namligi optimal namlikning 95 % i"
+  ],
+  "correct": 0,
+  "explanation": "Ky — joydagi quruq zichlikning standart zichlashdagi maksimal zichlikka nisbati."
+ },
+ {
+  "id": "2026-12-07_1900_t02",
+  "at": "2026-12-07 19:00",
+  "kind": "quiz",
+  "title": "Kunlik test 2/10",
+  "ready": true,
+  "question": "🧠 Test 2/10\n\nStandart zichlash (Proktor) sinovi nimani aniqlaydi?",
+  "options": [
+   "Deformatsiya moduli va ishqalanish burchagini",
+   "Maksimal zichlik va optimal namlikni",
+   "Plastiklik soni va oquvchanlik chegarasini",
+   "Filtratsiya koeffitsienti va g'ovaklikni"
+  ],
+  "correct": 1,
+  "explanation": "Proktor sinovida turli namlikda zichlanadi va zichlik–namlik egri chizig'idan maksimum topiladi."
+ },
+ {
+  "id": "2026-12-07_1900_t03",
+  "at": "2026-12-07 19:00",
+  "kind": "quiz",
+  "title": "Kunlik test 3/10",
+  "ready": true,
+  "question": "🧠 Test 3/10\n\nQaysi usul joydagi grunt zichligini o'lchash uchun ishlatilMAYDI?",
+  "options": [
+   "Kazagrande kosachasi usuli",
+   "Radioizotop zichlik o'lchagich",
+   "Qum to'ldirish (qum konusi) usuli",
+   "Kesuvchi halqa usuli"
+  ],
+  "correct": 0,
+  "explanation": "Kazagrande kosachasi gruntning oquvchanlik chegarasini aniqlaydi, zichlikni emas."
+ },
+ {
+  "id": "2026-12-07_1900_t04",
+  "at": "2026-12-07 19:00",
+  "kind": "quiz",
+  "title": "Kunlik test 4/10",
+  "ready": true,
+  "question": "🧠 Test 4/10\n\nGrunt optimal namlikdan ancha quruq. To'g'ri yo'l qaysi?",
+  "options": [
+   "Katok o'tishlari sonini ikki baravar oshirish",
+   "Og'irroq statik katokka almashtirish",
+   "Suv sepib, namlikni optimalga yetkazish",
+   "Qatlam qalinligini 50 sm gacha oshirish"
+  ],
+  "correct": 2,
+  "explanation": "Quruq grunt ko'p o'tishda ham maksimal zichlikka yetmaydi — avval namlik to'g'rilanadi."
+ },
+ {
+  "id": "2026-12-07_1900_t05",
+  "at": "2026-12-07 19:00",
+  "kind": "quiz",
+  "title": "Kunlik test 5/10",
+  "ready": true,
+  "question": "🧠 Test 5/10\n\nZichlash natijasi namlikka eng sezgir bo'lgan grunt qaysi?",
+  "options": [
+   "Gil va qumoq gruntlar",
+   "Toza yirik donali qum",
+   "Saralangan shag'alli grunt",
+   "40–70 mm fraksiyali chaqiq tosh"
+  ],
+  "correct": 0,
+  "explanation": "Bog'lanuvchi (gilli) gruntlarda zichlik–namlik egri chizig'i keskin, optimal oraliq tor."
+ },
+ {
+  "id": "2026-12-07_1900_t06",
+  "at": "2026-12-07 19:00",
+  "kind": "quiz",
+  "title": "Kunlik test 6/10",
+  "ready": true,
+  "question": "🧠 Test 6/10\n\nKo'tarma ostidagi o'simlik (chim) qatlami bilan nima qilinadi?",
+  "options": [
+   "Olib tashlanadi va qiyaliklarni ko'kalamzorlashda ishlatiladi",
+   "Ko'tarmaning eng pastki qatlami sifatida qoldiriladi",
+   "Zichlanib, ustidan geotekstil bilan yopiladi",
+   "Ohak bilan aralashtirilib ko'tarma tanasiga yotqiziladi"
+  ],
+  "correct": 0,
+  "explanation": "Organik qatlam siqiluvchan va chiriydi — poy ostida qoldirilmaydi."
+ },
+ {
+  "id": "2026-12-07_1900_t07",
+  "at": "2026-12-07 19:00",
+  "kind": "quiz",
+  "title": "Kunlik test 7/10",
+  "ready": true,
+  "question": "🧠 Test 7/10\n\nGil gruntni zichlashda qaysi katok samaraliroq?",
+  "options": [
+   "Qo'lda boshqariladigan vibroplita",
+   "Yengil pnevmatik shinali katok",
+   "Silliq valikli statik katok",
+   "Kulachokli (qo'y oyoqli) katok"
+  ],
+  "correct": 3,
+  "explanation": "Kulachoklar gilni chuqurroq ezib, qatlamni pastdan yuqoriga zichlaydi."
+ },
+ {
+  "id": "2026-12-07_1900_t08",
+  "at": "2026-12-07 19:00",
+  "kind": "quiz",
+  "title": "Kunlik test 8/10",
+  "ready": true,
+  "question": "🧠 Test 8/10\n\nYo'l poyining «ishchi qatlami» nima?",
+  "options": [
+   "Qiyaliklarni yuvilishdan saqlovchi o'simlik qatlami",
+   "Asfaltbeton qoplamaning pastki, zichroq qatlami",
+   "Ko'tarmaning tabiiy grunt bilan tutashgan eng pastki qatlami",
+   "To'shama ostidagi, yuk ta'siri sezilarli bo'lgan yuqori grunt qatlami"
+  ],
+  "correct": 3,
+  "explanation": "Ishchi qatlamga eng yuqori zichlik va namlik talablari qo'yiladi."
+ },
+ {
+  "id": "2026-12-07_1900_t09",
+  "at": "2026-12-07 19:00",
+  "kind": "quiz",
+  "title": "Kunlik test 9/10",
+  "ready": true,
+  "question": "🧠 Test 9/10\n\nNivelirlashda «nevyazka» nima?",
+  "options": [
+   "O'lchangan va nazariy nisbiy balandliklar yig'indisi farqi",
+   "Orqa va old reykagacha bo'lgan masofalar farqi",
+   "Ko'rish chizig'ining gorizontdan og'ish burchagi",
+   "Reykaning qora va qizil tomonlari orasidagi doimiy farq"
+  ],
+  "correct": 0,
+  "explanation": "Nevyazka ruxsat etilgan qiymatdan oshmasa, u stansiyalarga taqsimlanadi."
+ },
+ {
+  "id": "2026-12-07_1900_t10",
+  "at": "2026-12-07 19:00",
+  "kind": "quiz",
+  "title": "Kunlik test 10/10",
+  "ready": true,
+  "question": "🧠 Test 10/10\n\nKo'tarmada zichlik qachon tekshiriladi?",
+  "options": [
+   "Har 3–4 qatlamdan keyin bir marta",
+   "Ko'tarma to'liq qurilgach, faqat yuqorisidan",
+   "Asfalt yotqizilgandan keyin, kern olib",
+   "Har bir qatlamda, keyingisi yotqizilishidan oldin"
+  ],
+  "correct": 3,
+  "explanation": "Yopilib qolgan qatlamni keyin tuzatib bo'lmaydi — nazorat qatlamma-qatlam olib boriladi."
+ },
+ {
+  "id": "2026-12-08_2000_t01",
+  "at": "2026-12-08 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 1/10",
+  "ready": true,
+  "question": "🧠 Test 1/10\n\n1 % qiyalik har bir tonna og'irlikka taxminan qancha qo'shimcha qarshilik beradi?",
+  "options": [
+   "25 kg",
+   "100 kg",
+   "10 kg",
+   "1 kg"
+  ],
+  "correct": 2,
+  "explanation": "Qiyalik qarshiligi ≈ og'irlik × qiyalik: 1 t × 0,01 = 10 kg."
+ },
+ {
+  "id": "2026-12-08_2000_t02",
+  "at": "2026-12-08 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 2/10",
+  "ready": true,
+  "question": "🧠 Test 2/10\n\n150 t yuklangan samosval 8 % qiyalikda. Qiyalik qarshiligi taxminan qancha?",
+  "options": [
+   "1,2 t",
+   "12 t",
+   "24 t",
+   "4,5 t"
+  ],
+  "correct": 1,
+  "explanation": "150 t × 0,08 = 12 t — dvigatel shu kuchni qo'shimcha yengadi."
+ },
+ {
+  "id": "2026-12-08_2000_t03",
+  "at": "2026-12-08 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 3/10",
+  "ready": true,
+  "question": "🧠 Test 3/10\n\nEgri chiziqda tashqi chetni ko'tarib, bir tomonlama ko'ndalang qiyalik berish nima deyiladi?",
+  "options": [
+   "Kengaytirma",
+   "Berma",
+   "Viraj",
+   "O'tish egri chizig'i"
+  ],
+  "correct": 2,
+  "explanation": "Viraj markazdan qochma kuchning bir qismini yengadi."
+ },
+ {
+  "id": "2026-12-08_2000_t04",
+  "at": "2026-12-08 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 4/10",
+  "ready": true,
+  "question": "🧠 Test 4/10\n\nEgri chiziqda harakat qismi nima uchun kengaytiriladi?",
+  "options": [
+   "Ko'rinish masofasini ikki baravar oshirish uchun",
+   "Orqa g'ildiraklar old g'ildiraklar izidan ichkariroq yurgani uchun",
+   "Markazdan qochma kuchni to'liq yo'qotish uchun",
+   "Yomg'ir suvini qoplamadan tezroq chiqarish uchun"
+  ],
+  "correct": 1,
+  "explanation": "Uzun mashina burilganda kengroq yo'lak egallaydi — radius kichik bo'lsa kengaytirma kattaroq."
+ },
+ {
+  "id": "2026-12-08_2000_t05",
+  "at": "2026-12-08 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 5/10",
+  "ready": true,
+  "question": "🧠 Test 5/10\n\nTo'xtash uchun ko'rinish masofasi nimalardan iborat?",
+  "options": [
+   "Reaksiya vaqtidagi yo'l + tormoz yo'li + zaxira",
+   "Tormoz yo'li + ikki avtomobil uzunligi",
+   "Qarama-qarshi ikki avtomobil tormoz yo'llari",
+   "Quvib o'tish uchun zarur masofa"
+  ],
+  "correct": 0,
+  "explanation": "Qarama-qarshi avtomobillar uchun ko'rinish va quvib o'tish ko'rinishi — alohida tushunchalar."
+ },
+ {
+  "id": "2026-12-08_2000_t06",
+  "at": "2026-12-08 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 6/10",
+  "ready": true,
+  "question": "🧠 Test 6/10\n\nGonkong–Chjuxay–Makao ko'prik-tunnel majmuasining umumiy uzunligi qancha?",
+  "options": [
+   "≈ 36 km",
+   "≈ 26 km",
+   "≈ 102 km",
+   "≈ 55 km"
+  ],
+  "correct": 3,
+  "explanation": "Majmua 2018-yilda ochilgan; ko'priklar, ikki sun'iy orol va dengiz osti tunnelidan iborat."
+ },
+ {
+  "id": "2026-12-08_2000_t07",
+  "at": "2026-12-08 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 7/10",
+  "ready": true,
+  "question": "🧠 Test 7/10\n\nGonkong–Chjuxay–Makao majmuasining dengiz osti tunneli qanday qurilgan?",
+  "options": [
+   "Ochiq kotlovanda, suvni haydab",
+   "Tunnel qazish mashinasi (TBM) bilan",
+   "Cho'ktiriladigan seksiyalar usulida",
+   "Yangi avstriya usulida (NATM)"
+  ],
+  "correct": 2,
+  "explanation": "Zavodda tayyorlangan bloklar dengiz tubidagi xandaqqa cho'ktirilib, ulangan."
+ },
+ {
+  "id": "2026-12-08_2000_t08",
+  "at": "2026-12-08 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 8/10",
+  "ready": true,
+  "question": "🧠 Test 8/10\n\nNega majmuaning o'rta qismi ko'prik emas, tunnel qilingan?",
+  "options": [
+   "Zilzilaviy xavfni kamaytirish maqsadida",
+   "Kema yo'li va aeroport balandlik cheklovi tufayli",
+   "Qurilish narxini arzonlashtirish maqsadida",
+   "Tayfun shamollaridan to'liq himoyalanish uchun"
+  ],
+  "correct": 1,
+  "explanation": "Baland ko'prik pilonlari samolyotlarga, past ko'prik esa yirik kemalarga xalaqit berardi."
+ },
+ {
+  "id": "2026-12-08_2000_t09",
+  "at": "2026-12-08 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 9/10",
+  "ready": true,
+  "question": "🧠 Test 9/10\n\nYo'l ostidagi suv o'tkazuvchi quvur teshigi (diametri) asosan nimaga qarab tanlanadi?",
+  "options": [
+   "Ko'tarma balandligiga",
+   "Grunt zichligiga",
+   "Yo'l toifasiga",
+   "Hisobiy suv sarfiga"
+  ],
+  "correct": 3,
+  "explanation": "Teshik hisobiy toshqin sarfini o'tkazishi kerak; ko'tarma balandligi quvur uzunligiga ta'sir qiladi."
+ },
+ {
+  "id": "2026-12-08_2000_t10",
+  "at": "2026-12-08 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 10/10",
+  "ready": true,
+  "question": "🧠 Test 10/10\n\nKo'prikdagi deformatsiya choki nima uchun kerak?",
+  "options": [
+   "Gidroizolyatsiya qatlamini shamollatib turish uchun",
+   "Oraliq qurilmani tayanchga mahkam biriktirish uchun",
+   "Yomg'ir suvini oraliq qurilma ostiga o'tkazish uchun",
+   "Oraliq qurilmaning harorat ta'sirida uzayib-qisqarishi uchun"
+  ],
+  "correct": 3,
+  "explanation": "Chok bo'lmasa, harorat kuchlanishlari qoplama va tayanchlarni shikastlaydi."
+ },
+ {
+  "id": "2026-12-09_2000_t01",
+  "at": "2026-12-09 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 1/10",
+  "ready": true,
+  "question": "🧠 Test 1/10\n\nYer osti (quvurli) drenaj asosan nima uchun quriladi?",
+  "options": [
+   "Grunt suvi sathini yo'l poyidan pastga tushirish uchun",
+   "Ko'prik tayanchlarini yuvilishdan saqlash uchun",
+   "Qoplamadagi yomg'ir suvini tezroq chiqarish uchun",
+   "Qor eriganda yo'l yoqasini quritish uchun"
+  ],
+  "correct": 0,
+  "explanation": "Sirtqi suvni ariqlar va qiyaliklar chiqaradi; yer osti drenaji grunt suvini pasaytiradi."
+ },
+ {
+  "id": "2026-12-09_2000_t02",
+  "at": "2026-12-09 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 2/10",
+  "ready": true,
+  "question": "🧠 Test 2/10\n\nAsfaltbeton qoplamaning ko'ndalang qiyaligi odatda qancha?",
+  "options": [
+   "5–8 ‰",
+   "15–20 ‰",
+   "40–50 ‰",
+   "80–100 ‰"
+  ],
+  "correct": 1,
+  "explanation": "Qoplama turi va iqlimga qarab, asfaltbetonda odatda 15–20 ‰."
+ },
+ {
+  "id": "2026-12-09_2000_t03",
+  "at": "2026-12-09 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 3/10",
+  "ready": true,
+  "question": "🧠 Test 3/10\n\nYo'l yoqasining ko'ndalang qiyaligi qoplamanikiga nisbatan qanday bo'ladi?",
+  "options": [
+   "Teng — taxminan 20 ‰",
+   "Kichikroq — 5–10 ‰",
+   "Kattaroq — odatda 30–40 ‰",
+   "Teskari — yo'l o'qiga qarab"
+  ],
+  "correct": 2,
+  "explanation": "Yo'l yoqasi suvni qoplamadan tezroq olib ketishi kerak."
+ },
+ {
+  "id": "2026-12-09_2000_t04",
+  "at": "2026-12-09 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 4/10",
+  "ready": true,
+  "question": "🧠 Test 4/10\n\nKyuvet (yon ariq)ning minimal bo'ylama qiyaligi odatda qancha?",
+  "options": [
+   "0,5 ‰",
+   "50 ‰",
+   "5 ‰",
+   "1 ‰"
+  ],
+  "correct": 2,
+  "explanation": "Kamroq qiyalikda suv turib qoladi va ariq loyqa bilan to'ladi."
+ },
+ {
+  "id": "2026-12-09_2000_t05",
+  "at": "2026-12-09 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 5/10",
+  "ready": true,
+  "question": "🧠 Test 5/10\n\nMuzlab ko'pchishga eng moyil grunt qaysi?",
+  "options": [
+   "Yirik donali qum",
+   "Shag'alli grunt",
+   "Chaqiq toshli grunt",
+   "Changsimon qumoq"
+  ],
+  "correct": 3,
+  "explanation": "Chang zarralari suvni kapillyar ko'taradi va muz linzalari hosil qiladi."
+ },
+ {
+  "id": "2026-12-09_2000_t06",
+  "at": "2026-12-09 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 6/10",
+  "ready": true,
+  "question": "🧠 Test 6/10\n\nDrenajda geotekstil asosan qanday vazifani bajaradi?",
+  "options": [
+   "Filtr — suvni o'tkazib, grunt zarralarini ushlaydi",
+   "Gidroizolyatsiya — suvni umuman o'tkazmaydi",
+   "Armatura — qatlamni cho'zilishga ishlatadi",
+   "Issiqlik izolyatsiyasi — muzlashni kamaytiradi"
+  ],
+  "correct": 0,
+  "explanation": "Filtrsiz drenaj tez orada mayda zarralar bilan to'lib, ishlamay qoladi."
+ },
+ {
+  "id": "2026-12-09_2000_t07",
+  "at": "2026-12-09 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 7/10",
+  "ready": true,
+  "question": "🧠 Test 7/10\n\nQoplamadagi «koleya» nima?",
+  "options": [
+   "Qoplamadan chaqiq tosh ko'chishi",
+   "G'ildirak izi bo'ylab bo'ylama botiqlik",
+   "Ko'ndalang yoriqlar tarmog'i",
+   "Qoplama chetining sinib tushishi"
+  ],
+  "correct": 1,
+  "explanation": "Koleya issiqda plastik deformatsiya yoki zaif asos tufayli paydo bo'ladi."
+ },
+ {
+  "id": "2026-12-09_2000_t08",
+  "at": "2026-12-09 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 8/10",
+  "ready": true,
+  "question": "🧠 Test 8/10\n\n«Timsoh terisi»ga o'xshash to'rsimon yoriqlar ko'pincha nimadan dalolat beradi?",
+  "options": [
+   "Bitum markasi juda yumshoq tanlanganidan",
+   "Qoplama issiq havoda yotqizilganidan",
+   "Asos yoki grunt yuk ko'tarish qobiliyati yetarli emasligidan",
+   "Qatlamlar orasiga ortiqcha emulsiya sepilganidan"
+  ],
+  "correct": 2,
+  "explanation": "Bu charchoq yoriqlari — takroriy yuk ostida zaif asos ustidagi qoplama sinadi."
+ },
+ {
+  "id": "2026-12-09_2000_t09",
+  "at": "2026-12-09 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 9/10",
+  "ready": true,
+  "question": "🧠 Test 9/10\n\nKapillyar uzuvchi qatlam nima uchun quriladi?",
+  "options": [
+   "Ko'tarma qiyaliklarini mustahkamlash uchun",
+   "Grunt suvining yuqoriga ko'tarilishini to'xtatish uchun",
+   "Qatlamlar orasidagi ilashishni oshirish uchun",
+   "Yomg'ir suvini qoplama ustidan chiqarish uchun"
+  ],
+  "correct": 1,
+  "explanation": "Yirik donali material kapillyar ko'tarilishni uzadi va ishchi qatlamni quruq saqlaydi."
+ },
+ {
+  "id": "2026-12-09_2000_t10",
+  "at": "2026-12-09 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 10/10",
+  "ready": true,
+  "question": "🧠 Test 10/10\n\nSuv asosga kirsa, og'ir yuk ostida qanday hodisa kuzatiladi?",
+  "options": [
+   "Qoplama faqat yozda, issiq paytda deformatsiyalanadi",
+   "Asos qattiqlashib, mavjud yoriqlar o'z-o'zidan yopiladi",
+   "Bitum suv bilan aralashib, qoplama mustahkamlanadi",
+   "Mayda zarralar suv bilan chiqib, asos ostida bo'shliq paydo bo'ladi"
+  ],
+  "correct": 3,
+  "explanation": "Bu «nasos effekti» — chok va yoriqlardan loyqa suv chiqishi bilan ko'rinadi."
+ },
+ {
+  "id": "2026-12-10_2000_t01",
+  "at": "2026-12-10 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 1/10",
+  "ready": true,
+  "question": "🧠 Test 1/10\n\nEgri chiziq elementlari T, K, D, B. «D» nima?",
+  "options": [
+   "Egri chiziq uzunligining yarmi",
+   "Bissektrisa — cho'qqidan egrigacha masofa",
+   "Tangens — cho'qqidan egri boshigacha masofa",
+   "Domer — 2T va K orasidagi farq"
+  ],
+  "correct": 3,
+  "explanation": "D = 2T − K; piketaj hisobida ishlatiladi."
+ },
+ {
+  "id": "2026-12-10_2000_t02",
+  "at": "2026-12-10 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 2/10",
+  "ready": true,
+  "question": "🧠 Test 2/10\n\nR = 500 m, burilish burchagi 90°. Egri chiziq uzunligi K taxminan qancha?",
+  "options": [
+   "785 m",
+   "500 m",
+   "393 m",
+   "1 000 m"
+  ],
+  "correct": 0,
+  "explanation": "K = π·R·α / 180 = 3,1416 × 500 × 90 / 180 ≈ 785 m."
+ },
+ {
+  "id": "2026-12-10_2000_t03",
+  "at": "2026-12-10 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 3/10",
+  "ready": true,
+  "question": "🧠 Test 3/10\n\n«PK 12+35» yozuvi nimani bildiradi?",
+  "options": [
+   "Trassa boshidan 12 350 m",
+   "Trassa boshidan 12,35 m",
+   "Trassa boshidan 1 235 m",
+   "Trassa boshidan 123,5 m"
+  ],
+  "correct": 2,
+  "explanation": "Piket — 100 m; 12 piket = 1 200 m, +35 m."
+ },
+ {
+  "id": "2026-12-10_2000_t04",
+  "at": "2026-12-10 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 4/10",
+  "ready": true,
+  "question": "🧠 Test 4/10\n\nTrassada piketlar orasidagi qo'shimcha xarakterli nuqta nima deyiladi?",
+  "options": [
+   "Burilish cho'qqisi",
+   "Reper",
+   "Domer",
+   "Plyus nuqta"
+  ],
+  "correct": 3,
+  "explanation": "Relyef keskin o'zgargan joylar plyus nuqta bilan belgilanadi."
+ },
+ {
+  "id": "2026-12-10_2000_t05",
+  "at": "2026-12-10 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 5/10",
+  "ready": true,
+  "question": "🧠 Test 5/10\n\nReper nima?",
+  "options": [
+   "Trassa burilish burchagining cho'qqisi",
+   "Balandligi ma'lum bo'lgan qat'iy mahkamlangan nuqta",
+   "Trassa o'qida har 100 metrda qo'yiladigan nuqta",
+   "Egri chiziq boshlanadigan nuqta"
+  ],
+  "correct": 1,
+  "explanation": "Nivelir yo'llari reperdan boshlanib, reperda tugaydi."
+ },
+ {
+  "id": "2026-12-10_2000_t06",
+  "at": "2026-12-10 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 6/10",
+  "ready": true,
+  "question": "🧠 Test 6/10\n\nElektron taxeometr bir o'lchashda nimani beradi?",
+  "options": [
+   "Masofa va azimutni, vertikal burchaksiz",
+   "Gorizontal burchak va balandlikni, masofasiz",
+   "Faqat nuqtaning sun'iy yo'ldosh koordinatasini",
+   "Gorizontal, vertikal burchak va masofani"
+  ],
+  "correct": 3,
+  "explanation": "Shu uchta qiymatdan nuqtaning X, Y, Z koordinatalari hisoblanadi."
+ },
+ {
+  "id": "2026-12-10_2000_t07",
+  "at": "2026-12-10 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 7/10",
+  "ready": true,
+  "question": "🧠 Test 7/10\n\nYiriklik moduli 2,2 bo'lgan qum GOST 8736 bo'yicha qaysi guruhga kiradi?",
+  "options": [
+   "O'rta",
+   "Juda mayda",
+   "Mayda",
+   "Yirik"
+  ],
+  "correct": 0,
+  "explanation": "O'rta qum: Mk = 2,0–2,5; yirik: 2,5–3,0; mayda: 1,5–2,0."
+ },
+ {
+  "id": "2026-12-10_2000_t08",
+  "at": "2026-12-10 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 8/10",
+  "ready": true,
+  "question": "🧠 Test 8/10\n\nQumning yiriklik moduli qanday topiladi?",
+  "options": [
+   "1 litr qum massasi ÷ zarralar zichligi",
+   "Eng katta dona o'lchami ÷ o'rtacha dona o'lchami",
+   "Standart elaklardagi to'liq qoldiqlar yig'indisi ÷ 100",
+   "Yuvishdan oldingi va keyingi massalar farqi"
+  ],
+  "correct": 2,
+  "explanation": "To'liq qoldiqlar 2,5; 1,25; 0,63; 0,315; 0,16 mm elaklarda olinadi."
+ },
+ {
+  "id": "2026-12-10_2000_t09",
+  "at": "2026-12-10 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 9/10",
+  "ready": true,
+  "question": "🧠 Test 9/10\n\nGOST 8736 bo'yicha chang va gil zarralari qaysi o'lchamdan kichik?",
+  "options": [
+   "0,05 mm",
+   "0,16 mm",
+   "2,5 mm",
+   "0,63 mm"
+  ],
+  "correct": 0,
+  "explanation": "Ularning miqdori yuvish usulida aniqlanadi va me'yorlanadi."
+ },
+ {
+  "id": "2026-12-10_2000_t10",
+  "at": "2026-12-10 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 10/10",
+  "ready": true,
+  "question": "🧠 Test 10/10\n\nYo'l to'shamasidagi qum qatlami asosan qanday vazifani bajaradi?",
+  "options": [
+   "Yuqori qatlamga asosiy mustahkamlik berish",
+   "Asfaltbeton qatlamlarini yopishtirish",
+   "Drenaj va muzlashga qarshi qatlam",
+   "Qoplama yuzasidagi ishqalanishni oshirish"
+  ],
+  "correct": 2,
+  "explanation": "Qum suvni o'tkazadi va muzlash chuqurligida ko'pchimaydi."
+ },
+ {
+  "id": "2026-12-11_2000_t01",
+  "at": "2026-12-11 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 1/10",
+  "ready": true,
+  "question": "🧠 Test 1/10\n\nYo'l chizig'iga shisha munchoqlar nima uchun qo'shiladi?",
+  "options": [
+   "Shina sirpanishini kamaytirish uchun",
+   "Kechasi fara nurini haydovchiga qaytarish uchun",
+   "Bo'yoqning tezroq qurishi uchun",
+   "Chiziqni qishda muzlashdan saqlash uchun"
+  ],
+  "correct": 1,
+  "explanation": "Bu retroreflektsiya — munchoq nurni kelgan tomoniga qaytaradi."
+ },
+ {
+  "id": "2026-12-11_2000_t02",
+  "at": "2026-12-11 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 2/10",
+  "ready": true,
+  "question": "🧠 Test 2/10\n\nTermoplastik chiziq qanday yotqiziladi?",
+  "options": [
+   "Qizdirilib, eritilgan holda",
+   "Sovuq holda, erituvchi bilan suyultirib",
+   "Tayyor lenta ko'rinishida yopishtirib",
+   "Ikki komponentni aralashtirib, sovuq holda"
+  ],
+  "correct": 0,
+  "explanation": "Termoplastik ~180–200 °C da eritib quyiladi; sovuq plastik esa ikki komponentli."
+ },
+ {
+  "id": "2026-12-11_2000_t03",
+  "at": "2026-12-11 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 3/10",
+  "ready": true,
+  "question": "🧠 Test 3/10\n\nIkki komponentli sovuq plastik chiziq qanday qotadi?",
+  "options": [
+   "Qotirgich bilan kimyoviy reaksiya orqali",
+   "Sovib, kristallanish orqali",
+   "Havodagi namlikni yutish orqali",
+   "Erituvchi bug'lanishi orqali"
+  ],
+  "correct": 0,
+  "explanation": "Shuning uchun u qalin qatlamda ham tez va mustahkam qotadi."
+ },
+ {
+  "id": "2026-12-11_2000_t04",
+  "at": "2026-12-11 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 4/10",
+  "ready": true,
+  "question": "🧠 Test 4/10\n\nQaysi chiziq materiali odatda eng uzoq xizmat qiladi?",
+  "options": [
+   "Bir qatlamli emal",
+   "Sovuq plastik",
+   "Alkid bo'yoq",
+   "Akril bo'yoq"
+  ],
+  "correct": 1,
+  "explanation": "Qalin qatlamli materiallar (sovuq plastik, termoplastik) bo'yoqqa nisbatan bir necha baravar chidamli."
+ },
+ {
+  "id": "2026-12-11_2000_t05",
+  "at": "2026-12-11 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 5/10",
+  "ready": true,
+  "question": "🧠 Test 5/10\n\nYomg'irli tunda chiziq yaxshiroq ko'rinishi uchun nima qo'llanadi?",
+  "options": [
+   "Profilli (bo'rtma) chiziq",
+   "Qizil rangli chiziq",
+   "Ikki baravar ingichka chiziq",
+   "Bitum emulsiyali ustki qatlam"
+  ],
+  "correct": 0,
+  "explanation": "Bo'rtmalar suv qatlamidan chiqib turadi va nurni qaytarishda davom etadi."
+ },
+ {
+  "id": "2026-12-11_2000_t06",
+  "at": "2026-12-11 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 6/10",
+  "ready": true,
+  "question": "🧠 Test 6/10\n\nChiziqning yorug'lik qaytarishi (RL) qaysi birlikda o'lchanadi?",
+  "options": [
+   "kandela (kd)",
+   "mkd·m⁻²·lk⁻¹",
+   "lyuks (lk)",
+   "lyumen (lm)"
+  ],
+  "correct": 1,
+  "explanation": "Bu yoritilganlikka nisbatan yuzaning ravshanligi."
+ },
+ {
+  "id": "2026-12-11_2000_t07",
+  "at": "2026-12-11 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 7/10",
+  "ready": true,
+  "question": "🧠 Test 7/10\n\nShisha munchoqlar bo'yoqqa qachon sepiladi?",
+  "options": [
+   "Bo'yoq to'liq qurigandan keyin",
+   "Bir haftadan so'ng, yuvib bo'lib",
+   "Bo'yoqdan oldin, toza asfaltga",
+   "Bo'yoq qurimasdan, darhol"
+  ],
+  "correct": 3,
+  "explanation": "Munchoqlar ho'l bo'yoqqa yarmigacha botishi kerak."
+ },
+ {
+  "id": "2026-12-11_2000_t08",
+  "at": "2026-12-11 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 8/10",
+  "ready": true,
+  "question": "🧠 Test 8/10\n\n1.5 uzuq chiziq ikki polosali yo'lda nimani ajratadi?",
+  "options": [
+   "To'xtash joyi chegarasini",
+   "Qarama-qarshi yo'nalishdagi oqimlarni",
+   "Tramvay yo'li chegarasini",
+   "Qatnov qismining chetini"
+  ],
+  "correct": 1,
+  "explanation": "Ko'p polosali yo'lda esa bir yo'nalishdagi polosalarni ajratadi."
+ },
+ {
+  "id": "2026-12-11_2000_t09",
+  "at": "2026-12-11 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 9/10",
+  "ready": true,
+  "question": "🧠 Test 9/10\n\nShovqinli polosalar (rumble strips) nima uchun quriladi?",
+  "options": [
+   "Avtomobil tezligini majburan pasaytirish uchun",
+   "Haydovchini tebranish va tovush bilan ogohlantirish uchun",
+   "Yomg'ir suvini qatnov qismidan chiqarish uchun",
+   "Piyodalar o'tish joyini belgilash uchun"
+  ],
+  "correct": 1,
+  "explanation": "Ular charchagan haydovchi yo'ldan chiqib ketishining oldini oladi."
+ },
+ {
+  "id": "2026-12-11_2000_t10",
+  "at": "2026-12-11 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 10/10",
+  "ready": true,
+  "question": "🧠 Test 10/10\n\nChiziq tortishdan oldin qoplama qanday bo'lishi kerak?",
+  "options": [
+   "Bitum emulsiyasi bilan yangi qoplangan",
+   "Sovuq, harorati 0 °C dan past",
+   "Quruq va changdan tozalangan",
+   "Biroz nam, chang bosmasligi uchun"
+  ],
+  "correct": 2,
+  "explanation": "Namlik va chang material yopishishini keskin pasaytiradi."
+ },
+ {
+  "id": "2026-12-12_2000_t01",
+  "at": "2026-12-12 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 1/10",
+  "ready": true,
+  "question": "🧠 Test 1/10\n\nAvtomobil uchun dumalash qarshiligi qaysi yo'lda eng katta?",
+  "options": [
+   "Silliq asfaltbeton qoplama",
+   "Zichlangan chaqiq tosh qoplama",
+   "Sement-beton qoplama",
+   "Yumshoq, ishlov berilmagan grunt yo'l"
+  ],
+  "correct": 3,
+  "explanation": "Yumshoq yo'lda g'ildirak botadi — yoqilg'i sarfi keskin oshadi."
+ },
+ {
+  "id": "2026-12-12_2000_t02",
+  "at": "2026-12-12 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 2/10",
+  "ready": true,
+  "question": "🧠 Test 2/10\n\nShina bosimi me'yordan past bo'lsa, yoqilg'i sarfi qanday o'zgaradi?",
+  "options": [
+   "Faqat tormozlashda ortadi",
+   "Kamayadi — ilashish oshadi",
+   "Ortadi — dumalash qarshiligi oshadi",
+   "O'zgarmaydi — faqat shina yeyiladi"
+  ],
+  "correct": 2,
+  "explanation": "Bo'sh shina ko'proq deformatsiyalanadi va energiya yo'qotadi."
+ },
+ {
+  "id": "2026-12-12_2000_t03",
+  "at": "2026-12-12 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 3/10",
+  "ready": true,
+  "question": "🧠 Test 3/10\n\nYo'l notekisligi (IRI) qaysi birlikda o'lchanadi?",
+  "options": [
+   "sm/m",
+   "mm",
+   "%",
+   "m/km"
+  ],
+  "correct": 3,
+  "explanation": "IRI — 1 km yo'lda avtomobil osmasining yig'indi vertikal siljishi."
+ },
+ {
+  "id": "2026-12-12_2000_t04",
+  "at": "2026-12-12 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 4/10",
+  "ready": true,
+  "question": "🧠 Test 4/10\n\nAsfaltbetonning suvga chidamlilik koeffitsienti qanday topiladi?",
+  "options": [
+   "Suvga to'yingan va quruq namunalar mustahkamligi nisbati",
+   "Yutilgan suv massasining namuna massasiga nisbati",
+   "50 °C va 20 °C dagi mustahkamliklar nisbati",
+   "Siqilish va cho'zilishdagi mustahkamliklar nisbati"
+  ],
+  "correct": 0,
+  "explanation": "GOST 12801 bo'yicha 20 °C da siqilishdagi mustahkamliklar solishtiriladi."
+ },
+ {
+  "id": "2026-12-12_2000_t05",
+  "at": "2026-12-12 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 5/10",
+  "ready": true,
+  "question": "🧠 Test 5/10\n\nGOST 12801 bo'yicha asfaltbetonning siqilishdagi mustahkamligi qaysi haroratlarda aniqlanadi?",
+  "options": [
+   "−10, 10 va 30 °C",
+   "5, 25 va 60 °C",
+   "0, 20 va 50 °C",
+   "20, 40 va 80 °C"
+  ],
+  "correct": 2,
+  "explanation": "50 °C — issiqqa, 0 °C — sovuqqa chidamlilikni ko'rsatadi."
+ },
+ {
+  "id": "2026-12-12_2000_t06",
+  "at": "2026-12-12 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 6/10",
+  "ready": true,
+  "question": "🧠 Test 6/10\n\nZich asfaltbetonda qoldiq g'ovaklik odatda qancha bo'ladi?",
+  "options": [
+   "10–15 %",
+   "2–5 %",
+   "0–1 %",
+   "20–25 %"
+  ],
+  "correct": 1,
+  "explanation": "Juda past g'ovaklikda koleya, yuqorisida suv kirishi va yemirilish xavfi bor."
+ },
+ {
+  "id": "2026-12-12_2000_t07",
+  "at": "2026-12-12 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 7/10",
+  "ready": true,
+  "question": "🧠 Test 7/10\n\nQoplamadan kern (yadro namuna) asosan nima uchun olinadi?",
+  "options": [
+   "Bitum markasini aniqlash uchun",
+   "Asos gruntining namligini aniqlash uchun",
+   "Qalinlik va zichlash koeffitsientini tekshirish uchun",
+   "Ishqalanish koeffitsientini o'lchash uchun"
+  ],
+  "correct": 2,
+  "explanation": "Kern bo'yicha qatlam qalinligi, zichligi va g'ovakligi aniqlanadi."
+ },
+ {
+  "id": "2026-12-12_2000_t08",
+  "at": "2026-12-12 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 8/10",
+  "ready": true,
+  "question": "🧠 Test 8/10\n\nMarshall sinovida asfaltbeton namunasi qaysi haroratda sinaladi?",
+  "options": [
+   "40 °C",
+   "25 °C",
+   "50 °C",
+   "60 °C"
+  ],
+  "correct": 3,
+  "explanation": "Marshall barqarorligi va oquvchanligi 60 °C da aniqlanadi."
+ },
+ {
+  "id": "2026-12-12_2000_t09",
+  "at": "2026-12-12 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 9/10",
+  "ready": true,
+  "question": "🧠 Test 9/10\n\nStelvio dovonining balandligi qancha?",
+  "options": [
+   "1 957 m",
+   "3 457 m",
+   "2 257 m",
+   "2 757 m"
+  ],
+  "correct": 3,
+  "explanation": "Stelvio — Italiyadagi eng baland asfaltlangan dovonlardan biri."
+ },
+ {
+  "id": "2026-12-12_2000_t10",
+  "at": "2026-12-12 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 10/10",
+  "ready": true,
+  "question": "🧠 Test 10/10\n\nStelvio dovonining shimoliy tomonida nechta serpantin burilish bor?",
+  "options": [
+   "36",
+   "24",
+   "60",
+   "48"
+  ],
+  "correct": 3,
+  "explanation": "Har bir burilish raqamlangan tosh belgi bilan belgilangan."
+ },
+ {
+  "id": "2026-12-13_1900_t01",
+  "at": "2026-12-13 19:00",
+  "kind": "quiz",
+  "title": "Kunlik test 1/10",
+  "ready": true,
+  "question": "🧠 Test 1/10\n\nKy = 0,95 nimani bildiradi?",
+  "options": [
+   "Joydagi quruq zichlik maksimal zichlikning 95 % i",
+   "Laboratoriya zichligi joydagi zichlikning 95 % i",
+   "Zichlashdan keyin grunt hajmi 95 % gacha kamaygan",
+   "Grunt namligi optimal namlikning 95 % i"
+  ],
+  "correct": 0,
+  "explanation": "Ky — joydagi quruq zichlikning standart zichlashdagi maksimal zichlikka nisbati."
+ },
+ {
+  "id": "2026-12-13_1900_t02",
+  "at": "2026-12-13 19:00",
+  "kind": "quiz",
+  "title": "Kunlik test 2/10",
+  "ready": true,
+  "question": "🧠 Test 2/10\n\nGrunt optimal namlikdan ancha quruq. To'g'ri yo'l qaysi?",
+  "options": [
+   "Katok o'tishlari sonini ikki baravar oshirish",
+   "Og'irroq statik katokka almashtirish",
+   "Suv sepib, namlikni optimalga yetkazish",
+   "Qatlam qalinligini 50 sm gacha oshirish"
+  ],
+  "correct": 2,
+  "explanation": "Quruq grunt ko'p o'tishda ham maksimal zichlikka yetmaydi — avval namlik to'g'rilanadi."
+ },
+ {
+  "id": "2026-12-13_1900_t03",
+  "at": "2026-12-13 19:00",
+  "kind": "quiz",
+  "title": "Kunlik test 3/10",
+  "ready": true,
+  "question": "🧠 Test 3/10\n\n150 t yuklangan samosval 8 % qiyalikda. Qiyalik qarshiligi taxminan qancha?",
+  "options": [
+   "1,2 t",
+   "12 t",
+   "24 t",
+   "4,5 t"
+  ],
+  "correct": 1,
+  "explanation": "150 t × 0,08 = 12 t — dvigatel shu kuchni qo'shimcha yengadi."
+ },
+ {
+  "id": "2026-12-13_1900_t04",
+  "at": "2026-12-13 19:00",
+  "kind": "quiz",
+  "title": "Kunlik test 4/10",
+  "ready": true,
+  "question": "🧠 Test 4/10\n\nEgri chiziqda harakat qismi nima uchun kengaytiriladi?",
+  "options": [
+   "Ko'rinish masofasini ikki baravar oshirish uchun",
+   "Orqa g'ildiraklar old g'ildiraklar izidan ichkariroq yurgani uchun",
+   "Markazdan qochma kuchni to'liq yo'qotish uchun",
+   "Yomg'ir suvini qoplamadan tezroq chiqarish uchun"
+  ],
+  "correct": 1,
+  "explanation": "Uzun mashina burilganda kengroq yo'lak egallaydi — radius kichik bo'lsa kengaytirma kattaroq."
+ },
+ {
+  "id": "2026-12-13_1900_t05",
+  "at": "2026-12-13 19:00",
+  "kind": "quiz",
+  "title": "Kunlik test 5/10",
+  "ready": true,
+  "question": "🧠 Test 5/10\n\nMuzlab ko'pchishga eng moyil grunt qaysi?",
+  "options": [
+   "Yirik donali qum",
+   "Shag'alli grunt",
+   "Chaqiq toshli grunt",
+   "Changsimon qumoq"
+  ],
+  "correct": 3,
+  "explanation": "Chang zarralari suvni kapillyar ko'taradi va muz linzalari hosil qiladi."
+ },
+ {
+  "id": "2026-12-13_1900_t06",
+  "at": "2026-12-13 19:00",
+  "kind": "quiz",
+  "title": "Kunlik test 6/10",
+  "ready": true,
+  "question": "🧠 Test 6/10\n\n«Timsoh terisi»ga o'xshash to'rsimon yoriqlar ko'pincha nimadan dalolat beradi?",
+  "options": [
+   "Bitum markasi juda yumshoq tanlanganidan",
+   "Qoplama issiq havoda yotqizilganidan",
+   "Asos yoki grunt yuk ko'tarish qobiliyati yetarli emasligidan",
+   "Qatlamlar orasiga ortiqcha emulsiya sepilganidan"
+  ],
+  "correct": 2,
+  "explanation": "Bu charchoq yoriqlari — takroriy yuk ostida zaif asos ustidagi qoplama sinadi."
+ },
+ {
+  "id": "2026-12-13_1900_t07",
+  "at": "2026-12-13 19:00",
+  "kind": "quiz",
+  "title": "Kunlik test 7/10",
+  "ready": true,
+  "question": "🧠 Test 7/10\n\nR = 500 m, burilish burchagi 90°. Egri chiziq uzunligi K taxminan qancha?",
+  "options": [
+   "785 m",
+   "500 m",
+   "393 m",
+   "1 000 m"
+  ],
+  "correct": 0,
+  "explanation": "K = π·R·α / 180 = 3,1416 × 500 × 90 / 180 ≈ 785 m."
+ },
+ {
+  "id": "2026-12-13_1900_t08",
+  "at": "2026-12-13 19:00",
+  "kind": "quiz",
+  "title": "Kunlik test 8/10",
+  "ready": true,
+  "question": "🧠 Test 8/10\n\nYiriklik moduli 2,2 bo'lgan qum GOST 8736 bo'yicha qaysi guruhga kiradi?",
+  "options": [
+   "O'rta",
+   "Juda mayda",
+   "Mayda",
+   "Yirik"
+  ],
+  "correct": 0,
+  "explanation": "O'rta qum: Mk = 2,0–2,5; yirik: 2,5–3,0; mayda: 1,5–2,0."
+ },
+ {
+  "id": "2026-12-13_1900_t09",
+  "at": "2026-12-13 19:00",
+  "kind": "quiz",
+  "title": "Kunlik test 9/10",
+  "ready": true,
+  "question": "🧠 Test 9/10\n\nTermoplastik chiziq qanday yotqiziladi?",
+  "options": [
+   "Qizdirilib, eritilgan holda",
+   "Sovuq holda, erituvchi bilan suyultirib",
+   "Tayyor lenta ko'rinishida yopishtirib",
+   "Ikki komponentni aralashtirib, sovuq holda"
+  ],
+  "correct": 0,
+  "explanation": "Termoplastik ~180–200 °C da eritib quyiladi; sovuq plastik esa ikki komponentli."
+ },
+ {
+  "id": "2026-12-13_1900_t10",
+  "at": "2026-12-13 19:00",
+  "kind": "quiz",
+  "title": "Kunlik test 10/10",
+  "ready": true,
+  "question": "🧠 Test 10/10\n\nGOST 12801 bo'yicha asfaltbetonning siqilishdagi mustahkamligi qaysi haroratlarda aniqlanadi?",
+  "options": [
+   "−10, 10 va 30 °C",
+   "5, 25 va 60 °C",
+   "0, 20 va 50 °C",
+   "20, 40 va 80 °C"
+  ],
+  "correct": 2,
+  "explanation": "50 °C — issiqqa, 0 °C — sovuqqa chidamlilikni ko'rsatadi."
  }
 ]
