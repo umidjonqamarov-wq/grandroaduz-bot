@@ -11,8 +11,11 @@ def register(add, txt):
 
     # ================= 2-hafta =================
     T("2026-12-07 14:30", "text", "Yo'l poyi va zichlash koeffitsienti (video)",
-      "🏗 Yo'l poyi va zichlash koeffitsienti\n\nYo'l poyi — butun yo'l konstruksiyasi turadigan grunt asos. U yaxshi zichlanmasa, yillar o'tib yo'l cho'kadi va yoriladi.\n\n📐 Zichlash koeffitsienti (Ky) = gruntning joydagi quruq zichligi ÷ laboratoriyada standart zichlashda olingan maksimal zichlik.\n\n▪️ Yuqori qatlamlarda talab yuqoriroq (odatda 0,98–1,0), pastki qatlamlarda pastroq (taxminan 0,95). Aniq qiymat yo'l toifasi va normativ jadvalidan olinadi.\n▪️ Grunt qatlamma-qatlam (20–30 sm) yotqiziladi va optimal namlikda zichlanadi.\n\n💡 Quruq grunt ham, juda ho'l grunt ham yaxshi zichlanmaydi — optimal namlik muhim.",
+      "🏗 Yo'l poyi va zichlash koeffitsienti\n\nYo'l poyi — butun yo'l konstruksiyasi turadigan grunt asos. U yaxshi zichlanmasa, yillar o'tib yo'l cho'kadi va yoriladi.\n\n📐 Zichlash koeffitsienti: Ky = gruntning joydagi quruq zichligi ÷ laboratoriyada standart zichlashda olingan maksimal zichlik.\nMisol: 1 750 ÷ 1 800 kg/m³ = 0,97.\n\n▪️ Yuqori qatlamlarda talab yuqoriroq (odatda 0,98–1,0), pastki qatlamlarda pastroq (taxminan 0,95). Aniq qiymat yo'l toifasi va normativ jadvalidan olinadi.\n▪️ Grunt qatlamma-qatlam (20–30 sm) yotqiziladi va katok bilan zichlanadi.\n\n💡 Quruq grunt ham, juda ho'l grunt ham yaxshi zichlanmaydi — eng yuqori zichlik optimal namlikda olinadi.\n\n💬 Obyektda zichlikni qanday tekshirasiz? Izohda yozing 👇",
       "#bilim #yol_poyi #zichlash")
+    T("2026-12-07 18:58", "text", "Dushanba testi: zichlash (video)",
+      "🧠 Dushanba testi — 5 savol!\n\nBugungi «Yo'l poyi va zichlash» postidan. Har savolga 6 soniya — javobni ekranda ko'rsatilguncha toping.\n\n👇 Pastda yana bitta savol — o'zingiz javob bering!\n💬 Nechta to'g'ri topdingiz? Izohda yozing.",
+      "#test #zichlash")
     add("2026-12-07 19:00", "quiz", "Test: zichlash koeffitsienti",
         question="🧠 Zichlash koeffitsienti (Ky) qanday aniqlanadi?",
         options=["Gruntning joydagi quruq zichligi ÷ maksimal standart zichlik", "Grunt og'irligi ÷ hajmi", "Katok o'tishlari soni", "Namlik ÷ zichlik"], correct=0,
