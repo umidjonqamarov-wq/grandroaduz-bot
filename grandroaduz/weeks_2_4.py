@@ -10,7 +10,7 @@ def register(add, txt):
     T = lambda at, kind, title, body, tags, **kw: add(at, kind, title, text=txt(body, tags), **kw) if kind == "text" else None
 
     # ================= 2-hafta =================
-    T("2026-12-07 13:00", "text", "Yo'l poyi va zichlash koeffitsienti",
+    T("2026-12-07 14:30", "text", "Yo'l poyi va zichlash koeffitsienti (video)",
       "🏗 Yo'l poyi va zichlash koeffitsienti\n\nYo'l poyi — butun yo'l konstruksiyasi turadigan grunt asos. U yaxshi zichlanmasa, yillar o'tib yo'l cho'kadi va yoriladi.\n\n📐 Zichlash koeffitsienti (Ky) = gruntning joydagi quruq zichligi ÷ laboratoriyada standart zichlashda olingan maksimal zichlik.\n\n▪️ Yuqori qatlamlarda talab yuqoriroq (odatda 0,98–1,0), pastki qatlamlarda pastroq (taxminan 0,95). Aniq qiymat yo'l toifasi va normativ jadvalidan olinadi.\n▪️ Grunt qatlamma-qatlam (20–30 sm) yotqiziladi va optimal namlikda zichlanadi.\n\n💡 Quruq grunt ham, juda ho'l grunt ham yaxshi zichlanmaydi — optimal namlik muhim.",
       "#bilim #yol_poyi #zichlash")
     add("2026-12-07 19:00", "quiz", "Test: zichlash koeffitsienti",
