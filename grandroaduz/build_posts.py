@@ -258,6 +258,8 @@ for date, qs in daily_tests.all_days().items():
     import datetime as _dt
     wd = _dt.date.fromisoformat(date).weekday()
     hm = "19:00" if wd in (0, 6) else "20:00"     # dushanba va yakshanba 19:00, qolgan kunlar 20:00
+    if date == "2026-12-21":
+        hm = "20:00"   # shu kuni 19:00 da "Test: yo'l toifasi" bor
     for n, (q, o, a, e) in enumerate(qs, 1):
         add(f"{date} {hm}", "quiz", f"Kunlik test {n}/10", suffix=f"t{n:02d}",
             question=f"🧠 Test {n}/10\n\n{q}", options=o, correct=a, explanation=e)
