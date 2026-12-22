@@ -5,9 +5,11 @@ name: grandroaduz — avtopost
 # state.json takroriy yuborishga yo'l qo'ymaydi.
 on:
   schedule:
-    # Har 15 daqiqada, faqat post soatlarida (UTC). GitHub jadvalni kechiktirsa ham
-    # 3 soatlik oyna ichida keyingi run postni chiqaradi.
-    - cron: "*/15 3,4,8,9,10,14,15,16,17,18,19 * * *"
+    # Faqat post vaqtlarida, har slotda 2 marta (:05 va :35), UTC:
+    # 03 = 08:00 (ertalabki ro'yxat), 08 = 13:00, 14 = 19:00, 15 = 20:00,
+    # 16 = 21:00, 17 = 22:00 Toshkent. Kuniga 12 run (~370 daqiqa/oy).
+    # 3 soatlik oyna tufayli bitta run ham postni chiqaradi.
+    - cron: "5,35 3,8,14,15,16,17 * * *"
   # Zaxira ishga tushirish: grandroaduz/run.json o'zgarganda (git push orqali)
   push:
     branches: [main]
@@ -42,7 +44,7 @@ concurrency:
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
       - name: Postlarni yuborish (bildirishnomasiz)
