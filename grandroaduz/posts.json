@@ -4201,5 +4201,2203 @@
   ],
   "correct": 2,
   "explanation": "50 °C — issiqqa, 0 °C — sovuqqa chidamlilikni ko'rsatadi."
+ },
+ {
+  "at": "2026-12-28 13:00",
+  "kind": "text",
+  "title": "Qishda beton quyish: 5 qoida",
+  "ready": true,
+  "text": "❄️ Qishda beton quyish: 5 ta asosiy qoida\n\nHavo sovib, kunlik o'rtacha harorat +5°C dan pastga tushsa, beton ishlari «qishki usul»da olib boriladi. Asosiy xavf — beton mustahkamlik yig'maguncha ichidagi suv muzlashi.\n\n1️⃣ Muzlagan asosga beton quyilmaydi — avval isitiladi yoki muz tozalanadi.\n2️⃣ Aralashma iliq holda keltiriladi, tashish vaqti qisqa bo'ladi.\n3️⃣ Quyilgan beton darhol yopiladi: plyonka, issiqlik saqlovchi to'shama.\n4️⃣ Kerak bo'lsa — isitish (elektr, issiq havo) yoki sovuqqa qarshi qo'shimchalar.\n5️⃣ Harorat jurnali yuritiladi — beton harorati muntazam o'lchanadi.\n\n💡 Beton muzlashdan oldin ma'lum mustahkamlikka («kritik mustahkamlik») yetishi kerak. Aniq qiymat — loyiha va normativda.\n\n#bilim #beton #qish",
+  "id": "2026-12-28_1300"
+ },
+ {
+  "at": "2026-12-28 19:00",
+  "kind": "quiz",
+  "title": "Test: qishki beton",
+  "ready": true,
+  "question": "🧠 Nega qishda yangi quyilgan betondagi suvning muzlashi xavfli?",
+  "options": [
+   "Muzlagan beton og'irlashib ketadi",
+   "Muz betonning faqat rangini o'zgartiradi",
+   "Muz sementni eritib yuboradi",
+   "Muz hajmi kattalashib, hali qotmagan beton tuzilishini buzadi"
+  ],
+  "explanation": "Suv muzlaganda hajmi ~9% ortadi. Mustahkamlik yig'magan betonda bu ichki yoriqlar hosil qiladi.",
+  "id": "2026-12-28_1900",
+  "correct": 3
+ },
+ {
+  "id": "2026-12-28_2000_t01",
+  "at": "2026-12-28 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 1/10",
+  "ready": true,
+  "question": "🧠 Test 1/10\n\nBeton ishlari odatda qachon «qishki usul»da olib boriladi?",
+  "options": [
+   "Havo namligi 80% dan oshganda",
+   "Faqat qor yoqqan kunlari",
+   "Faqat yanvar oyida",
+   "O'rtacha sutkalik harorat +5°C dan, minimal harorat 0°C dan past bo'lganda"
+  ],
+  "correct": 3,
+  "explanation": "Aniq mezon normativda beriladi; asosiy xavf — beton mustahkamlik yig'maguncha muzlashi."
+ },
+ {
+  "id": "2026-12-28_2000_t02",
+  "at": "2026-12-28 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 2/10",
+  "ready": true,
+  "question": "🧠 Test 2/10\n\nBeton qotishida «termos» usuli nima?",
+  "options": [
+   "Betonga muz bo'laklari qo'shiladi",
+   "Beton ichiga issiq suv quvurlari yotqiziladi",
+   "Iliq aralashma quyilib, issiqlik izolyatsiyasi bilan yopiladi va o'z issiqligi hisobiga qotadi",
+   "Beton qor bilan yopiladi"
+  ],
+  "correct": 2,
+  "explanation": "Sement gidratatsiyasidan chiqadigan issiqlik ham saqlanadi — massiv konstruksiyalarda samarali."
+ },
+ {
+  "id": "2026-12-28_2000_t03",
+  "at": "2026-12-28 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 3/10",
+  "ready": true,
+  "question": "🧠 Test 3/10\n\nSovuqqa qarshi kimyoviy qo'shimchalar betonda nima qiladi?",
+  "options": [
+   "Sement sarfini nolga tushiradi",
+   "Suvning muzlash haroratini pasaytirib, qotishni davom ettiradi",
+   "Betonni og'irlashtiradi",
+   "Betonning rangini o'zgartiradi"
+  ],
+  "correct": 1,
+  "explanation": "Ba'zi qo'shimchalar armaturani korroziyalashi mumkin — tanlash normativ bo'yicha."
+ },
+ {
+  "id": "2026-12-28_2000_t04",
+  "at": "2026-12-28 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 4/10",
+  "ready": true,
+  "question": "🧠 Test 4/10\n\nMuzlagan asosga beton quyilsa nima bo'ladi?",
+  "options": [
+   "Asos erigach cho'kadi, beton yoriladi",
+   "Beton mustahkamroq bo'ladi",
+   "Hech narsa bo'lmaydi",
+   "Beton tezroq qotadi"
+  ],
+  "correct": 0,
+  "explanation": "Shuning uchun asos avval isitiladi yoki muz va qor tozalanadi."
+ },
+ {
+  "id": "2026-12-28_2000_t05",
+  "at": "2026-12-28 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 5/10",
+  "ready": true,
+  "question": "🧠 Test 5/10\n\nBetonni elektr bilan isitishda asosiy xavf nima?",
+  "options": [
+   "Qolip zanglaydi",
+   "Beton rangi o'chadi",
+   "Haddan tashqari tez qizdirish — yoriqlar va mustahkamlik yo'qotilishi",
+   "Beton yengillashadi"
+  ],
+  "correct": 2,
+  "explanation": "Harorat ko'tarilish va pasayish tezligi cheklanadi, harorat jurnali yuritiladi."
+ },
+ {
+  "id": "2026-12-28_2000_t06",
+  "at": "2026-12-28 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 6/10",
+  "ready": true,
+  "question": "🧠 Test 6/10\n\nBetonning «kritik mustahkamligi» nima?",
+  "options": [
+   "Qolipni yechish uchun kerak bo'lgan og'irlik",
+   "Beton muzlasa ham, erigach loyiha mustahkamligiga yeta oladigan minimal mustahkamlik",
+   "Betonning yakuniy mustahkamligi",
+   "Betonning yorilish harorati"
+  ],
+  "correct": 1,
+  "explanation": "Shu mustahkamlikka yetguncha betonni muzlatmaslik kerak."
+ },
+ {
+  "id": "2026-12-28_2000_t07",
+  "at": "2026-12-28 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 7/10",
+  "ready": true,
+  "question": "🧠 Test 7/10\n\nQishda beton harorati jurnali nima uchun yuritiladi?",
+  "options": [
+   "Qotish rejimini nazorat qilish va mustahkamlikni baholash uchun",
+   "Ishchilar ish vaqtini hisoblash uchun",
+   "Ob-havo prognozini tuzish uchun",
+   "Faqat hisobotni to'ldirish uchun"
+  ],
+  "correct": 0,
+  "explanation": "Harorat tarixi bo'yicha beton qancha mustahkamlik yig'ganini taxminan baholash mumkin."
+ },
+ {
+  "id": "2026-12-28_2000_t08",
+  "at": "2026-12-28 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 8/10",
+  "ready": true,
+  "question": "🧠 Test 8/10\n\nSovuq havoda qolipni erta yechishning xavfi nima?",
+  "options": [
+   "Qolip tez zanglaydi",
+   "Beton og'irlashadi",
+   "Qolip yo'qolib qoladi",
+   "Iliq beton yuzasi keskin sovib, harorat yoriqlari paydo bo'ladi"
+  ],
+  "correct": 3,
+  "explanation": "Beton yuzasi va havo harorati farqi katta bo'lsa, qolip yechilgach yuza yopib qo'yiladi."
+ },
+ {
+  "id": "2026-12-28_2000_t09",
+  "at": "2026-12-28 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 9/10",
+  "ready": true,
+  "question": "🧠 Test 9/10\n\nQishda zavoddan beton aralashmasini tashishda nimaga e'tibor beriladi?",
+  "options": [
+   "Tashish vaqtini qisqartirish va aralashma haroratini saqlash",
+   "Tashishni ataylab sekinlashtirish",
+   "Aralashmaga yo'lda suv qo'shish",
+   "Aralashmani ochiq kuzovda olib kelish"
+  ],
+  "correct": 0,
+  "explanation": "Aralashma ob'ektga talab qilingan haroratda yetib kelishi kerak."
+ },
+ {
+  "id": "2026-12-28_2000_t10",
+  "at": "2026-12-28 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 10/10",
+  "ready": true,
+  "question": "🧠 Test 10/10\n\nMuzlab-erish sikllariga chidamli beton uchun qaysi qo'shimcha ishlatiladi?",
+  "options": [
+   "Gil kukuni",
+   "Ko'proq suv",
+   "Qum o'rniga tuz",
+   "Havo jalb qiluvchi (mayda pufakchalar hosil qiluvchi) qo'shimcha"
+  ],
+  "correct": 3,
+  "explanation": "Mayda havo pufakchalari muzlayotgan suv uchun «bo'sh joy» bo'lib, ichki bosimni kamaytiradi."
+ },
+ {
+  "at": "2026-12-28 22:00",
+  "kind": "text",
+  "title": "Yangilik: (hafta davomida to'ldiriladi)",
+  "ready": false,
+  "text": "",
+  "id": "2026-12-28_2200"
+ },
+ {
+  "at": "2026-12-29 13:00",
+  "kind": "text",
+  "title": "Ob'ektni qishga tayyorlash: chek-list",
+  "ready": true,
+  "text": "🧰 Ob'ektni qishki tanaffusga tayyorlash: chek-list\n\n▪️ Ochiq qolgan yo'l poyi — suv to'planmasligi uchun profillanadi, ariqlar ochiladi\n▪️ Tugallanmagan qatlamlar — chetlari mustahkamlanadi, suv kirmasligi ta'minlanadi\n▪️ Quvurlarning kirish-chiqishi — tozalanadi, muz bilan bekilib qolmasligi tekshiriladi\n▪️ Vaqtinchalik belgilar va to'siqlar — qishda ham ko'rinadigan holatda qoldiriladi\n▪️ Materiallar — qum va chaqiq uyumlari yopiladi, sement va qo'shimchalar quruq joyda saqlanadi\n▪️ Texnika — sovutish suyuqligi, akkumulyator, yoqilg'i qishki turga tayyorlanadi\n▪️ Hujjatlar — bajarilgan hajmlar va yashirin ishlar dalolatnomalari yopiladi\n\n💡 Bahorda ish qanday boshlanishi qishda nimani qanday qoldirganingizga bog'liq.\n\n#tajriba #qish",
+  "id": "2026-12-29_1300"
+ },
+ {
+  "at": "2026-12-29 19:00",
+  "kind": "text",
+  "title": "GOST 31015-2002 Shchebenli-mastikali asfaltbeton",
+  "ready": true,
+  "text": "📘 GOST 31015-2002 «Shchebenli-mastikali asfaltbeton aralashmalari va asfaltbeton (SMA)»\n\nIchida: SMA-10, SMA-15, SMA-20 turlari, donador tarkib, bitum miqdori, stabillovchi qo'shimchaga talablar, fizik-mexanik ko'rsatkichlar.\n\n💡 SMA'da chaqiq tosh skeleti «tosh-toshga» tayanadi, oraliqni bitum mastikasi to'ldiradi — shuning uchun koleyaga chidamli. Tola (stabillovchi qo'shimcha) bitumning aralashmadan oqib tushishiga yo'l qo'ymaydi.\n\n👉 Normativlar kutubxonasi: https://avtomobil-yollari.github.io/#/kutubxona\n\n#normativ #GOST #SMA",
+  "id": "2026-12-29_1900"
+ },
+ {
+  "id": "2026-12-29_2000_t01",
+  "at": "2026-12-29 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 1/10",
+  "ready": true,
+  "question": "🧠 Test 1/10\n\nJoydagi grunt zichligini «kesuvchi halqa» usulida aniqlash qaysi gruntlar uchun qulay?",
+  "options": [
+   "Yirik toshli gruntlar",
+   "Halqa bilan kesish mumkin bo'lgan gil va qumli gruntlar",
+   "Qoyali gruntlar",
+   "Muzlagan qoya"
+  ],
+  "correct": 1,
+  "explanation": "Yirik toshli gruntlarda boshqa usullar (masalan, chuqurcha usuli) qo'llanadi."
+ },
+ {
+  "id": "2026-12-29_2000_t02",
+  "at": "2026-12-29 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 2/10",
+  "ready": true,
+  "question": "🧠 Test 2/10\n\nZichlash koeffitsientiga talab odatda qayerda yuqoriroq bo'ladi?",
+  "options": [
+   "Qiyalik yuzasida",
+   "Yo'l poyining yuqori (ishchi) qatlamida",
+   "Ariq tubida",
+   "Ko'tarmaning eng pastki qatlamida"
+  ],
+  "correct": 1,
+  "explanation": "Yukning ta'siri yuzaga yaqin qatlamlarda katta, shuning uchun talab ham yuqori."
+ },
+ {
+  "id": "2026-12-29_2000_t03",
+  "at": "2026-12-29 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 3/10",
+  "ready": true,
+  "question": "🧠 Test 3/10\n\nVibratsion katok qaysi gruntlarni zichlashda ayniqsa samarali?",
+  "options": [
+   "Suvga to'yingan il",
+   "Torf",
+   "O'simlik qatlami",
+   "Qum va qum-shag'al"
+  ],
+  "correct": 3,
+  "explanation": "Tebranish donalar orasidagi ishqalanishni kamaytiradi — ular zichroq joylashadi."
+ },
+ {
+  "id": "2026-12-29_2000_t04",
+  "at": "2026-12-29 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 4/10",
+  "ready": true,
+  "question": "🧠 Test 4/10\n\nGrunt qatlamini zichlashda katok o'tishlari soni qanday aniqlanadi?",
+  "options": [
+   "Katokchining xohishiga qarab",
+   "Faqat ob-havoga qarab",
+   "Har doim aniq 2 marta",
+   "Tajriba uchastkasida sinab, zichlikni o'lchab"
+  ],
+  "correct": 3,
+  "explanation": "Tajribaviy zichlashda qatlam qalinligi, o'tishlar soni va texnika turi amalda tanlanadi."
+ },
+ {
+  "id": "2026-12-29_2000_t05",
+  "at": "2026-12-29 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 5/10",
+  "ready": true,
+  "question": "🧠 Test 5/10\n\nGruntning plastiklik soni nimani ko'rsatadi?",
+  "options": [
+   "Gruntning haroratini",
+   "Gruntdagi tosh miqdorini",
+   "Grunt plastik holatda bo'ladigan namlik oralig'ini",
+   "Gruntning rangini"
+  ],
+  "correct": 2,
+  "explanation": "Plastiklik soni = oquvchanlik chegarasi − yoyiluvchanlik chegarasi."
+ },
+ {
+  "id": "2026-12-29_2000_t06",
+  "at": "2026-12-29 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 6/10",
+  "ready": true,
+  "question": "🧠 Test 6/10\n\nQaysi grunt suvni eng yomon o'tkazadi?",
+  "options": [
+   "Yirik qum",
+   "Gil",
+   "Chaqiq tosh",
+   "Shag'al"
+  ],
+  "correct": 1,
+  "explanation": "Gil zarralari juda mayda, g'ovaklari kichik — suv deyarli o'tmaydi."
+ },
+ {
+  "id": "2026-12-29_2000_t07",
+  "at": "2026-12-29 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 7/10",
+  "ready": true,
+  "question": "🧠 Test 7/10\n\nMuzlab ko'pchish (pucheniye) nima?",
+  "options": [
+   "Gruntning issiqda kengayishi",
+   "Gruntning tuzlanishi",
+   "Gruntning shamolda uchishi",
+   "Grunt muzlaganda ichidagi suv muz linzalari hosil qilib, yuzani ko'tarishi"
+  ],
+  "correct": 3,
+  "explanation": "Bahorda muz erigach, grunt bo'shashadi va yo'l to'shamasi buziladi."
+ },
+ {
+  "id": "2026-12-29_2000_t08",
+  "at": "2026-12-29 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 8/10",
+  "ready": true,
+  "question": "🧠 Test 8/10\n\nQumning filtratsiya koeffitsienti nimani bildiradi?",
+  "options": [
+   "Suv o'tkazuvchanlik tezligini",
+   "Qumdagi chang foizini",
+   "Qumning zichligini",
+   "Qumning mustahkamligini"
+  ],
+  "correct": 0,
+  "explanation": "Odatda m/sutkada o'lchanadi; drenaj qatlami qumi uchun minimal qiymat talab qilinadi."
+ },
+ {
+  "id": "2026-12-29_2000_t09",
+  "at": "2026-12-29 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 9/10",
+  "ready": true,
+  "question": "🧠 Test 9/10\n\nKo'tarmani turli gruntlardan qurishda qaysi qoida to'g'ri?",
+  "options": [
+   "Gruntlar tasodifiy aralashtirib to'kiladi",
+   "Gil har doim eng ustki qatlamga to'kiladi",
+   "Qatlamlar vertikal joylashtiriladi",
+   "Har xil gruntlar aralashtirilmasdan, alohida qatlamlarda to'kiladi"
+  ],
+  "correct": 3,
+  "explanation": "Aralash to'kish notekis cho'kish va suv to'planishiga olib keladi."
+ },
+ {
+  "id": "2026-12-29_2000_t10",
+  "at": "2026-12-29 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 10/10",
+  "ready": true,
+  "question": "🧠 Test 10/10\n\nGruntning quruq zichligi qanday topiladi?",
+  "options": [
+   "Namlikni zichlikka bo'lib",
+   "Nam zichlikka namlikni qo'shib",
+   "Nam zichlikni namlikka ko'paytirib",
+   "Nam zichlikni (1 + namlik) ga bo'lib"
+  ],
+  "correct": 3,
+  "explanation": "ρd = ρ / (1 + 0,01W), bunda W — namlik, % da."
+ },
+ {
+  "at": "2026-12-29 22:00",
+  "kind": "text",
+  "title": "Akashi-Kaykyo ko'prigi, Yaponiya",
+  "ready": true,
+  "text": "🌉 Akashi-Kaykyo ko'prigi, Yaponiya\n\nKobe shahrini Avaji oroli bilan bog'laydi. 1998-yilda ochilgan, markaziy oralig'i 1 991 m — 24 yil davomida dunyodagi eng uzun osma ko'prik oralig'i bo'lgan.\n\n💡 Qurilish paytida, 1995-yilda Kobe zilzilasi minoralar orasidagi masofani deyarli 1 metrga uzaytirgan — loyiha shunga moslab o'zgartirilgan.\n\n#dunyo_yollari #kopriklar",
+  "id": "2026-12-29_2200"
+ },
+ {
+  "at": "2026-12-30 13:00",
+  "kind": "text",
+  "title": "Optimal namlik: zichlashning kaliti",
+  "ready": true,
+  "text": "💧 Optimal namlik: gruntni zichlashning kaliti\n\nBir xil katok, bir xil o'tishlar soni — lekin namlikka qarab natija har xil chiqadi.\n\n▪️ Grunt juda quruq — zarralar bir-biriga siljimaydi, zichlik yetmaydi.\n▪️ Juda nam — suv g'ovaklarni egallaydi, grunt katok ostida to'lqinlanadi.\n▪️ Optimal namlikda — eng katta zichlikka eng kam mehnat bilan erishiladi.\n\nOptimal namlik va maksimal zichlik laboratoriyada standart zichlash sinovi bilan aniqlanadi.\n\n💡 Amaliyotda quruq gruntga suv sepib aralashtiriladi, juda nam grunt esa yoyib quritiladi yoki almashtiriladi.\n\n#bilim #grunt #zichlash",
+  "id": "2026-12-30_1300"
+ },
+ {
+  "at": "2026-12-30 19:00",
+  "kind": "poll",
+  "title": "So'rovnoma: 2027-yilda qaysi dastur?",
+  "ready": true,
+  "question": "📊 2027-yilda qaysi dasturni o'rganmoqchisiz?",
+  "options": [
+   "AutoCAD",
+   "Civil 3D",
+   "Credo",
+   "Excel (formulalar, makroslar)",
+   "QGIS / GIS",
+   "Hozircha hech qaysi"
+  ],
+  "id": "2026-12-30_1900"
+ },
+ {
+  "id": "2026-12-30_2000_t01",
+  "at": "2026-12-30 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 1/10",
+  "ready": true,
+  "question": "🧠 Test 1/10\n\nAsfalt yotqizgichning qaysi qismi aralashmani tekislaydi va dastlabki zichlaydi?",
+  "options": [
+   "Plita (vibrobrus, ekran)",
+   "Bunker",
+   "Haydovchi kabinasi",
+   "Gusenitsa"
+  ],
+  "correct": 0,
+  "explanation": "Shnek aralashmani kenglik bo'yicha taqsimlaydi, plita esa tekislab, dastlabki zichlaydi."
+ },
+ {
+  "id": "2026-12-30_2000_t02",
+  "at": "2026-12-30 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 2/10",
+  "ready": true,
+  "question": "🧠 Test 2/10\n\nAsfaltbeton aralashmasida mineral kukun nima vazifani bajaradi?",
+  "options": [
+   "Bitum bilan birga mastika hosil qilib, mayda g'ovaklarni to'ldiradi",
+   "Bitum o'rnini to'liq bosadi",
+   "Aralashmani oqartiradi",
+   "Aralashmani sovutadi"
+  ],
+  "correct": 0,
+  "explanation": "Mineral kukun bitumni «qalinlashtiradi» va qoplama zichligini oshiradi."
+ },
+ {
+  "id": "2026-12-30_2000_t03",
+  "at": "2026-12-30 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 3/10",
+  "ready": true,
+  "question": "🧠 Test 3/10\n\nBitumning «qarishi» nima?",
+  "options": [
+   "Issiqlik va havo ta'sirida bitumning qattiqlashib, mo'rtlashishi",
+   "Bitumning rangsizlanishi",
+   "Bitum hajmining ikki baravar ortishi",
+   "Bitumning suyuqlashishi"
+  ],
+  "correct": 0,
+  "explanation": "Qarigan bitumli qoplama sovuqda tezroq yoriladi."
+ },
+ {
+  "id": "2026-12-30_2000_t04",
+  "at": "2026-12-30 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 4/10",
+  "ready": true,
+  "question": "🧠 Test 4/10\n\nKationli bitum emulsiyasining afzalligi nimada?",
+  "options": [
+   "Ko'pchilik mineral materiallar bilan, ayniqsa kislotali jinslar bilan yaxshi yopishadi",
+   "Suv o'rniga moy asosida tayyorlanadi",
+   "Tarkibida bitum yo'q",
+   "Faqat issiq havoda ishlaydi"
+  ],
+  "correct": 0,
+  "explanation": "Shuning uchun yo'l qurilishida kationli emulsiyalar keng ishlatiladi."
+ },
+ {
+  "id": "2026-12-30_2000_t05",
+  "at": "2026-12-30 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 5/10",
+  "ready": true,
+  "question": "🧠 Test 5/10\n\nAsfaltbeton qoplamada bo'ylama tutashuv choki qanday to'g'ri bajariladi?",
+  "options": [
+   "Chok faqat bo'yab qo'yiladi",
+   "Oldingi polosa cheti qirqiladi yoki isitiladi, bitum surtilib, birga zichlanadi",
+   "Chok qum bilan to'ldiriladi",
+   "Chok ochiq qoldiriladi"
+  ],
+  "correct": 1,
+  "explanation": "Chok — qoplamaning zaif joyi; sovuq chetga yangi aralashmani shunchaki tutashtirish yoriq beradi."
+ },
+ {
+  "id": "2026-12-30_2000_t06",
+  "at": "2026-12-30 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 6/10",
+  "ready": true,
+  "question": "🧠 Test 6/10\n\nAsfaltbeton namunasining suvga to'yinishi nimani ko'rsatadi?",
+  "options": [
+   "Ochiq g'ovaklar miqdorini, ya'ni suv kirishi xavfini",
+   "Bitum markasini",
+   "Chaqiq tosh rangini",
+   "Aralashma narxini"
+  ],
+  "correct": 0,
+  "explanation": "Suvga to'yinish katta bo'lsa, qoplamaga suv kirib, muzlab-erishdan tez buziladi."
+ },
+ {
+  "id": "2026-12-30_2000_t07",
+  "at": "2026-12-30 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 7/10",
+  "ready": true,
+  "question": "🧠 Test 7/10\n\nAsfaltni zichlashda katok vallari nima uchun suv bilan namlanadi?",
+  "options": [
+   "Changni bosish uchun",
+   "Yuzani yuvish uchun",
+   "Issiq aralashma valsga yopishib qolmasligi uchun",
+   "Asfaltni tez sovutish uchun"
+  ],
+  "correct": 2,
+  "explanation": "Suv oz va bir tekis beriladi — ortiqcha suv aralashmani sovutadi."
+ },
+ {
+  "id": "2026-12-30_2000_t08",
+  "at": "2026-12-30 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 8/10",
+  "ready": true,
+  "question": "🧠 Test 8/10\n\nIssiq asfalt tayyorlashda chaqiq tosh nega quritiladi va qizdiriladi?",
+  "options": [
+   "Toshni maydalash uchun",
+   "Toshning rangini o'zgartirish uchun",
+   "Namlik bitumning toshga yopishishiga xalaqit beradi",
+   "Toshni yengillatish uchun"
+  ],
+  "correct": 2,
+  "explanation": "Quruq va issiq tosh yuzasini bitum yaxshi qoplaydi."
+ },
+ {
+  "id": "2026-12-30_2000_t09",
+  "at": "2026-12-30 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 9/10",
+  "ready": true,
+  "question": "🧠 Test 9/10\n\nAsfaltbeton yuzasida bitum «terlab» chiqishining asosiy sababi nima?",
+  "options": [
+   "Bitum ortiqcha yoki qoldiq g'ovaklik juda kam",
+   "Qoplama juda qalin",
+   "Bitum juda kam",
+   "Chaqiq tosh juda yirik"
+  ],
+  "correct": 0,
+  "explanation": "Issiqda ortiqcha bitum yuzaga chiqadi — qoplama sirpanchiq bo'ladi."
+ },
+ {
+  "id": "2026-12-30_2000_t10",
+  "at": "2026-12-30 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 10/10",
+  "ready": true,
+  "question": "🧠 Test 10/10\n\nBitumning toshga yopishishi (adgeziya) yomon bo'lsa, nima qilinadi?",
+  "options": [
+   "Adgeziyani yaxshilovchi qo'shimcha (SFM) qo'shiladi",
+   "Aralashmadan bitum chiqarib tashlanadi",
+   "Tosh muzlatiladi",
+   "Bitum suv bilan aralashtiriladi"
+  ],
+  "correct": 0,
+  "explanation": "Sirt-faol moddalar bitum va tosh yuzasi orasidagi bog'lanishni kuchaytiradi."
+ },
+ {
+  "at": "2026-12-30 22:00",
+  "kind": "text",
+  "title": "Yangilik: (hafta davomida to'ldiriladi)",
+  "ready": false,
+  "text": "",
+  "id": "2026-12-30_2200"
+ },
+ {
+  "at": "2026-12-31 13:00",
+  "kind": "text",
+  "title": "Yo'l muhandisi uchun 2027-yilga 5 maqsad",
+  "ready": true,
+  "text": "🎯 Yo'l muhandisi uchun 2027-yilga 5 ta maqsad\n\n1️⃣ Bitta yangi dasturni chuqur o'rganish (Civil 3D, Credo yoki boshqa)\n2️⃣ Ish joyingizdagi asosiy normativlarni o'qib chiqish — qisqa konspekt bilan\n3️⃣ Har bir ob'ektdan tajriba yozib borish: nima ishladi, nima ishlamadi\n4️⃣ Laboratoriya sinovlarini kamida bir marta o'z ko'zingiz bilan ko'rish\n5️⃣ Bitta yosh hamkasbga ustozlik qilish\n\nSizning 2027-yildagi asosiy kasbiy maqsadingiz nima? Izohda yozing 👇\n\n#kanal #maqsad",
+  "id": "2026-12-31_1300"
+ },
+ {
+  "at": "2026-12-31 19:00",
+  "kind": "text",
+  "title": "GOST 32703-2014 Yo'llar uchun chaqiq tosh va shag'al",
+  "ready": true,
+  "text": "📘 GOST 32703-2014 «Umumiy foydalanishdagi avtomobil yo'llari. Tog' jinslaridan chaqiq tosh va shag'al. Texnik talablar»\n\nIchida: fraksiyalar, mustahkamlik markalari, yassi donalar miqdori, chang va gil zarralari, sovuqqa chidamlilik talablari — aynan yo'l qurilishi uchun.\n\n💡 GOST 8267-93 umumiy qurilish uchun bo'lsa, GOST 32703 yo'lchilar uchun alohida yozilgan. Loyihada qaysi biri ko'rsatilganiga qarang.\n\n👉 Normativlar kutubxonasi: https://avtomobil-yollari.github.io/#/kutubxona\n\n#normativ #GOST #chaqiq_tosh",
+  "id": "2026-12-31_1900"
+ },
+ {
+  "id": "2026-12-31_2000_t01",
+  "at": "2026-12-31 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 1/10",
+  "ready": true,
+  "question": "🧠 Test 1/10\n\nNivelirlashda orqa sanoq 1520 mm, oldingi sanoq 870 mm. Balandliklar farqi qancha?",
+  "options": [
+   "−650 mm",
+   "+650 mm",
+   "+2390 mm",
+   "−2390 mm"
+  ],
+  "correct": 1,
+  "explanation": "h = orqa − oldingi = 1520 − 870 = +650 mm; oldingi nuqta baland."
+ },
+ {
+  "id": "2026-12-31_2000_t02",
+  "at": "2026-12-31 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 2/10",
+  "ready": true,
+  "question": "🧠 Test 2/10\n\nAsbob gorizonti 215,300 m, nuqtadagi sanoq 1,450 m. Nuqta balandligi qancha?",
+  "options": [
+   "213,850 m",
+   "216,750 m",
+   "213,150 m",
+   "214,150 m"
+  ],
+  "correct": 0,
+  "explanation": "H = AG − sanoq = 215,300 − 1,450 = 213,850 m."
+ },
+ {
+  "id": "2026-12-31_2000_t03",
+  "at": "2026-12-31 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 3/10",
+  "ready": true,
+  "question": "🧠 Test 3/10\n\nMasshtab 1:500. Chizmada 4 sm. Joyda bu qancha?",
+  "options": [
+   "50 m",
+   "20 m",
+   "2 m",
+   "200 m"
+  ],
+  "correct": 1,
+  "explanation": "4 sm × 500 = 2000 sm = 20 m."
+ },
+ {
+  "id": "2026-12-31_2000_t04",
+  "at": "2026-12-31 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 4/10",
+  "ready": true,
+  "question": "🧠 Test 4/10\n\nQiyalik 25‰ (promille) necha foizga teng?",
+  "options": [
+   "25%",
+   "2,5%",
+   "0,25%",
+   "250%"
+  ],
+  "correct": 1,
+  "explanation": "1% = 10‰, demak 25‰ = 2,5%."
+ },
+ {
+  "id": "2026-12-31_2000_t05",
+  "at": "2026-12-31 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 5/10",
+  "ready": true,
+  "question": "🧠 Test 5/10\n\n200 m masofada balandlik 3 m ga ko'tariladi. Bo'ylama qiyalik qancha?",
+  "options": [
+   "3‰",
+   "15‰",
+   "66‰",
+   "1,5‰"
+  ],
+  "correct": 1,
+  "explanation": "3 / 200 = 0,015 = 15‰."
+ },
+ {
+  "id": "2026-12-31_2000_t06",
+  "at": "2026-12-31 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 6/10",
+  "ready": true,
+  "question": "🧠 Test 6/10\n\nTopografik planda gorizontallar zich joylashgan bo'lsa, relyef qanday?",
+  "options": [
+   "Tekis",
+   "Bu suv havzasini bildiradi",
+   "Tik — qiyalik katta",
+   "Botiq"
+  ],
+  "correct": 2,
+  "explanation": "Gorizontallar orasidagi masofa kichik bo'lsa, balandlik tez o'zgaradi."
+ },
+ {
+  "id": "2026-12-31_2000_t07",
+  "at": "2026-12-31 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 7/10",
+  "ready": true,
+  "question": "🧠 Test 7/10\n\nKo'ndalang qiyalik 2%, polosa kengligi 3,5 m. Polosa chetlari orasidagi balandlik farqi qancha?",
+  "options": [
+   "7 sm",
+   "2 sm",
+   "35 sm",
+   "0,7 sm"
+  ],
+  "correct": 0,
+  "explanation": "3,5 m × 0,02 = 0,07 m = 7 sm."
+ },
+ {
+  "id": "2026-12-31_2000_t08",
+  "at": "2026-12-31 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 8/10",
+  "ready": true,
+  "question": "🧠 Test 8/10\n\nTaxeometrda «teskari kesishma» (rezeksiya) nima uchun qo'llanadi?",
+  "options": [
+   "Ma'lum nuqtalarga o'lchab, stansiya koordinatasini topish uchun",
+   "Asbobni zaryadlash uchun",
+   "Masofani yaxlitlash uchun",
+   "Nivelirlash uchun"
+  ],
+  "correct": 0,
+  "explanation": "Asbobni ma'lum nuqtaga o'rnatish shart bo'lmaydi — qulay joyda turib, koordinata topiladi."
+ },
+ {
+  "id": "2026-12-31_2000_t09",
+  "at": "2026-12-31 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 9/10",
+  "ready": true,
+  "question": "🧠 Test 9/10\n\nGNSS RTK rejimida aniq koordinata olish uchun nima kerak?",
+  "options": [
+   "Baza stansiyasi yoki tarmoqdan real vaqtda keladigan tuzatmalar",
+   "Mobil ilova xaritasi",
+   "Kompas",
+   "Faqat bitta sun'iy yo'ldosh"
+  ],
+  "correct": 0,
+  "explanation": "Tuzatmalarsiz oddiy GNSS aniqligi metrlar darajasida bo'ladi."
+ },
+ {
+  "id": "2026-12-31_2000_t10",
+  "at": "2026-12-31 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 10/10",
+  "ready": true,
+  "question": "🧠 Test 10/10\n\nTrassadagi «burilish burchagi» nima?",
+  "options": [
+   "Ikki qo'shni to'g'ri chiziq yo'nalishlari orasidagi o'zgarish burchagi",
+   "Egri chiziq radiusi",
+   "Viraj qiyaligi",
+   "Yo'l kengligi"
+  ],
+  "correct": 0,
+  "explanation": "Burilish burchagi va radius bo'yicha egri chiziq elementlari (T, K, D, B) hisoblanadi."
+ },
+ {
+  "at": "2026-12-31 22:00",
+  "kind": "text",
+  "title": "Oltin Darvoza ko'prigi, AQSh",
+  "ready": true,
+  "text": "🌉 Oltin Darvoza (Golden Gate) ko'prigi, AQSh\n\nSan-Fransisko bo'g'ozi ustida, 1937-yilda ochilgan. Markaziy oralig'i 1 280 m — ochilganda dunyodagi eng uzun osma ko'prik oralig'i edi.\n\n💡 Rangi — «International Orange» — tuman ichida yaxshi ko'rinishi uchun tanlangan. Ko'prik doimiy bo'yab turiladi: dengiz havosi metallni tez zanglatadi.\n\n#dunyo_yollari #kopriklar",
+  "id": "2026-12-31_2200"
+ },
+ {
+  "at": "2027-01-01 13:00",
+  "kind": "text",
+  "title": "Yangi yil tabrigi",
+  "ready": true,
+  "text": "🎄 Yangi 2027-yil muborak, hurmatli hamkasblar!\n\nYangi yilda ob'ektlaringiz o'z vaqtida topshirilsin, yo'llaringiz ravon, hisob-kitoblaringiz aniq bo'lsin. Oilangizga sihat-salomatlik, ishingizga baraka tilaymiz! 👷\n\nKanal bilan birga bo'lganingiz uchun rahmat 🙏\n\n#kanal #yangi_yil",
+  "id": "2027-01-01_1300"
+ },
+ {
+  "at": "2027-01-01 19:00",
+  "kind": "text",
+  "title": "2027-yilda qaysi ob'ektda ishlaysiz?",
+  "ready": true,
+  "text": "💬 2027-yilda qaysi ob'ektda ishlaysiz?\n\nYo'l, ko'prik, karyer, loyiha instituti yoki laboratoriya — izohda yozing: qayerda va nima ustida ishlayapsiz.\n\nBir-birimizni tanib olaylik — balki hamkasbingiz shu yerdadir 👇\n\n#obunachilar",
+  "id": "2027-01-01_1900"
+ },
+ {
+  "id": "2027-01-01_2000_t01",
+  "at": "2027-01-01 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 1/10",
+  "ready": true,
+  "question": "🧠 Test 1/10\n\n2022-yilda Akashi-Kaykyo ko'prigining oraliq rekordini qaysi ko'prik yangiladi?",
+  "options": [
+   "Oltin Darvoza ko'prigi",
+   "Millo viadugi",
+   "1915-yil Chanakkale ko'prigi",
+   "Russkiy ko'prigi"
+  ],
+  "correct": 2,
+  "explanation": "Chanakkale ko'prigining markaziy oralig'i — 2 023 m."
+ },
+ {
+  "id": "2027-01-01_2000_t02",
+  "at": "2027-01-01 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 2/10",
+  "ready": true,
+  "question": "🧠 Test 2/10\n\nOltin Darvoza ko'prigi qaysi shaharda?",
+  "options": [
+   "Chikago",
+   "Nyu-York",
+   "Sietl",
+   "San-Fransisko"
+  ],
+  "correct": 3,
+  "explanation": "1937-yilda ochilgan, markaziy oralig'i 1 280 m."
+ },
+ {
+  "id": "2027-01-01_2000_t03",
+  "at": "2027-01-01 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 3/10",
+  "ready": true,
+  "question": "🧠 Test 3/10\n\nMashhur qadimiy Rim yo'li «Via Appia» qaysi davlatda?",
+  "options": [
+   "Gretsiya",
+   "Ispaniya",
+   "Italiya",
+   "Turkiya"
+  ],
+  "correct": 2,
+  "explanation": "Miloddan avvalgi IV asr oxirida qurila boshlangan, ayrim qismlari hozirgacha saqlangan."
+ },
+ {
+  "id": "2027-01-01_2000_t04",
+  "at": "2027-01-01 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 4/10",
+  "ready": true,
+  "question": "🧠 Test 4/10\n\nBuyuk Ipak yo'li O'zbekistonning qaysi shaharlaridan o'tgan?",
+  "options": [
+   "Faqat Toshkent",
+   "Hech qaysi",
+   "Samarqand va Buxoro",
+   "Faqat Nukus"
+  ],
+  "correct": 2,
+  "explanation": "Samarqand va Buxoro Ipak yo'lining eng muhim savdo markazlaridan bo'lgan."
+ },
+ {
+  "id": "2027-01-01_2000_t05",
+  "at": "2027-01-01 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 5/10",
+  "ready": true,
+  "question": "🧠 Test 5/10\n\n«Asfalt» so'zi qaysi tildan kelgan?",
+  "options": [
+   "Arab tilidan",
+   "Ingliz tilidan",
+   "Lotin tilidan",
+   "Yunon tilidan"
+  ],
+  "correct": 3,
+  "explanation": "Yunoncha «asphaltos» so'zidan."
+ },
+ {
+  "id": "2027-01-01_2000_t06",
+  "at": "2027-01-01 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 6/10",
+  "ready": true,
+  "question": "🧠 Test 6/10\n\nGermaniyaning birinchi avtomagistrali Kyoln–Bonn qachon ochilgan?",
+  "options": [
+   "1932-yilda",
+   "1902-yilda",
+   "1885-yilda",
+   "1960-yilda"
+  ],
+  "correct": 0,
+  "explanation": "Bu dunyodagi ilk zamonaviy avtomagistrallardan biri hisoblanadi."
+ },
+ {
+  "id": "2027-01-01_2000_t07",
+  "at": "2027-01-01 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 7/10",
+  "ready": true,
+  "question": "🧠 Test 7/10\n\n«Makadam» qoplamasi kimning nomi bilan atalgan?",
+  "options": [
+   "Amerikalik prezident Makkinli",
+   "Fransuz quruvchisi Makdonal",
+   "Shotland muhandisi Jon Makadam",
+   "Ingliz qiroli Makartur"
+  ],
+  "correct": 2,
+  "explanation": "Makadam XIX asr boshida chaqiq toshni qatlamlab yotqizish usulini taklif qilgan."
+ },
+ {
+  "id": "2027-01-01_2000_t08",
+  "at": "2027-01-01 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 8/10",
+  "ready": true,
+  "question": "🧠 Test 8/10\n\nDunyodagi birinchi svetofor qachon va qayerda o'rnatilgan?",
+  "options": [
+   "1950-yilda, Tokioda",
+   "1868-yilda, Londonda",
+   "1920-yilda, Parijda",
+   "1801-yilda, Berlinda"
+  ],
+  "correct": 1,
+  "explanation": "U gaz bilan yoritilgan va qo'lda boshqarilgan."
+ },
+ {
+  "id": "2027-01-01_2000_t09",
+  "at": "2027-01-01 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 9/10",
+  "ready": true,
+  "question": "🧠 Test 9/10\n\nPiyodalar o'tish joyi — «zebra» birinchi qaysi davlatda paydo bo'lgan?",
+  "options": [
+   "Buyuk Britaniya",
+   "Germaniya",
+   "Yaponiya",
+   "Fransiya"
+  ],
+  "correct": 0,
+  "explanation": "Oq-qora yo'lli o'tish joylari 1950-yillar boshida Buyuk Britaniyada joriy qilingan."
+ },
+ {
+  "id": "2027-01-01_2000_t10",
+  "at": "2027-01-01 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 10/10",
+  "ready": true,
+  "question": "🧠 Test 10/10\n\nPan-Amerika magistrali qaysi qit'alarni bog'laydi?",
+  "options": [
+   "Avstraliya va Osiyo",
+   "Afrika va Yevropa",
+   "Shimoliy va Janubiy Amerika",
+   "Yevropa va Osiyo"
+  ],
+  "correct": 2,
+  "explanation": "Magistralning yagona uzilgan joyi — Darien bo'shlig'i."
+ },
+ {
+  "at": "2027-01-01 22:00",
+  "kind": "text",
+  "title": "Yangilik: (hafta davomida to'ldiriladi)",
+  "ready": false,
+  "text": "",
+  "id": "2027-01-01_2200"
+ },
+ {
+  "at": "2027-01-02 13:00",
+  "kind": "text",
+  "title": "AutoCAD: yo'lchilar uchun 7 buyruq",
+  "ready": true,
+  "text": "🖥 AutoCAD: yo'lchilar uchun 7 ta foydali buyruq\n\n▪️ PEDIT → Join — alohida chiziqlarni bitta polilinyaga birlashtiradi\n▪️ LIST — obyekt uzunligi, maydoni va koordinatalarini ko'rsatadi\n▪️ AREA / MEASUREGEOM — maydon va masofani tez o'lchash\n▪️ DIVIDE — chiziqni teng bo'laklarga bo'ladi\n▪️ MEASURE — har N metrda nuqta qo'yadi (piketlar uchun qulay)\n▪️ ID — nuqta koordinatasini ko'rsatadi\n▪️ DATAEXTRACTION — chizmadagi obyektlar ma'lumotini jadvalga chiqaradi\n\n💡 Sizning sevimli buyrug'ingiz qaysi? Izohda yozing 👇\n\n#AutoCAD #maslahat",
+  "id": "2027-01-02_1300"
+ },
+ {
+  "at": "2027-01-02 19:00",
+  "kind": "text",
+  "title": "GOST 22733-2016 Gruntning maksimal zichligi",
+  "ready": true,
+  "text": "📘 GOST 22733-2016 «Gruntlar. Maksimal zichlikni laboratoriyada aniqlash usuli»\n\nIchida: standart zichlash sinovi — grunt namunasi bir necha xil namlikda bir xil usulda zichlanadi, har birining quruq zichligi topiladi.\n\n💡 Natija — maksimal zichlik (ρd max) va optimal namlik. Dalada o'lchangan zichlik shu maksimal qiymatga bo'linadi — zichlash koeffitsienti (Ky) shunday topiladi.\n\n👉 Normativlar kutubxonasi: https://avtomobil-yollari.github.io/#/kutubxona\n\n#normativ #GOST #grunt",
+  "id": "2027-01-02_1900"
+ },
+ {
+  "id": "2027-01-02_2000_t01",
+  "at": "2027-01-02 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 1/10",
+  "ready": true,
+  "question": "🧠 Test 1/10\n\nSement-beton qoplama choklariga qo'yiladigan germetik nima uchun kerak?",
+  "options": [
+   "Chokka suv va qattiq zarralar kirishining oldini olish uchun",
+   "Plitani isitish uchun",
+   "Chokni chiroyli qilish uchun",
+   "Plitalarni bir-biriga yopishtirish uchun"
+  ],
+  "correct": 0,
+  "explanation": "Chokka tushgan tosh plita kengayganda chetlarini ushatadi, suv esa asosni yumshatadi."
+ },
+ {
+  "id": "2027-01-02_2000_t02",
+  "at": "2027-01-02 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 2/10",
+  "ready": true,
+  "question": "🧠 Test 2/10\n\nSuv-sement nisbati oshsa beton mustahkamligi qanday o'zgaradi?",
+  "options": [
+   "O'zgarmaydi",
+   "Kamayadi",
+   "Ortadi",
+   "Ikki baravar ortadi"
+  ],
+  "correct": 1,
+  "explanation": "Ortiqcha suv bug'langach, betonda g'ovaklar qoladi."
+ },
+ {
+  "id": "2027-01-02_2000_t03",
+  "at": "2027-01-02 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 3/10",
+  "ready": true,
+  "question": "🧠 Test 3/10\n\nBeton aralashmasining harakatchanligi qanday o'lchanadi?",
+  "options": [
+   "Termometr bilan",
+   "Tarozida tortib",
+   "Nivelir bilan",
+   "Standart konus cho'kishi bilan, sm da"
+  ],
+  "correct": 3,
+  "explanation": "Konus to'ldiriladi, ko'tariladi va aralashma qancha cho'kkani o'lchanadi."
+ },
+ {
+  "id": "2027-01-02_2000_t04",
+  "at": "2027-01-02 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 4/10",
+  "ready": true,
+  "question": "🧠 Test 4/10\n\nNega beton mustahkamligi asosan 28 kunlik yoshda baholanadi?",
+  "options": [
+   "Normal sharoitda beton loyiha mustahkamligining asosiy qismini 28 kunda yig'adi",
+   "Bir oyda sement tugaydi",
+   "Bu shartnoma muddati",
+   "28 kundan keyin beton zaiflasha boshlaydi"
+  ],
+  "correct": 0,
+  "explanation": "Beton 28 kundan keyin ham sekin-asta mustahkamlanishda davom etadi."
+ },
+ {
+  "id": "2027-01-02_2000_t05",
+  "at": "2027-01-02 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 5/10",
+  "ready": true,
+  "question": "🧠 Test 5/10\n\nArmaturaning himoya qatlami nima uchun kerak?",
+  "options": [
+   "Armaturani ko'rinadigan qilish uchun",
+   "Sementni tejash uchun",
+   "Armaturani korroziya va olovdan himoya qilish, beton bilan birga ishlashini ta'minlash uchun",
+   "Betonni yengillatish uchun"
+  ],
+  "correct": 2,
+  "explanation": "Qatlam juda yupqa bo'lsa, armatura zanglaydi va beton yorilib ko'chadi."
+ },
+ {
+  "id": "2027-01-02_2000_t06",
+  "at": "2027-01-02 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 6/10",
+  "ready": true,
+  "question": "🧠 Test 6/10\n\nPortlandsement qotishi asosan qanday jarayon?",
+  "options": [
+   "Muzlash",
+   "Suvning bug'lanishi",
+   "Oksidlanish",
+   "Gidratatsiya — sementning suv bilan kimyoviy reaksiyasi"
+  ],
+  "correct": 3,
+  "explanation": "Shuning uchun qotayotgan betonni nam saqlash muhim."
+ },
+ {
+  "id": "2027-01-02_2000_t07",
+  "at": "2027-01-02 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 7/10",
+  "ready": true,
+  "question": "🧠 Test 7/10\n\nBeton aralashmasini vibratsiyalashdan maqsad nima?",
+  "options": [
+   "Sement sarfini oshirish",
+   "Havo pufakchalarini chiqarib, aralashmani zich joylashtirish",
+   "Rangini tekislash",
+   "Betonni sovutish"
+  ],
+  "correct": 1,
+  "explanation": "Kam vibratsiya — g'ovaklar, ortiqcha vibratsiya — qatlamlanish (segregatsiya)."
+ },
+ {
+  "id": "2027-01-02_2000_t08",
+  "at": "2027-01-02 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 8/10",
+  "ready": true,
+  "question": "🧠 Test 8/10\n\nBetondagi yirik to'ldiruvchining eng katta fraksiyasi nimaga qarab cheklanadi?",
+  "options": [
+   "Toshning rangiga",
+   "Ishchilar soniga",
+   "Ob-havoga",
+   "Konstruksiya o'lchami va armatura oralig'iga"
+  ],
+  "correct": 3,
+  "explanation": "Yirik tosh armatura orasidan o'tmasa, beton ichida bo'shliqlar qoladi."
+ },
+ {
+  "id": "2027-01-02_2000_t09",
+  "at": "2027-01-02 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 9/10",
+  "ready": true,
+  "question": "🧠 Test 9/10\n\nBeton sinfi B25 nimani bildiradi?",
+  "options": [
+   "25 kunlik beton",
+   "Mustahkamligi 25 kgs/sm²",
+   "Tarkibida 25% suv bor",
+   "Kafolatlangan siqilish mustahkamligi 25 MPa"
+  ],
+  "correct": 3,
+  "explanation": "Sinf — partiyadagi namunalarning 95% dan past bo'lmaydigan mustahkamlik."
+ },
+ {
+  "id": "2027-01-02_2000_t10",
+  "at": "2027-01-02 20:00",
+  "kind": "quiz",
+  "title": "Kunlik test 10/10",
+  "ready": true,
+  "question": "🧠 Test 10/10\n\nYo'l qoplamasi betoni uchun qaysi ko'rsatkich ayniqsa muhim?",
+  "options": [
+   "Elektr o'tkazuvchanligi",
+   "Sovuqqa chidamlilik (F) markasi",
+   "Yengilligi",
+   "Rangi"
+  ],
+  "correct": 1,
+  "explanation": "Qoplama har qish o'nlab muzlab-erish sikllarini va tuz ta'sirini ko'radi."
+ },
+ {
+  "at": "2027-01-02 22:00",
+  "kind": "text",
+  "title": "Trollstigen, Norvegiya",
+  "ready": true,
+  "text": "🏔 Trollstigen («Trollar zinasi»), Norvegiya\n\nTik tog' yonbag'ri bo'ylab 11 ta serpantin burilish, qiyalik ayrim joylarda 9% gacha. Yo'l 1936-yilda ochilgan.\n\n💡 Qishda yo'l yopiladi — qor va ko'chki xavfi tufayli harakat odatda bahordan kuzgacha bo'ladi.\n\n#dunyo_yollari #serpantin",
+  "id": "2027-01-02_2200"
+ },
+ {
+  "at": "2027-01-03 13:00",
+  "kind": "text",
+  "title": "Bugun 19:00 da 10 ta test — e'lon",
+  "ready": true,
+  "text": "🧠 Bugun soat 19:00 da — 10 ta test!\n\nMavzular: qishda beton ishlari, optimal namlik, SMA, AutoCAD buyruqlari va dunyo ko'priklari.\n\nYangi yilning birinchi testi — omad! 🍀\n\nNatijangizni izohda yozing 👇\n\n#test #yakshanba",
+  "id": "2027-01-03_1300"
+ },
+ {
+  "id": "2027-01-03_1900_q01",
+  "at": "2027-01-03 19:00",
+  "kind": "quiz",
+  "title": "Yakshanba testi 1/10",
+  "ready": true,
+  "question": "🧠 Test 1/10\n\nYangi quyilgan beton uchun muzlash qaysi davrda eng xavfli?",
+  "options": [
+   "Bir yildan keyin",
+   "28 kundan keyin",
+   "Quyilgandan keyingi dastlabki davrda, mustahkamlik yig'maguncha",
+   "Hech qachon xavfli emas"
+  ],
+  "correct": 2,
+  "explanation": "Beton kritik mustahkamlikka yetguncha muzlatilmasligi kerak."
+ },
+ {
+  "id": "2027-01-03_1900_q02",
+  "at": "2027-01-03 19:00",
+  "kind": "quiz",
+  "title": "Yakshanba testi 2/10",
+  "ready": true,
+  "question": "🧠 Test 2/10\n\nShchebenli-mastikali asfaltbeton (SMA) qaysi GOST bo'yicha?",
+  "options": [
+   "GOST 5180-2015",
+   "GOST 31015-2002",
+   "GOST 22245-90",
+   "GOST 8736-2014"
+  ],
+  "correct": 1,
+  "explanation": "SMA-10, SMA-15, SMA-20 turlari shu standartda."
+ },
+ {
+  "id": "2027-01-03_1900_q03",
+  "at": "2027-01-03 19:00",
+  "kind": "quiz",
+  "title": "Yakshanba testi 3/10",
+  "ready": true,
+  "question": "🧠 Test 3/10\n\nOptimal namlikdan ancha nam gruntni zichlasa nima bo'ladi?",
+  "options": [
+   "Juda yaxshi zichlanadi",
+   "Grunt toshga aylanadi",
+   "Grunt katok ostida to'lqinlanadi, zichlik yetmaydi",
+   "Hech narsa o'zgarmaydi"
+  ],
+  "correct": 2,
+  "explanation": "Bunday grunt yoyib quritiladi yoki almashtiriladi."
+ },
+ {
+  "id": "2027-01-03_1900_q04",
+  "at": "2027-01-03 19:00",
+  "kind": "quiz",
+  "title": "Yakshanba testi 4/10",
+  "ready": true,
+  "question": "🧠 Test 4/10\n\nAutoCAD'da chiziq bo'ylab har N metrda nuqta qo'yadigan buyruq qaysi?",
+  "options": [
+   "TRIM",
+   "MEASURE",
+   "COPY",
+   "ZOOM"
+  ],
+  "correct": 1,
+  "explanation": "DIVIDE esa chiziqni teng bo'laklarga bo'ladi."
+ },
+ {
+  "id": "2027-01-03_1900_q05",
+  "at": "2027-01-03 19:00",
+  "kind": "quiz",
+  "title": "Yakshanba testi 5/10",
+  "ready": true,
+  "question": "🧠 Test 5/10\n\nAutoCAD'da alohida chiziqlarni bitta polilinyaga qanday birlashtiriladi?",
+  "options": [
+   "OFFSET",
+   "EXPLODE",
+   "MIRROR",
+   "PEDIT → Join"
+  ],
+  "correct": 3,
+  "explanation": "Yangi versiyalarda JOIN buyrug'i ham shu ishni bajaradi."
+ },
+ {
+  "id": "2027-01-03_1900_q06",
+  "at": "2027-01-03 19:00",
+  "kind": "quiz",
+  "title": "Yakshanba testi 6/10",
+  "ready": true,
+  "question": "🧠 Test 6/10\n\nGOST 32703-2014 qaysi materialga tegishli?",
+  "options": [
+   "Bitum",
+   "Beton",
+   "Yo'l belgilari",
+   "Yo'llar uchun chaqiq tosh va shag'al"
+  ],
+  "correct": 3,
+  "explanation": "Bu standart aynan avtomobil yo'llari uchun yozilgan."
+ },
+ {
+  "id": "2027-01-03_1900_q07",
+  "at": "2027-01-03 19:00",
+  "kind": "quiz",
+  "title": "Yakshanba testi 7/10",
+  "ready": true,
+  "question": "🧠 Test 7/10\n\nGruntning maksimal zichligi va optimal namligi qaysi GOST bo'yicha aniqlanadi?",
+  "options": [
+   "GOST 9128-2013",
+   "GOST 31015-2002",
+   "GOST 22733-2016",
+   "GOST 8267-93"
+  ],
+  "correct": 2,
+  "explanation": "Standart zichlash sinovi shu standartda."
+ },
+ {
+  "id": "2027-01-03_1900_q08",
+  "at": "2027-01-03 19:00",
+  "kind": "quiz",
+  "title": "Yakshanba testi 8/10",
+  "ready": true,
+  "question": "🧠 Test 8/10\n\nTrollstigen serpantin yo'li qaysi davlatda?",
+  "options": [
+   "Norvegiya",
+   "Shveytsariya",
+   "Avstriya",
+   "Kanada"
+  ],
+  "correct": 0,
+  "explanation": "11 ta serpantin burilish, qishda yopiq."
+ },
+ {
+  "id": "2027-01-03_1900_q09",
+  "at": "2027-01-03 19:00",
+  "kind": "quiz",
+  "title": "Yakshanba testi 9/10",
+  "ready": true,
+  "question": "🧠 Test 9/10\n\nOltin Darvoza ko'prigi nega to'q sariq-qizil rangda?",
+  "options": [
+   "Bo'yoq arzon bo'lgani uchun",
+   "Bayroq rangi bo'lgani uchun",
+   "Tuman ichida yaxshi ko'rinishi uchun",
+   "Tasodifan shunday chiqqan"
+  ],
+  "correct": 2,
+  "explanation": "Bu rang «International Orange» deb ataladi."
+ },
+ {
+  "id": "2027-01-03_1900_q10",
+  "at": "2027-01-03 19:00",
+  "kind": "quiz",
+  "title": "Yakshanba testi 10/10",
+  "ready": true,
+  "question": "🧠 Test 10/10\n\nOb'ektni qishga tayyorlashda ochiq qolgan yo'l poyi bilan nima qilinadi?",
+  "options": [
+   "Qor bilan to'ldiriladi",
+   "Suv to'planmasligi uchun profillanadi, ariqlar ochiladi",
+   "Hech narsa qilinmaydi",
+   "Ustidan suv quyib qo'yiladi"
+  ],
+  "correct": 1,
+  "explanation": "Qishda to'plangan suv bahorda yo'l poyini yumshatadi."
+ },
+ {
+  "at": "2027-01-03 21:00",
+  "kind": "poll",
+  "title": "Haftaning eng foydali posti",
+  "ready": true,
+  "question": "📊 Bu haftaning eng foydali posti qaysi bo'ldi?",
+  "options": [
+   "Qishda beton quyish",
+   "Ob'ektni qishga tayyorlash",
+   "Optimal namlik",
+   "2027-yilga 5 maqsad",
+   "AutoCAD: 7 buyruq"
+  ],
+  "id": "2027-01-03_2100"
+ },
+ {
+  "at": "2027-01-04 13:00",
+  "kind": "text",
+  "title": "Karyer yo'lining kengligi",
+  "ready": true,
+  "text": "⛏ Karyer yo'lining kengligi qanday tanlanadi?\n\nAsosiy o'lchov — eng katta samosvalning kengligi.\n\n▪️ Ikki tomonlama harakat — amaliyotda keng tarqalgan qoida: qatnov qismi eng keng mashinadan kamida 3,5 baravar keng.\n▪️ Bir tomonlama harakat — kamida 2 baravar.\n▪️ Bunga ariq va xavfsizlik uyumi (berma) alohida qo'shiladi.\n\nMisol: samosval kengligi 6 m bo'lsa, ikki tomonlama yo'l qatnov qismi taxminan 21 m, ustiga ariq va berma.\n\n💡 Burilishlarda kengaytirish kerak: katta samosvalning orqa g'ildiraklari ichkariga «kesib» o'tadi.\n\nAniq talab — kon loyihasi va amaldagi xavfsizlik qoidalarida.\n\n#karyer #loyihalash",
+  "id": "2027-01-04_1300"
+ },
+ {
+  "at": "2027-01-04 19:00",
+  "kind": "quiz",
+  "title": "Test: karyer yo'li kengligi",
+  "ready": true,
+  "question": "🧠 Ikki tomonlama karyer yo'lining qatnov qismi amaliyotda eng keng samosvaldan kamida necha baravar keng olinadi?",
+  "options": [
+   "10 baravar",
+   "1,5 baravar",
+   "2 baravar",
+   "Kamida 3,5 baravar"
+  ],
+  "explanation": "Bir tomonlama harakatda kamida 2 baravar, ikki tomonlamada — kamida 3,5 baravar. Ariq va berma alohida qo'shiladi.",
+  "id": "2027-01-04_1900",
+  "correct": 3
+ },
+ {
+  "at": "2027-01-04 22:00",
+  "kind": "text",
+  "title": "Yangilik: (hafta davomida to'ldiriladi)",
+  "ready": false,
+  "text": "",
+  "id": "2027-01-04_2200"
+ },
+ {
+  "at": "2027-01-05 13:00",
+  "kind": "text",
+  "title": "Nivelirlash: asbob gorizonti usuli",
+  "ready": true,
+  "text": "📐 Nivelirlash: asbob gorizonti usuli\n\nBitta stansiyadan ko'p nuqtaning balandligini tez topish uchun qulay.\n\n1️⃣ Reperga orqa sanoq olinadi: a\n2️⃣ Asbob gorizonti: AG = H(reper) + a\n3️⃣ Har bir nuqtaga sanoq olinadi: b\n4️⃣ Nuqta balandligi: H = AG − b\n\nMisol: reper 312,450 m, orqa sanoq 1,325 m → AG = 313,775 m. Nuqtadagi sanoq 2,140 m → H = 311,635 m.\n\n💡 Ish oxirida yana reperga yoki boshqa ma'lum nuqtaga bog'laning — xatoni (nevyazka) tekshirish uchun.\n\n#geodeziya #hisob",
+  "id": "2027-01-05_1300"
+ },
+ {
+  "at": "2027-01-05 19:00",
+  "kind": "text",
+  "title": "GOST 5180-2015 Grunt fizik xossalari",
+  "ready": true,
+  "text": "📘 GOST 5180-2015 «Gruntlar. Fizik xossalarini laboratoriyada aniqlash usullari»\n\nIchida: namlik, zichlik, zarralar zichligi, oquvchanlik va yoyiluvchanlik chegaralari (plastiklik chegaralari) qanday aniqlanadi.\n\n💡 Plastiklik soni = oquvchanlik chegarasi − yoyiluvchanlik chegarasi. Shu son bo'yicha gil gruntlar supes, suglinok yoki gilga ajratiladi.\n\n👉 Normativlar kutubxonasi: https://avtomobil-yollari.github.io/#/kutubxona\n\n#normativ #GOST #grunt",
+  "id": "2027-01-05_1900"
+ },
+ {
+  "at": "2027-01-05 22:00",
+  "kind": "text",
+  "title": "Yetti milya ko'prigi, AQSh",
+  "ready": true,
+  "text": "🌊 Yetti milya ko'prigi (Seven Mile Bridge), AQSh\n\nFlorida-Kis orollarini bog'laydi, uzunligi taxminan 10,9 km. Hozirgi ko'prik 1982-yilda ochilgan.\n\n💡 Yonida eski ko'prik saqlanib qolgan — u XX asr boshida temir yo'l uchun qurilgan, keyin avtomobil yo'liga aylantirilgan. Bugun uning bir qismi piyodalar va velosipedchilar uchun.\n\n#dunyo_yollari #kopriklar",
+  "id": "2027-01-05_2200"
+ },
+ {
+  "at": "2027-01-06 13:00",
+  "kind": "text",
+  "title": "Qatlamlar orasidagi yopishtirish",
+  "ready": true,
+  "text": "🧴 Asfalt qatlamlari orasidagi yopishtirish: nega kerak?\n\nQatlamlar bir-biriga yopishmasa, ular alohida ishlaydi — yuk ostida siljish, yoriq va qatlamlanish paydo bo'ladi.\n\n▪️ Yangi qatlamdan oldin asos tozalanadi va quritiladi\n▪️ Bitum emulsiyasi yupqa va bir tekis sepiladi\n▪️ Emulsiya «sinishi» kutiladi — jigarrangdan qora rangga o'tadi\n▪️ Ortiqcha sepish ham zarar — qatlamlar orasida sirpanchiq qatlam hosil bo'ladi\n\n💡 Sarf me'yori loyiha va normativda beriladi, asos turiga qarab farqlanadi.\n\n#bilim #asfalt",
+  "id": "2027-01-06_1300"
+ },
+ {
+  "at": "2027-01-06 19:00",
+  "kind": "poll",
+  "title": "So'rovnoma: qishda ishlar",
+  "ready": true,
+  "question": "📊 Ob'ektingizda qishda ishlar qanday?",
+  "options": [
+   "To'liq to'xtagan",
+   "Faqat tayyorgarlik ishlari",
+   "Qisman davom etmoqda",
+   "To'liq davom etmoqda",
+   "Ofis yoki loyihada ishlayman"
+  ],
+  "id": "2027-01-06_1900"
+ },
+ {
+  "at": "2027-01-06 22:00",
+  "kind": "text",
+  "title": "Yangilik: (hafta davomida to'ldiriladi)",
+  "ready": false,
+  "text": "",
+  "id": "2027-01-06_2200"
+ },
+ {
+  "at": "2027-01-07 13:00",
+  "kind": "text",
+  "title": "Asfalt hajmini tonnaga aylantirish",
+  "ready": true,
+  "text": "🧮 Asfalt hajmini tonnaga aylantirish\n\nFormula: Massa (t) = Uzunlik × Kenglik × Qalinlik × Zichlik\n\nMisol: 1 km yo'l, kenglik 7 m, qatlam qalinligi 5 sm, zichlashgan asfaltbeton zichligi taxminan 2,4 t/m³:\n1000 × 7 × 0,05 = 350 m³\n350 × 2,4 = 840 t\n\n💡 Hisobda zichlashgan holatdagi zichlik olinadi. Aniq qiymat — laboratoriya yoki loyiha ma'lumotida; texnologik yo'qotishlar uchun kichik zaxira qo'shiladi.\n\n#hisob #asfalt",
+  "id": "2027-01-07_1300"
+ },
+ {
+  "at": "2027-01-07 19:00",
+  "kind": "text",
+  "title": "GOST 25100-2020 Gruntlar tasnifi",
+  "ready": true,
+  "text": "📘 GOST 25100-2020 «Gruntlar. Tasnifi»\n\nIchida: gruntlar sinflari (qoyali, dispers, muzlagan), turlari va xillari; gil gruntlarni plastiklik soni bo'yicha ajratish.\n\n💡 Plastiklik soni bo'yicha: supes — 1–7, suglinok — 7–17, gil — 17 dan katta. Yo'l poyi uchun grunt tanlashda shu tasnif birinchi qadam.\n\n👉 Normativlar kutubxonasi: https://avtomobil-yollari.github.io/#/kutubxona\n\n#normativ #GOST #grunt",
+  "id": "2027-01-07_1900"
+ },
+ {
+  "at": "2027-01-07 22:00",
+  "kind": "text",
+  "title": "Qoraqurum shossesi, Pokiston–Xitoy",
+  "ready": true,
+  "text": "🏔 Qoraqurum shossesi (Karakoram Highway), Pokiston–Xitoy\n\nUzunligi taxminan 1 300 km, eng baland nuqtasi — Xunjerab dovoni (4 693 m). Dunyodagi eng baland asfaltlangan chegara o'tish yo'llaridan biri.\n\n💡 Qurilish taxminan 20 yil davom etgan va 1979-yilda yakunlangan. Ko'chki va toshqinlar tufayli yo'l hozir ham doimiy ta'mirlanadi.\n\n#dunyo_yollari #tog_yollari",
+  "id": "2027-01-07_2200"
+ },
+ {
+  "at": "2027-01-08 13:00",
+  "kind": "text",
+  "title": "Ko'ndalang profil elementlari",
+  "ready": true,
+  "text": "📏 Ko'ndalang profil: elementlar va vazifasi\n\n▪️ Qatnov qismi — harakat polosalari\n▪️ Chet (mustahkamlovchi) polosa — qatnov qismi chetini himoya qiladi\n▪️ Yo'l yoqasi (obochina) — to'xtash va ta'mir uchun joy\n▪️ Ajratuvchi polosa — I toifa yo'llarda qarama-qarshi oqimlar orasida\n▪️ Qiyaliklar (otkoslar) — ko'tarma yoki o'ymaning yon tomonlari\n▪️ Ariq (kyuvet) — suvni yo'ldan olib ketadi\n\n💡 Har bir elementning kengligi va qiyaligi yo'l toifasiga bog'liq — ShNQ 2.05.02-23 jadvallariga qarang.\n\n#bilim #loyihalash",
+  "id": "2027-01-08_1300"
+ },
+ {
+  "at": "2027-01-08 19:00",
+  "kind": "text",
+  "title": "Qish haqida 3 ta savol",
+  "ready": true,
+  "text": "💬 Qish haqida ko'p beriladigan 3 ta savol\n\n❓ Muzlagan gruntni ko'tarmaga to'kish mumkinmi?\n— Odatda yo'q: erigach cho'kadi. Qishki grunt ishlari uchun alohida talablar normativda berilgan.\n\n❓ Tuz asfaltni buzadimi?\n— Tuz asosan beton va metallga agressiv. Asfaltga asosiy zarar — yoriqlardagi suvning muzlab-erishi.\n\n❓ Qishda chuqurni yamash mumkinmi?\n— Vaqtincha — sovuq aralashma bilan. Doimiy ta'mir — iliq mavsumda.\n\nSizda savol bormi? Izohda yozing 👇\n\n#savol_javob #qish",
+  "id": "2027-01-08_1900"
+ },
+ {
+  "at": "2027-01-08 22:00",
+  "kind": "text",
+  "title": "Yangilik: (hafta davomida to'ldiriladi)",
+  "ready": false,
+  "text": "",
+  "id": "2027-01-08_2200"
+ },
+ {
+  "at": "2027-01-09 13:00",
+  "kind": "text",
+  "title": "Elektron taxeometr: 5 ta xato",
+  "ready": true,
+  "text": "🔭 Elektron taxeometr bilan ishlashda 5 ta xato\n\n1️⃣ Asbob va reflektor balandligini noto'g'ri kiritish\n2️⃣ Orientirlashni ikkinchi ma'lum nuqtaga tekshirmasdan ishga tushish\n3️⃣ Reflektor turini (prizma, plyonka, reflektorsiz) va konstantasini almashtirib qo'yish\n4️⃣ Harorat va bosim tuzatmalarini kiritmaslik\n5️⃣ Ish oxirida nazorat nuqtasiga qayta bog'lanmaslik\n\n💡 Qoida: har stansiyada — orientirni tekshirish, har kun oxirida — nazorat.\n\n#geodeziya #tajriba",
+  "id": "2027-01-09_1300"
+ },
+ {
+  "at": "2027-01-09 19:00",
+  "kind": "text",
+  "title": "GOST 26633-2015 Og'ir va mayda donali beton",
+  "ready": true,
+  "text": "📘 GOST 26633-2015 «Og'ir va mayda donali betonlar. Texnik shartlar»\n\nIchida: beton sinflari (B), sovuqqa chidamlilik (F) va suv o'tkazmaslik (W) markalari, aralashma tarkibiga va materiallarga talablar.\n\n💡 Yo'l va ko'prik betonlari uchun faqat mustahkamlik emas, sovuqqa chidamlilik markasi ham muhim — ayniqsa qishda tuz ishlatiladigan joylarda.\n\n👉 Normativlar kutubxonasi: https://avtomobil-yollari.github.io/#/kutubxona\n\n#normativ #GOST #beton",
+  "id": "2027-01-09_1900"
+ },
+ {
+  "at": "2027-01-09 22:00",
+  "kind": "text",
+  "title": "Guoliang tunnel-yo'li, Xitoy",
+  "ready": true,
+  "text": "⛰ Guoliang tunnel-yo'li, Xitoy\n\nXenan provinsiyasidagi tog' qishlog'ini tashqi dunyo bilan bog'laydi. 1970-yillarda qishloq aholisi qoya ichidan taxminan 1,2 km uzunlikdagi yo'lni deyarli qo'l mehnati bilan o'yib chiqqan.\n\n💡 Tunnel devorida o'nlab «deraza» bor — ular orqali ichkariga yorug'lik tushadi.\n\n#dunyo_yollari #tunnel",
+  "id": "2027-01-09_2200"
+ },
+ {
+  "at": "2027-01-10 13:00",
+  "kind": "text",
+  "title": "Bugun 19:00 da 10 ta test — e'lon",
+  "ready": true,
+  "text": "🧠 Bugun soat 19:00 da — 10 ta test!\n\nMavzular: karyer yo'li kengligi, nivelirlash, asfalt hisob-kitobi, gruntlar va taxeometr.\n\nHisob-kitobli savollar ham bor — kalkulyatorni tayyorlab qo'ying 🧮\n\nNatijangizni izohda yozing 👇\n\n#test #yakshanba",
+  "id": "2027-01-10_1300"
+ },
+ {
+  "id": "2027-01-10_1900_q01",
+  "at": "2027-01-10 19:00",
+  "kind": "quiz",
+  "title": "Yakshanba testi 1/10",
+  "ready": true,
+  "question": "🧠 Test 1/10\n\nSamosval kengligi 5 m. Amaliyot qoidasiga ko'ra bir tomonlama karyer yo'li qatnov qismi kamida qancha?",
+  "options": [
+   "17,5 m",
+   "10 m",
+   "25 m",
+   "5 m"
+  ],
+  "correct": 1,
+  "explanation": "Bir tomonlama harakatda kamida 2 baravar: 2 × 5 = 10 m."
+ },
+ {
+  "id": "2027-01-10_1900_q02",
+  "at": "2027-01-10 19:00",
+  "kind": "quiz",
+  "title": "Yakshanba testi 2/10",
+  "ready": true,
+  "question": "🧠 Test 2/10\n\nAsbob gorizonti usulida nuqta balandligi qanday topiladi?",
+  "options": [
+   "Sanoq × 2",
+   "Asbob gorizonti + sanoq",
+   "Asbob gorizonti − nuqtadagi sanoq",
+   "Reper balandligi − sanoq"
+  ],
+  "correct": 2,
+  "explanation": "AG = reper balandligi + orqa sanoq."
+ },
+ {
+  "id": "2027-01-10_1900_q03",
+  "at": "2027-01-10 19:00",
+  "kind": "quiz",
+  "title": "Yakshanba testi 3/10",
+  "ready": true,
+  "question": "🧠 Test 3/10\n\nQatlamlar orasiga bitum emulsiyasi sepilgach nima kutiladi?",
+  "options": [
+   "Emulsiyaning «sinishi» — jigarrangdan qora rangga o'tishi",
+   "Bir hafta",
+   "Qor yog'ishi",
+   "Emulsiyaning muzlashi"
+  ],
+  "correct": 0,
+  "explanation": "Emulsiya singach, suv ajralib, yuzada bitum qoladi."
+ },
+ {
+  "id": "2027-01-10_1900_q04",
+  "at": "2027-01-10 19:00",
+  "kind": "quiz",
+  "title": "Yakshanba testi 4/10",
+  "ready": true,
+  "question": "🧠 Test 4/10\n\nUchastka 500 m × 7 m, qatlam 4 sm, zichlik 2,4 t/m³. Asfalt massasi qancha?",
+  "options": [
+   "336 t",
+   "33,6 t",
+   "140 t",
+   "840 t"
+  ],
+  "correct": 0,
+  "explanation": "500 × 7 × 0,04 = 140 m³; 140 × 2,4 = 336 t."
+ },
+ {
+  "id": "2027-01-10_1900_q05",
+  "at": "2027-01-10 19:00",
+  "kind": "quiz",
+  "title": "Yakshanba testi 5/10",
+  "ready": true,
+  "question": "🧠 Test 5/10\n\nKo'ndalang profilda qatnov qismi chetini himoya qiluvchi element qaysi?",
+  "options": [
+   "Ajratuvchi polosa",
+   "Qiyalik",
+   "Chet (mustahkamlovchi) polosa",
+   "Ariq"
+  ],
+  "correct": 2,
+  "explanation": "U qatnov qismi chetining ushalib ketishiga yo'l qo'ymaydi."
+ },
+ {
+  "id": "2027-01-10_1900_q06",
+  "at": "2027-01-10 19:00",
+  "kind": "quiz",
+  "title": "Yakshanba testi 6/10",
+  "ready": true,
+  "question": "🧠 Test 6/10\n\nTaxeometrda harorat va bosim tuzatmasi nimaga ta'sir qiladi?",
+  "options": [
+   "Batareya quvvatiga",
+   "Masofa o'lchash aniqligiga",
+   "Ekran yorqinligiga",
+   "Burchak o'lchashga"
+  ],
+  "correct": 1,
+  "explanation": "Havo harorati va bosimi nur tezligiga ta'sir qiladi."
+ },
+ {
+  "id": "2027-01-10_1900_q07",
+  "at": "2027-01-10 19:00",
+  "kind": "quiz",
+  "title": "Yakshanba testi 7/10",
+  "ready": true,
+  "question": "🧠 Test 7/10\n\nGOST 25100-2020 bo'yicha plastiklik soni 12 bo'lgan grunt qaysi turga kiradi?",
+  "options": [
+   "Supes",
+   "Gil",
+   "Qum",
+   "Suglinok"
+  ],
+  "correct": 3,
+  "explanation": "Supes — 1–7, suglinok — 7–17, gil — 17 dan katta."
+ },
+ {
+  "id": "2027-01-10_1900_q08",
+  "at": "2027-01-10 19:00",
+  "kind": "quiz",
+  "title": "Yakshanba testi 8/10",
+  "ready": true,
+  "question": "🧠 Test 8/10\n\nGOST 5180-2015 nima haqida?",
+  "options": [
+   "Asfaltbeton sinovlari",
+   "Yo'l belgilari",
+   "Bitum markalari",
+   "Gruntlarning fizik xossalarini laboratoriyada aniqlash"
+  ],
+  "correct": 3,
+  "explanation": "Namlik, zichlik, plastiklik chegaralari shu standart bo'yicha aniqlanadi."
+ },
+ {
+  "id": "2027-01-10_1900_q09",
+  "at": "2027-01-10 19:00",
+  "kind": "quiz",
+  "title": "Yakshanba testi 9/10",
+  "ready": true,
+  "question": "🧠 Test 9/10\n\nQoraqurum shossesining eng baland nuqtasi qaysi?",
+  "options": [
+   "Monblan tunneli",
+   "Xunjerab dovoni, taxminan 4 693 m",
+   "Stelvio dovoni",
+   "Qamchiq dovoni"
+  ],
+  "correct": 1,
+  "explanation": "Pokiston va Xitoy chegarasida joylashgan."
+ },
+ {
+  "id": "2027-01-10_1900_q10",
+  "at": "2027-01-10 19:00",
+  "kind": "quiz",
+  "title": "Yakshanba testi 10/10",
+  "ready": true,
+  "question": "🧠 Test 10/10\n\nYetti milya ko'prigi AQShning qaysi shtatida?",
+  "options": [
+   "Texas",
+   "Florida",
+   "Kaliforniya",
+   "Alyaska"
+  ],
+  "correct": 1,
+  "explanation": "Florida-Kis orollarini bog'laydi, uzunligi ~10,9 km."
+ },
+ {
+  "at": "2027-01-10 21:00",
+  "kind": "poll",
+  "title": "Haftaning eng foydali posti",
+  "ready": true,
+  "question": "📊 Bu haftaning eng foydali posti qaysi bo'ldi?",
+  "options": [
+   "Karyer yo'li kengligi",
+   "Nivelirlash: asbob gorizonti",
+   "Qatlamlar orasidagi yopishtirish",
+   "Asfalt tonnaji hisobi",
+   "Ko'ndalang profil",
+   "Taxeometr: 5 xato"
+  ],
+  "id": "2027-01-10_2100"
+ },
+ {
+  "at": "2027-01-11 13:00",
+  "kind": "text",
+  "title": "Samosval unumdorligi: reys hisobi",
+  "ready": true,
+  "text": "🚛 Samosval unumdorligi: reys vaqti hisobi\n\nReys vaqti = yuklash + yukli yo'l + bo'shatish + bo'sh qaytish + kutish\n\nMisol: yuklash 4 daq, yukli yo'l 12 daq, bo'shatish 1 daq, qaytish 9 daq, kutish 2 daq → reys 28 daqiqa.\nSoatiga reyslar: 60 / 28 ≈ 2,1\nSamosval 40 t olsa: 2,1 × 40 ≈ 86 t/soat\n\n💡 Eng ko'p yo'qotish — kutishda. Ekskavator va samosvallar soni bir-biriga mos bo'lmasa, ikkalasi ham bekor turadi.\n\n#karyer #hisob",
+  "id": "2027-01-11_1300"
+ },
+ {
+  "at": "2027-01-11 19:00",
+  "kind": "quiz",
+  "title": "Test: samosval unumdorligi",
+  "ready": true,
+  "question": "🧠 Samosval reysi 30 daqiqa, bir reysda 40 t tashiydi. Soatiga taxminan qancha yuk tashiladi?",
+  "options": [
+   "40 t",
+   "80 t",
+   "60 t",
+   "120 t"
+  ],
+  "explanation": "60 / 30 = soatiga 2 reys, 2 × 40 = 80 t. Real hisobda ish vaqtidan foydalanish koeffitsienti ham hisobga olinadi.",
+  "id": "2027-01-11_1900",
+  "correct": 1
+ },
+ {
+  "at": "2027-01-11 22:00",
+  "kind": "text",
+  "title": "Yangilik: (hafta davomida to'ldiriladi)",
+  "ready": false,
+  "text": "",
+  "id": "2027-01-11_2200"
+ },
+ {
+  "at": "2027-01-12 13:00",
+  "kind": "text",
+  "title": "Ko'tarma va o'yma",
+  "ready": true,
+  "text": "⛰ Ko'tarma va o'yma: yo'l poyining ikki holati\n\n▪️ Ko'tarma (nasip) — yo'l yer sathidan baland, grunt to'kib quriladi. Grunt qatlam-qatlam to'kiladi va har qatlam zichlanadi.\n▪️ O'yma (vyemka) — yo'l yer sathidan past, grunt qazib olinadi. Asosiy muammo — suv: ariq va drenaj albatta kerak.\n\n💡 Loyihachining maqsadi — o'ymadan chiqqan gruntni ko'tarmaga ishlatish (kesma-to'kma balansi). Bu tashish masofasi va narxni kamaytiradi.\n\nQaysi biri bilan ishlash qiyinroq — ko'tarmami yoki o'yma? Izohda yozing 👇\n\n#bilim #yol_poyi",
+  "id": "2027-01-12_1300"
+ },
+ {
+  "at": "2027-01-12 19:00",
+  "kind": "text",
+  "title": "GOST 10180-2012 Beton mustahkamligi",
+  "ready": true,
+  "text": "📘 GOST 10180-2012 «Betonlar. Nazorat namunalari bo'yicha mustahkamlikni aniqlash usullari»\n\nIchida: kub va silindr namunalarni tayyorlash, saqlash va sinash tartibi; siqilish va egilishdagi cho'zilish mustahkamligi.\n\n💡 Asosiy namuna — 150×150×150 mm kub. Boshqa o'lchamdagi namunalar natijasi masshtab koeffitsienti bilan qayta hisoblanadi.\n\n👉 Normativlar kutubxonasi: https://avtomobil-yollari.github.io/#/kutubxona\n\n#normativ #GOST #beton",
+  "id": "2027-01-12_1900"
+ },
+ {
+  "at": "2027-01-12 22:00",
+  "kind": "text",
+  "title": "Transfagarashan yo'li, Ruminiya",
+  "ready": true,
+  "text": "🏔 Transfagarashan yo'li, Ruminiya\n\nKarpat tog'lari orqali o'tgan, taxminan 90 km uzunlikdagi yo'l. Eng baland nuqtasi — 2 042 m, Balea ko'li yonida. 1970–1974-yillarda harbiy maqsadda qurilgan.\n\n💡 Baland qismi qishda yopiq — odatda faqat yozda ochiladi. Serpantinlari dunyodagi eng chiroyli yo'llar ro'yxatlariga kiradi.\n\n#dunyo_yollari #tog_yollari",
+  "id": "2027-01-12_2200"
+ },
+ {
+  "at": "2027-01-13 13:00",
+  "kind": "text",
+  "title": "Vertikal egri chiziqlar nega kerak",
+  "ready": true,
+  "text": "〰️ Vertikal egri chiziqlar nega kerak?\n\nBo'ylama profilda qiyalik o'zgargan joyda «sinish» bo'ladi. Uni silliq egri chiziq bilan almashtiramiz:\n\n▪️ Qavariq egri (tepalikda) — haydovchi oldindagi yo'lni ko'rishi uchun. Radius kichik bo'lsa, ko'rinish masofasi yetmaydi.\n▪️ Botiq egri (pastlikda) — yumshoq o'tish va qulaylik uchun; kechasi faralar yoritadigan masofa ham hisobga olinadi.\n\n💡 Eng kichik radiuslar hisobiy tezlikka bog'liq — ShNQ 2.05.02-23 jadvallarida.\n\n#loyihalash #profil",
+  "id": "2027-01-13_1300"
+ },
+ {
+  "at": "2027-01-13 19:00",
+  "kind": "poll",
+  "title": "So'rovnoma: geodezik asbob",
+  "ready": true,
+  "question": "📊 Qaysi geodezik asbob bilan ko'proq ishlaysiz?",
+  "options": [
+   "Nivelir",
+   "Elektron taxeometr",
+   "GNSS (GPS) qabul qilgich",
+   "Dron",
+   "Lazer skaner",
+   "Geodeziya bilan ishlamayman"
+  ],
+  "id": "2027-01-13_1900"
+ },
+ {
+  "at": "2027-01-13 22:00",
+  "kind": "text",
+  "title": "Yangilik: (hafta davomida to'ldiriladi)",
+  "ready": false,
+  "text": "",
+  "id": "2027-01-13_2200"
+ },
+ {
+  "at": "2027-01-14 13:00",
+  "kind": "text",
+  "title": "Ijrochilik hujjatlari",
+  "ready": true,
+  "text": "📂 Ijrochilik hujjatlari: nimalardan iborat?\n\n▪️ Ijro sxemalari — haqiqatda nima va qayerda qurilgani, geodezik o'lchovlar bilan\n▪️ Yashirin ishlar dalolatnomalari — keyingi qatlam bilan yopiladigan ishlar uchun\n▪️ Ish jurnallari — umumiy va maxsus (beton, asfalt, payvand)\n▪️ Laboratoriya sinov bayonnomalari va materiallar sertifikatlari\n▪️ Mas'ul konstruksiyalarni oraliq qabul qilish dalolatnomalari\n\n💡 Hujjat ish bilan birga yuritilishi kerak. Oy oxirida «tiklash» — vaqt yo'qotish va xato manbai.\n\n#tajriba #hujjatlar",
+  "id": "2027-01-14_1300"
+ },
+ {
+  "at": "2027-01-14 19:00",
+  "kind": "text",
+  "title": "GOST 18105-2018 Beton mustahkamligini nazorat qilish",
+  "ready": true,
+  "text": "📘 GOST 18105-2018 «Betonlar. Mustahkamlikni nazorat qilish va baholash qoidalari»\n\nIchida: beton mustahkamligini nazorat qilish sxemalari, seriyalardagi namunalar soni, mustahkamlikning bir xilligini (variatsiya koeffitsientini) hisobga olish.\n\n💡 Bitta yaxshi natija yetarli emas: beton partiyasi statistik baholanadi. Mustahkamlik qanchalik bir xil bo'lsa, talab qilinadigan o'rtacha mustahkamlik shunchalik past bo'ladi.\n\n👉 Normativlar kutubxonasi: https://avtomobil-yollari.github.io/#/kutubxona\n\n#normativ #GOST #beton",
+  "id": "2027-01-14_1900"
+ },
+ {
+  "at": "2027-01-14 22:00",
+  "kind": "text",
+  "title": "1915-yil Chanakkale ko'prigi, Turkiya",
+  "ready": true,
+  "text": "🌉 1915-yil Chanakkale ko'prigi, Turkiya\n\nDardanell bo'g'ozi ustida, 2022-yil martida ochilgan. Markaziy oralig'i 2 023 m — hozir dunyodagi eng uzun osma ko'prik oralig'i. Akashi-Kaykyo rekordini 32 m ga ortda qoldirgan.\n\n💡 2 023 raqami tasodifiy emas — Turkiya Respublikasining 100 yilligiga (2023) ishora.\n\n#dunyo_yollari #kopriklar",
+  "id": "2027-01-14_2200"
+ },
+ {
+  "at": "2027-01-15 13:00",
+  "kind": "text",
+  "title": "Yo'lda ish joyini to'sish",
+  "ready": true,
+  "text": "🚧 Yo'lda ish joyini to'sish: asosiy qoidalar\n\n▪️ Ogohlantirish — ish joyigacha yetarli masofada belgilar o'rnatiladi\n▪️ Tezlikni bosqichma-bosqich kamaytirish belgilari\n▪️ Ish zonasi konuslar va to'siqlar bilan aniq ajratiladi\n▪️ Kechasi — chiroqlar va nur qaytaruvchi elementlar\n▪️ Ishchilar — nur qaytaruvchi jiletda\n▪️ Ish tugagach — vaqtinchalik belgilar albatta olib tashlanadi\n\n💡 To'sish sxemasi oldindan tuziladi va yo'l harakati xavfsizligi xizmati bilan kelishiladi.\n\n#xavfsizlik #tajriba",
+  "id": "2027-01-15_1300"
+ },
+ {
+  "at": "2027-01-15 19:00",
+  "kind": "text",
+  "title": "Qishki ob'ektingizni ko'rsating",
+  "ready": true,
+  "text": "📸 Qishki ob'ektingizni ko'rsating!\n\nQor ostidagi karyer, isitilayotgan beton, laboratoriya yoki ofis — hozirgi ish joyingiz rasmini izohlarga tashlang.\n\nHamkasblar qayerda va qanday sharoitda ishlayotganini ko'raylik 👇\n\n#obunachilar",
+  "id": "2027-01-15_1900"
+ },
+ {
+  "at": "2027-01-15 22:00",
+  "kind": "text",
+  "title": "Yangilik: (hafta davomida to'ldiriladi)",
+  "ready": false,
+  "text": "",
+  "id": "2027-01-15_2200"
+ },
+ {
+  "at": "2027-01-16 13:00",
+  "kind": "text",
+  "title": "Civil 3D: yer sirtini yaratish",
+  "ready": true,
+  "text": "🖥 Civil 3D: yer sirtini (Surface) yaratish tartibi\n\n1️⃣ Nuqtalarni import qilish (CSV/TXT: N, X, Y, Z, kod)\n2️⃣ Point Group yaratish — kerakli nuqtalarni ajratish\n3️⃣ Create Surface → TIN surface\n4️⃣ Definition → Point Groups orqali nuqtalarni qo'shish\n5️⃣ Breaklines — ariq qirg'og'i, yo'l cheti kabi keskin chiziqlarni qo'shish\n6️⃣ Boundary — sirt chegarasini belgilash, ortiqcha uchburchaklarni kesish\n7️⃣ Gorizontallarni tekshirish — g'alati «cho'qqi» va «chuqur»larni topish\n\n💡 Bitta xato nuqta (noto'g'ri Z) butun sirtni buzadi — importdan keyin Z qiymatlarini albatta ko'zdan kechiring.\n\n#Civil3D #maslahat",
+  "id": "2027-01-16_1300"
+ },
+ {
+  "at": "2027-01-16 19:00",
+  "kind": "text",
+  "title": "GOST 8269.0-97 Chaqiq tosh sinov usullari",
+  "ready": true,
+  "text": "📘 GOST 8269.0-97 «Zich tog' jinslaridan chaqiq tosh va shag'al. Fizik-mexanik sinov usullari»\n\nIchida: donador tarkib, chang va gil zarralari, yassi donalar miqdori, maydalanuvchanlik, yeyiluvchanlik va sovuqqa chidamlilik sinovlari.\n\n💡 Chaqiq tosh markasi (masalan, M1200) aynan shu standartdagi maydalanuvchanlik sinovi bilan aniqlanadi.\n\n👉 Normativlar kutubxonasi: https://avtomobil-yollari.github.io/#/kutubxona\n\n#normativ #GOST #chaqiq_tosh",
+  "id": "2027-01-16_1900"
+ },
+ {
+  "at": "2027-01-16 22:00",
+  "kind": "text",
+  "title": "Pontchartrain ko'li ko'prigi, AQSh",
+  "ready": true,
+  "text": "🌊 Pontchartrain ko'li ko'prigi, AQSh\n\nLuiziana shtatida, uzunligi taxminan 38 km. Uzoq yillar Ginnes rekordlar kitobida «suv ustidagi eng uzun uzluksiz ko'prik» sifatida qayd etilgan.\n\n💡 Aslida bu ikkita parallel ko'prik: biri 1956-yilda, ikkinchisi 1969-yilda ochilgan. O'rtasida bir necha kilometr davomida qirg'oq ko'rinmaydi.\n\n#dunyo_yollari #kopriklar",
+  "id": "2027-01-16_2200"
+ },
+ {
+  "at": "2027-01-17 13:00",
+  "kind": "text",
+  "title": "Bugun 19:00 da 10 ta test — e'lon",
+  "ready": true,
+  "text": "🧠 Bugun soat 19:00 da — 10 ta test!\n\nMavzular: samosval unumdorligi, ko'tarma va o'yma, vertikal egri chiziqlar, beton nazorati va Civil 3D.\n\nO'tgan haftadagi natijangizdan yaxshiroq bo'lsin 💪\n\nNatijangizni izohda yozing 👇\n\n#test #yakshanba",
+  "id": "2027-01-17_1300"
+ },
+ {
+  "at": "2027-01-17 21:00",
+  "kind": "poll",
+  "title": "Haftaning eng foydali posti",
+  "ready": true,
+  "question": "📊 Bu haftaning eng foydali posti qaysi bo'ldi?",
+  "options": [
+   "Samosval unumdorligi",
+   "Ko'tarma va o'yma",
+   "Vertikal egri chiziqlar",
+   "Ijrochilik hujjatlari",
+   "Ish joyini to'sish",
+   "Civil 3D: Surface"
+  ],
+  "id": "2027-01-17_2100"
+ },
+ {
+  "at": "2027-01-18 13:00",
+  "kind": "text",
+  "title": "Trassa plani: 3 ta asosiy element",
+  "ready": true,
+  "text": "🗺 Trassa plani: 3 ta asosiy element\n\n▪️ To'g'ri chiziq — eng qisqa yo'l, lekin juda uzun to'g'ri qism haydovchini toliqtiradi\n▪️ Aylana egri chiziq — burilish; radiusi hisobiy tezlikka bog'liq\n▪️ O'tish egri chizig'i (klotoida) — to'g'ri chiziqdan aylanaga silliq o'tish; egrilik asta-sekin o'zgaradi\n\n💡 O'tish egri chizig'i bo'lmasa, mashina burilishga «sakrab» kiradi: rulni keskin burish kerak, markazdan qochma kuch birdan paydo bo'ladi. Virajga o'tish ham shu qismda bajariladi.\n\n#loyihalash #trassa",
+  "id": "2027-01-18_1300"
+ },
+ {
+  "at": "2027-01-18 19:00",
+  "kind": "quiz",
+  "title": "Test: o'tish egri chizig'i",
+  "ready": true,
+  "question": "🧠 Trassada to'g'ri chiziqdan aylana egri chiziqqa silliq o'tish uchun qaysi egri chiziq qo'llanadi?",
+  "options": [
+   "Giperbola",
+   "Sinusoida",
+   "Klotoida (o'tish egri chizig'i)",
+   "Spiral zinapoya"
+  ],
+  "explanation": "Klotoidada egrilik uzunlik bo'yicha bir tekis o'zgaradi — markazdan qochma kuch ham asta-sekin ortadi.",
+  "id": "2027-01-18_1900",
+  "correct": 2
+ },
+ {
+  "at": "2027-01-18 22:00",
+  "kind": "text",
+  "title": "Yangilik: (hafta davomida to'ldiriladi)",
+  "ready": false,
+  "text": "",
+  "id": "2027-01-18_2200"
+ },
+ {
+  "at": "2027-01-19 13:00",
+  "kind": "text",
+  "title": "Asfalt yotqizishda harorat nazorati",
+  "ready": true,
+  "text": "🌡 Asfalt yotqizishda harorat nazorati\n\nHarorat — asfalt sifatining eng muhim omillaridan biri.\n\n▪️ Zavoddan chiqishda — aralashma harorati yozib boriladi\n▪️ Ob'ektga kelganda — har bir samosvaldagi aralashma o'lchanadi; juda sovigani qabul qilinmaydi\n▪️ Yotqizish paytida — asfalt yotqizgich ortidagi harorat\n▪️ Zichlash — katoklar aralashma issiq paytda boshlaydi va harorat tushguncha tugatadi\n\n💡 Talab qilingan harorat oralig'i bitum markasi va aralashma turiga bog'liq — loyiha va normativga qarang. Infraqizil termometr — usta va laborantning doimiy asbobi.\n\n#asfalt #sifat",
+  "id": "2027-01-19_1300"
+ },
+ {
+  "at": "2027-01-19 19:00",
+  "kind": "text",
+  "title": "GOST 8735-88 Qum sinov usullari",
+  "ready": true,
+  "text": "📘 GOST 8735-88 «Qurilish ishlari uchun qum. Sinov usullari»\n\nIchida: donador tarkib va yiriklik moduli, chang va gil zarralari miqdori, gil bo'laklari, uyma zichlik va namlikni aniqlash usullari.\n\n💡 GOST 8736 qumga talablarni beradi, GOST 8735 esa shu talablarni qanday tekshirishni ko'rsatadi. Ikkalasi juft ishlaydi.\n\n👉 Normativlar kutubxonasi: https://avtomobil-yollari.github.io/#/kutubxona\n\n#normativ #GOST #qum",
+  "id": "2027-01-19_1900"
+ },
+ {
+  "at": "2027-01-19 22:00",
+  "kind": "text",
+  "title": "Sen-Gotard avtomobil tunneli, Shveytsariya",
+  "ready": true,
+  "text": "🚇 Sen-Gotard avtomobil tunneli, Shveytsariya\n\nAlp tog'lari ostida, uzunligi taxminan 16,9 km, 1980-yilda ochilgan. Ochilganda dunyodagi eng uzun avtomobil tunneli bo'lgan.\n\n💡 Hozir yonida ikkinchi tunnel qurilmoqda: tayyor bo'lgach, eskisi ta'mirlanadi va har bir tunnelda harakat bir yo'nalishda bo'ladi.\n\n#dunyo_yollari #tunnel",
+  "id": "2027-01-19_2200"
+ },
+ {
+  "at": "2027-01-20 13:00",
+  "kind": "text",
+  "title": "Suv o'tkazuvchi quvurlar",
+  "ready": true,
+  "text": "🌀 Suv o'tkazuvchi quvurlar: qayerga va qanday?\n\nYo'l suv oqimini to'sib qo'ymasligi kerak. Quvurlar qo'yiladi:\n▪️ Soy, jarlik va pastliklarda — tabiiy oqim yo'lida\n▪️ Ariqlardagi suvni yo'lning narigi tomoniga o'tkazishda\n▪️ Sug'orish tarmoqlari kesishgan joylarda\n\nMuhim nuqtalar:\n▪️ Teshik o'lchami — hisobiy suv sarfiga qarab tanlanadi\n▪️ Qiyalik — loyqa cho'kib qolmasligi uchun\n▪️ Kirish va chiqish — yuvilishga qarshi mustahkamlanadi\n\n💡 Eng ko'p uchraydigan muammo — quvurning loyqa yoki axlat bilan to'lib qolishi. Har bahorda tekshirish shart.\n\n#bilim #drenaj",
+  "id": "2027-01-20_1300"
+ },
+ {
+  "at": "2027-01-20 19:00",
+  "kind": "poll",
+  "title": "So'rovnoma: ish tajribasi",
+  "ready": true,
+  "question": "📊 Yo'l sohasidagi ish tajribangiz necha yil?",
+  "options": [
+   "Talabaman",
+   "1 yilgacha",
+   "1–5 yil",
+   "5–10 yil",
+   "10–20 yil",
+   "20 yildan ko'p"
+  ],
+  "id": "2027-01-20_1900"
+ },
+ {
+  "at": "2027-01-20 22:00",
+  "kind": "text",
+  "title": "Yangilik: (hafta davomida to'ldiriladi)",
+  "ready": false,
+  "text": "",
+  "id": "2027-01-20_2200"
+ },
+ {
+  "at": "2027-01-21 13:00",
+  "kind": "text",
+  "title": "Yo'l poyi uchun qaysi grunt yaxshi",
+  "ready": true,
+  "text": "🪨 Yo'l poyi uchun qaysi grunt yaxshi?\n\n▪️ Qum va qum-shag'al — yaxshi zichlanadi, suvni o'tkazadi, muzlab ko'pchishga kam moyil\n▪️ Supes — ko'pincha yaxshi, lekin changli turlari namlikka sezgir\n▪️ Suglinok va gil — namligi to'g'ri bo'lsa ishlatiladi, lekin suvga sezgir va sekin quriydi\n▪️ Changli gruntlar — muzlab ko'pchishga eng moyil, ehtiyotkorlik kerak\n▪️ Torf, il, o'simlik qatlami — yo'l poyi uchun yaroqsiz, olib tashlanadi\n\n💡 Gruntni ko'z bilan emas, laboratoriya sinovi bilan baholang.\n\n#grunt #yol_poyi",
+  "id": "2027-01-21_1300"
+ },
+ {
+  "at": "2027-01-21 19:00",
+  "kind": "text",
+  "title": "Bitum sinovlari: GOST 11501-78 va 11506-73",
+  "ready": true,
+  "text": "📘 Bitum sinov usullari: GOST 11501-78 va GOST 11506-73\n\nIchida: GOST 11501-78 — penetratsiya: igna 25°C da, 100 g yuk ostida, 5 soniyada qancha botishi (0,1 mm da). GOST 11506-73 — yumshash harorati «halqa va shar» usulida.\n\n💡 Bitum markasini (masalan, BND 60/90) tasdiqlashda aynan shu ikki sinov asosiy hisoblanadi.\n\n👉 Normativlar kutubxonasi: https://avtomobil-yollari.github.io/#/kutubxona\n\n#normativ #GOST #bitum",
+  "id": "2027-01-21_1900"
+ },
+ {
+  "at": "2027-01-21 22:00",
+  "kind": "text",
+  "title": "Russkiy ko'prigi, Vladivostok",
+  "ready": true,
+  "text": "🌉 Russkiy ko'prigi, Vladivostok\n\nVladivostokni Russkiy oroli bilan bog'laydi, 2012-yilda ochilgan. Markaziy oralig'i 1 104 m — vantli ko'priklar orasida dunyodagi eng uzunlaridan biri.\n\n💡 Pilonlari balandligi 320 m dan ortiq. Qurilish kuchli shamol va qishki sovuq sharoitida olib borilgan.\n\n#dunyo_yollari #kopriklar",
+  "id": "2027-01-21_2200"
+ },
+ {
+  "at": "2027-01-22 13:00",
+  "kind": "text",
+  "title": "Ish hajmlari vedomosti",
+  "ready": true,
+  "text": "📋 Ish hajmlari vedomosti qanday tuziladi?\n\n▪️ Har bir ish turi alohida qator: grunt qazish, to'kish, qatlamlar, qoplama, belgilar\n▪️ O'lchov birligi aniq: m³, m², t, dona, m\n▪️ Hajm qayerdan olingani: chizma, piket oralig'i, hisob formulasi\n▪️ Piketlar bo'yicha bo'lish — keyin bajarilgan ish bilan solishtirish oson\n▪️ Oxirida nazorat: umumiy maydon × qalinlik = hajm\n\n💡 Yaxshi vedomost — smeta, buyurtma va dalolatnomaning asosi. Excel'da formulalar bilan tuzing, qo'lda yig'indi qilmang.\n\n#hisob #hujjatlar",
+  "id": "2027-01-22_1300"
+ },
+ {
+  "at": "2027-01-22 19:00",
+  "kind": "text",
+  "title": "Tajriba ulashing",
+  "ready": true,
+  "text": "💬 Tajriba ulashing!\n\nIsh joyingizdagi eng foydali maslahat qaysi? Ustozingizdan eshitgan yoki o'zingiz xato qilib o'rgangan bitta qoidani izohda yozing.\n\nYosh hamkasblar uchun bu juda foydali bo'ladi 👇\n\n#obunachilar #tajriba",
+  "id": "2027-01-22_1900"
+ },
+ {
+  "at": "2027-01-22 22:00",
+  "kind": "text",
+  "title": "Yangilik: (hafta davomida to'ldiriladi)",
+  "ready": false,
+  "text": "",
+  "id": "2027-01-22_2200"
+ },
+ {
+  "at": "2027-01-23 13:00",
+  "kind": "text",
+  "title": "Qiyaliklarni mustahkamlash usullari",
+  "ready": true,
+  "text": "🌱 Ko'tarma qiyaliklarini mustahkamlash usullari\n\nQiyalik yomg'ir va qor suvidan yuviladi — yo'l chetidan buzilish boshlanadi.\n\n▪️ O'simlik qatlami va o't ekish — eng arzon, past qiyaliklar uchun\n▪️ Geotekstil yoki georeshyotka + grunt va o't — o'rtacha xavfli joylarda\n▪️ Tosh terish yoki gabionlar — suv oqimi bor joylarda\n▪️ Beton plitalar — ko'prik yaqini, quvurlarning kirish-chiqishi\n\n💡 Qiyalik tikligi grunt turi va balandlikka qarab loyihada belgilanadi. Tik qilib «joy tejash» — keyinchalik ko'chki.\n\n#bilim #yol_poyi",
+  "id": "2027-01-23_1300"
+ },
+ {
+  "at": "2027-01-23 19:00",
+  "kind": "text",
+  "title": "GOST 23558-94 Bog'lovchi bilan ishlov berilgan aralashmalar",
+  "ready": true,
+  "text": "📘 GOST 23558-94 «Noorganik bog'lovchilar bilan ishlov berilgan chaqiq tosh-shag'al-qum aralashmalari va gruntlar»\n\nIchida: sement, ohak va boshqa bog'lovchilar bilan mustahkamlangan aralashmalarning markalari, sovuqqa chidamliligi va tarkibiga talablar — yo'l asosi uchun.\n\n💡 Mahalliy gruntni sement bilan mustahkamlash — chaqiq toshni uzoqdan tashish kerak bo'lgan joylarda iqtisodiy yechim bo'lishi mumkin.\n\n👉 Normativlar kutubxonasi: https://avtomobil-yollari.github.io/#/kutubxona\n\n#normativ #GOST #asos",
+  "id": "2027-01-23_1900"
+ },
+ {
+  "at": "2027-01-23 22:00",
+  "kind": "text",
+  "title": "Konfederatsiya ko'prigi, Kanada",
+  "ready": true,
+  "text": "🌊 Konfederatsiya ko'prigi, Kanada\n\nShahzoda Eduard orolini materik bilan bog'laydi, uzunligi 12,9 km, 1997-yilda ochilgan. Qishda muzlaydigan suv ustidagi eng uzun ko'prik.\n\n💡 Tayanchlarida konus shaklidagi muzsindirgichlar bor — ular muz qatlamini sindirib, tayanchlarga bosimni kamaytiradi.\n\n#dunyo_yollari #kopriklar",
+  "id": "2027-01-23_2200"
+ },
+ {
+  "at": "2027-01-24 13:00",
+  "kind": "text",
+  "title": "Bugun 19:00 da 10 ta test — e'lon",
+  "ready": true,
+  "text": "🧠 Bugun soat 19:00 da — 10 ta test!\n\nMavzular: trassa plani, asfalt harorati, suv o'tkazuvchi quvurlar, gruntlar va bitum sinovlari.\n\nBitta savolda kichik hisob ham bor 🧮\n\nNatijangizni izohda yozing 👇\n\n#test #yakshanba",
+  "id": "2027-01-24_1300"
+ },
+ {
+  "at": "2027-01-24 21:00",
+  "kind": "poll",
+  "title": "Haftaning eng foydali posti",
+  "ready": true,
+  "question": "📊 Bu haftaning eng foydali posti qaysi bo'ldi?",
+  "options": [
+   "Trassa plani elementlari",
+   "Asfalt harorat nazorati",
+   "Suv o'tkazuvchi quvurlar",
+   "Yo'l poyi uchun gruntlar",
+   "Hajmlar vedomosti",
+   "Qiyaliklarni mustahkamlash"
+  ],
+  "id": "2027-01-24_2100"
+ },
+ {
+  "at": "2027-01-25 13:00",
+  "kind": "text",
+  "title": "Karyer yo'li qoplamasi: qaysi material",
+  "ready": true,
+  "text": "⛏ Karyer yo'li qoplamasi: qaysi material?\n\n▪️ Yaxshi tarkibli chaqiq tosh — eng keng tarqalgan; yaxshi zichlanadi, g'ildirak bilan ilashishi yaxshi\n▪️ Shag'al-qum aralashmasi — arzonroq, lekin dumaloq donalar bir-biriga kamroq «qulflanadi»\n▪️ Ochish ishlaridan chiqqan mahalliy tosh — maydalab ishlatilsa tejamli; changli va gilli bo'lmasligi kerak\n▪️ Beton plitalar — doimiy, og'ir yukli qisqa uchastkalarda\n\n💡 Gil ko'p material — yomg'irda sirpanchiq, quruqda chang. Har qanday material uchun asosiy qoida: profil, zichlash va muntazam greyderlash.\n\n#karyer #tajriba",
+  "id": "2027-01-25_1300"
+ },
+ {
+  "at": "2027-01-25 19:00",
+  "kind": "quiz",
+  "title": "Test: karyer yo'lini greyderlash",
+  "ready": true,
+  "question": "🧠 Karyer yo'lini muntazam greyderlashning asosiy maqsadi nima?",
+  "options": [
+   "Ko'ndalang profilni tiklash, chuqur va to'lqinlarni yo'qotish",
+   "Yo'lga yangi qatlam yotqizish",
+   "Samosvallar tezligini oshirish",
+   "Yo'lni kengaytirish"
+  ],
+  "explanation": "Profil buzilsa, suv yo'lda qoladi va chuqurlar tez kattalashadi. Muntazam greyderlash — eng arzon ta'mir.",
+  "id": "2027-01-25_1900",
+  "correct": 0
+ },
+ {
+  "at": "2027-01-25 22:00",
+  "kind": "text",
+  "title": "Yangilik: (hafta davomida to'ldiriladi)",
+  "ready": false,
+  "text": "",
+  "id": "2027-01-25_2200"
+ },
+ {
+  "at": "2027-01-26 13:00",
+  "kind": "text",
+  "title": "Beton: sinf (B) va marka (M)",
+  "ready": true,
+  "text": "🧱 Beton: sinf (B) va marka (M) farqi\n\n▪️ Marka (M) — o'rtacha siqilish mustahkamligi, kgs/sm² da (masalan, M350)\n▪️ Sinf (B) — kafolatlangan mustahkamlik, MPa da (masalan, B25): namunalarning 95% shu qiymatdan past bo'lmasligi kerak\n\nTaxminiy moslik: B15 ≈ M200, B20 ≈ M250, B25 ≈ M350, B30 ≈ M400\n\n💡 Hozirgi loyihalarda asosan sinf (B) yoziladi. Moslik taxminiy — u beton mustahkamligining bir xilligiga bog'liq.\n\n#beton #bilim",
+  "id": "2027-01-26_1300"
+ },
+ {
+  "at": "2027-01-26 19:00",
+  "kind": "text",
+  "title": "SP 35.13330.2011 Ko'priklar va quvurlar",
+  "ready": true,
+  "text": "📘 SP 35.13330.2011 «Ko'priklar va quvurlar» (Rossiya)\n\nIchida: SNiP 2.05.03-84* ning yangilangan nashri: ko'priklar va quvurlarni loyihalashning umumiy talablari, yuklar va ta'sirlar, beton, metall va yog'och konstruksiyalar hisobi, poydevorlar.\n\n💡 O'zbekistonda asosiy hujjat — ShNQ 2.05.03-22. SP 35 esa qiyosiy material va hisob usullari uchun foydali manba.\n\n👉 Normativlar kutubxonasi: https://avtomobil-yollari.github.io/#/kutubxona\n\n#normativ #SP #kopriklar",
+  "id": "2027-01-26_1900"
+ },
+ {
+  "at": "2027-01-26 22:00",
+  "kind": "text",
+  "title": "Germaniya avtobanlari",
+  "ready": true,
+  "text": "🛣 Germaniya avtobanlari\n\nUmumiy uzunligi 13 000 km dan ortiq. Birinchi uchastka — Kyoln–Bonn — 1932-yilda ochilgan.\n\n💡 Ko'p uchastkalarda umumiy tezlik cheklovi yo'q, tavsiya etilgan tezlik — 130 km/soat. Lekin qoida qat'iy: o'ng tomondan quvib o'tish taqiqlangan, chap polosa — quvib o'tish uchun.\n\n#dunyo_yollari #magistral",
+  "id": "2027-01-26_2200"
+ },
+ {
+  "at": "2027-01-27 13:00",
+  "kind": "text",
+  "title": "Avtogreyder: asosiy ishlari",
+  "ready": true,
+  "text": "🚜 Avtogreyder: asosiy ishlari\n\n▪️ Grunt va materialni yoyish, tekislash\n▪️ Ko'ndalang profil va qiyalik berish\n▪️ Ariq qazish va tozalash\n▪️ Shag'al va karyer yo'llarini profillash\n▪️ Qishda — qor tozalash\n\n💡 Tajribali greyderchi pichoqni to'g'ri burchakda ushlab, kam o'tishda kerakli profilga chiqaradi. Nivelir yoki GNSS boshqaruv tizimi bo'lsa — aniqlik va tezlik yanada ortadi.\n\n#texnika #tajriba",
+  "id": "2027-01-27_1300"
+ },
+ {
+  "at": "2027-01-27 19:00",
+  "kind": "poll",
+  "title": "So'rovnoma: kanal formati",
+  "ready": true,
+  "question": "📊 Kanalda qaysi format sizga ko'proq yoqadi?",
+  "options": [
+   "Qisqa bilim postlari",
+   "Hisob-kitob misollari",
+   "Normativ hujjatlar",
+   "Dunyo yo'llari",
+   "Testlar",
+   "So'rovnomalar"
+  ],
+  "id": "2027-01-27_1900"
+ },
+ {
+  "at": "2027-01-27 22:00",
+  "kind": "text",
+  "title": "Yangilik: (hafta davomida to'ldiriladi)",
+  "ready": false,
+  "text": "",
+  "id": "2027-01-27_2200"
+ },
+ {
+  "at": "2027-01-28 13:00",
+  "kind": "text",
+  "title": "Laboratoriya nazorati: qaysi sinov qachon",
+  "ready": true,
+  "text": "🔬 Yo'l qurilishida laboratoriya nazorati: qaysi sinov qachon?\n\n▪️ Grunt — to'kishdan oldin: tur, namlik, maksimal zichlik; zichlashdan keyin — joydagi zichlik\n▪️ Chaqiq tosh va qum — partiya kelganda: donador tarkib, chang-gil, marka\n▪️ Bitum — partiya bo'yicha: penetratsiya, yumshash harorati\n▪️ Asfaltbeton — zavodda aralashma, yo'lda kern: zichlik, qalinlik, g'ovaklik\n▪️ Beton — quyishda namuna (kub) olinadi, keyin sinaladi\n\n💡 Sinov natijasi — qaror uchun. Natija chiqmaguncha keyingi qatlamga o'tmang.\n\n#sifat #laboratoriya",
+  "id": "2027-01-28_1300"
+ },
+ {
+  "at": "2027-01-28 19:00",
+  "kind": "text",
+  "title": "SP 45.13330.2017 Yer inshootlari",
+  "ready": true,
+  "text": "📘 SP 45.13330.2017 «Yer inshootlari, asoslar va poydevorlar» (Rossiya)\n\nIchida: SNiP 3.02.01-87 ning yangilangan nashri: grunt ishlarini bajarish — qazish, to'kish, zichlash, qishki ishlar va sifat nazorati.\n\n💡 Ko'tarma qatlamlari, zichlashni nazorat qilish va muzlagan grunt bilan ishlash bo'yicha amaliy talablarni shu hujjatdan topasiz.\n\n👉 Normativlar kutubxonasi: https://avtomobil-yollari.github.io/#/kutubxona\n\n#normativ #SP #grunt",
+  "id": "2027-01-28_1900"
+ },
+ {
+  "at": "2027-01-28 22:00",
+  "kind": "text",
+  "title": "Eshima Ohashi ko'prigi, Yaponiya",
+  "ready": true,
+  "text": "🌉 Eshima Ohashi ko'prigi, Yaponiya\n\nInternetda «rollercoaster ko'prik» deb mashhur: suratlarda go'yo tik devorga o'xshaydi. Aslida qiyaligi taxminan 6% — oddiy yo'l qiyaligi.\n\n💡 «Tik» ko'rinish — teleob'ektiv bilan uzoqdan olingan suratning optik effekti. Ko'prik baland qilingan, chunki ostidan kemalar o'tadi.\n\n#dunyo_yollari #kopriklar",
+  "id": "2027-01-28_2200"
+ },
+ {
+  "at": "2027-01-29 13:00",
+  "kind": "text",
+  "title": "Qishda asfalt yotqizish mumkinmi",
+  "ready": true,
+  "text": "❄️ Qishda asfalt yotqizish mumkinmi?\n\nIssiq asfaltbeton uchun asosiy shartlar:\n▪️ Havo harorati — normativdagi chegaradan past emas (bahor-yozda odatda kamida +5°C, kuzda esa yuqoriroq)\n▪️ Asos quruq, muz va qorsiz\n▪️ Aralashma tez yetkaziladi va tez zichlanadi\n\nSovuqda aralashma tez soviydi — zichlashga ulgurilmaydi, g'ovak qoladi, qatlam tez buziladi.\n\n💡 Qishda faqat avariya ta'miri — sovuq aralashma yoki maxsus texnologiyalar bilan. Doimiy ta'mir — iliq mavsumda.\n\n#asfalt #qish",
+  "id": "2027-01-29_1300"
+ },
+ {
+  "at": "2027-01-29 19:00",
+  "kind": "text",
+  "title": "Geodeziya bo'yicha 3 ta savol",
+  "ready": true,
+  "text": "💬 Geodeziya bo'yicha ko'p beriladigan 3 ta savol\n\n❓ Reper va piket farqi nima?\n— Reper — balandligi ma'lum doimiy belgi. Piket — trassa bo'ylab masofa belgisi (odatda 100 m).\n\n❓ Nivelir va taxeometr farqi?\n— Nivelir balandliklar farqini o'lchaydi. Taxeometr — burchak, masofa va koordinatalarni ham.\n\n❓ GNSS bilan nivelirlash mumkinmi?\n— Mumkin, lekin balandlik aniqligi odatda nivelirnikidan past. Aniq ishlarda nivelir hali ham asosiy asbob.\n\nSizda savol bormi? Izohda yozing 👇\n\n#savol_javob #geodeziya",
+  "id": "2027-01-29_1900"
+ },
+ {
+  "at": "2027-01-29 22:00",
+  "kind": "text",
+  "title": "Yangilik: (hafta davomida to'ldiriladi)",
+  "ready": false,
+  "text": "",
+  "id": "2027-01-29_2200"
+ },
+ {
+  "at": "2027-01-30 13:00",
+  "kind": "text",
+  "title": "Mehnat xavfsizligi: 5 qoida",
+  "ready": true,
+  "text": "⛑ Yo'l qurilishida mehnat xavfsizligi: 5 qoida\n\n1️⃣ Texnikaning ko'rinmas zonasida turmaslik — haydovchi sizni ko'rmayapti deb hisoblang\n2️⃣ Nur qaytaruvchi jilet va kaska — har doim, har kim uchun\n3️⃣ Orqaga yurayotgan texnika — tovush signali va yo'naltiruvchi odam bilan\n4️⃣ Issiq asfalt va bitum — qo'lqop, yopiq kiyim va poyabzal\n5️⃣ Har smenadan oldin qisqa yo'riqnoma — bugungi xavflar nima\n\n💡 Ko'p hodisalar «bir daqiqaga» qoida buzilganda sodir bo'ladi.\n\n#xavfsizlik #tajriba",
+  "id": "2027-01-30_1300"
+ },
+ {
+  "at": "2027-01-30 19:00",
+  "kind": "text",
+  "title": "ODN 218.046-01 Nobikr yo'l to'shamalarini loyihalash",
+  "ready": true,
+  "text": "📘 ODN 218.046-01 «Nobikr yo'l to'shamalarini loyihalash»\n\nIchida: yo'l to'shamasini hisoblash usuli — hisobiy yuklar, materiallar xususiyatlari, qatlamlar qalinligini tanlash.\n\n💡 Hisob uchta mezon bo'yicha olib boriladi: elastik egilish, grunt va kam bog'langan qatlamlarda siljish, monolit qatlamlarda egilishdagi cho'zilish. Uchalasi ham bajarilishi kerak.\n\n👉 Normativlar kutubxonasi: https://avtomobil-yollari.github.io/#/kutubxona\n\n#normativ #loyihalash",
+  "id": "2027-01-30_1900"
+ },
+ {
+  "at": "2027-01-30 22:00",
+  "kind": "text",
+  "title": "Duge ko'prigi, Xitoy",
+  "ready": true,
+  "text": "🌉 Duge (Beypanjiang) ko'prigi, Xitoy\n\nGuychjou provinsiyasida, 2016-yilda ochilgan. Ko'prik yo'li daryodan taxminan 565 m balandda — bir necha yil dunyodagi eng baland ko'prik bo'lgan.\n\n💡 2025-yilda rekord shu provinsiyadagi Huajiang Katta kanyon ko'prigiga o'tdi — u haqida kanalda dekabrda yozgan edik.\n\n#dunyo_yollari #kopriklar",
+  "id": "2027-01-30_2200"
+ },
+ {
+  "at": "2027-01-31 13:00",
+  "kind": "text",
+  "title": "Bugun 19:00 da 10 ta test — e'lon",
+  "ready": true,
+  "text": "🧠 Bugun soat 19:00 da — 10 ta test!\n\nMavzular: yanvar oyining eng muhim mavzularidan — karyer yo'llari, geodeziya, hisob-kitoblar, beton va normativlar.\n\nBu — oyning yakuniy testi 🏆\n\nNatijangizni izohda yozing 👇\n\n#test #yakshanba",
+  "id": "2027-01-31_1300"
+ },
+ {
+  "at": "2027-01-31 21:00",
+  "kind": "poll",
+  "title": "Oyning eng foydali posti",
+  "ready": true,
+  "question": "📊 Yanvar oyida qaysi mavzu sizga eng foydali bo'ldi?",
+  "options": [
+   "Karyer yo'llari",
+   "Geodeziya",
+   "Hisob-kitoblar",
+   "Normativ hujjatlar",
+   "Dunyo yo'llari",
+   "Testlar"
+  ],
+  "id": "2027-01-31_2100"
  }
 ]
